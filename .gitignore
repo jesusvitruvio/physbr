@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.log
+*.tmp
+dados/brutos/
+dados/acervo.parquet
+docs/dados/
+docs/radar/data/

@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Acervo da física no Brasil</title>
+<meta name="description" content="Trabalhos de física com autoria brasileira indexados na internet, com links, e o perfil da produção e da pós-graduação.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --papel: #ffffff; --tinta: #1c1f24; --cinza: #6b7280; --linha: #dadde2; --fraco: #f3f4f6;
+    --link: #1f4e9a; --s1: #257de0; --s2: #f47230; --s3: #00b894; --margem: 6rem;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --papel: #16181c; --tinta: #e6e7ea; --cinza: #9aa0aa; --linha: #2d3139; --fraco: #20232a; --link: #8fb3ef; }
+  }
+  * { box-sizing: border-box; }
+  html { font-size: 17px; }
+  body { margin: 0; background: var(--papel); color: var(--tinta); font-family: "Source Serif 4", Georgia, serif;
+         line-height: 1.5; font-variant-numeric: tabular-nums; }
+  a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+  :focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+  .pagina { max-width: 54rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+  header h1 { font-size: 2.6rem; line-height: 1.05; font-weight: 700; margin: 0 0 0.6rem; font-variation-settings: "opsz" 60; }
+  .lead { margin: 0; max-width: 44rem; }
+  .pequeno { color: var(--cinza); font-size: 0.9rem; margin: 0.35rem 0 0; }
+
+  nav.abas { display: flex; gap: 1.75rem; margin: 2.2rem 0 0; border-bottom: 1px solid var(--linha); flex-wrap: wrap; }
+  nav.abas button, nav.abas a { font: inherit; font-size: 1.05rem; background: none; border: 0; color: var(--cinza);
+    padding: 0 0 0.55rem; margin-bottom: -1px; cursor: pointer; border-bottom: 2px solid transparent; text-decoration: none; }
+  nav.abas [aria-selected="true"] { color: var(--tinta); border-bottom-color: var(--tinta); font-weight: 600; }
+  [hidden] { display: none !important; }
+
+  .filtros { display: flex; flex-wrap: wrap; gap: 0.7rem 1.1rem; align-items: center; margin: 1.1rem 0 0.4rem; font-size: 0.92rem; }
+  .filtros input[type=search], .filtros input[type=text], .filtros select {
+    font: inherit; color: var(--tinta); background: var(--papel); border: 1px solid var(--linha); border-radius: 3px; padding: 0.3rem 0.5rem; }
+  .filtros input[type=search] { flex: 1 1 18rem; }
+  .filtros label { color: var(--cinza); display: inline-flex; gap: 0.4rem; align-items: center; }
+  .contagem { color: var(--cinza); font-size: 0.9rem; margin: 0.4rem 0 0; min-height: 1.4em; }
+
+  .ano { display: grid; grid-template-columns: var(--margem) 1fr; border-top: 1px solid var(--linha); padding: 1rem 0 0.4rem; }
+  .ano > h2 { font-size: 1.6rem; line-height: 1; font-weight: 600; margin: 0; padding-top: 0.1rem; }
+  .itens { list-style: none; margin: 0; padding: 0; }
+  .item { padding: 0 0 0.95rem; }
+  .item h3 { font-size: 1.04rem; font-weight: 600; margin: 0; line-height: 1.35; }
+  .item h3 a { color: var(--tinta); text-decoration: none; }
+  .item h3 a:hover { color: var(--link); text-decoration: underline; }
+  .autores { font-size: 0.92rem; margin: 0.15rem 0 0; }
+  .autores b { font-weight: 600; }
+  .meta { color: var(--cinza); font-size: 0.88rem; margin: 0.15rem 0 0; }
+  .meta > span + span::before { content: ""; display: inline-block; width: 0.85rem; }
+  .mais { font: inherit; margin: 0.5rem 0 0 var(--margem); padding: 0.35rem 0.9rem; border: 1px solid var(--linha);
+          background: var(--papel); color: var(--tinta); border-radius: 3px; cursor: pointer; }
+
+  .bloco { margin: 2.4rem 0 0; }
+  .bloco h2 { font-size: 1.35rem; margin: 0 0 0.25rem; }
+  .bloco > p { margin: 0 0 0.8rem; max-width: 44rem; }
+  .grafico svg { width: 100%; height: auto; display: block; }
+  .grafico text { font-family: "Source Serif 4", Georgia, serif; fill: var(--cinza); font-size: 12px; }
+  .legenda { display: flex; flex-wrap: wrap; gap: 0.4rem 1.2rem; font-size: 0.88rem; color: var(--cinza); margin: 0.4rem 0 0; }
+  .legenda i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 0.35rem; vertical-align: -1px; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.92rem; }
+  th { text-align: left; font-weight: 600; border-bottom: 1px solid var(--tinta); padding: 0.3rem 0.5rem 0.3rem 0; }
+  td { border-bottom: 1px solid var(--linha); padding: 0.3rem 0.5rem 0.3rem 0; vertical-align: middle; }
+  td.n, th.n { text-align: right; }
+  .barra { height: 8px; background: var(--s1); border-radius: 0 4px 4px 0; min-width: 1px; }
+  .rolagem { overflow-x: auto; }
+  footer { margin-top: 3rem; border-top: 1px solid var(--linha); padding-top: 1rem; color: var(--cinza); font-size: 0.88rem; max-width: 44rem; }
+  footer p { margin: 0 0 0.6rem; }
+  @media (max-width: 640px) {
+    html { font-size: 16px; } header h1 { font-size: 2rem; }
+    .ano { grid-template-columns: 1fr; gap: 0.4rem; } .mais { margin-left: 0; }
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+  <header>
+    <h1>Acervo da física no Brasil</h1>
+    <p class="lead" id="lead">Carregando…</p>
+    <p class="pequeno" id="atualizado"></p>
+  </header>
+
+  <nav class="abas" role="tablist">
+    <button role="tab" data-aba="buscar" aria-selected="true">Buscar no acervo</button>
+    <button role="tab" data-aba="perfil" aria-selected="false">Perfil da física brasileira</button>
+    <a href="radar/">Radar diário: concursos e novidades</a>
+  </nav>
+
+  <section id="aba-buscar">
+    <div class="filtros">
+      <input type="search" id="f-busca" placeholder="Título, autor, instituição ou revista" aria-label="Buscar">
+      <label>de <select id="f-de" aria-label="Ano inicial"></select></label>
+      <label>até <select id="f-ate" aria-label="Ano final"></select></label>
+      <select id="f-cat" aria-label="Tipo">
+        <option value="">Todos os tipos</option><option>artigo</option><option>conferência</option><option>preprint</option>
+        <option>tese/dissertação</option><option>livro/capítulo</option><option>outros</option>
+      </select>
+      <select id="f-def" aria-label="Definição de física">
+        <option value="">Física por assunto ou departamento</option>
+        <option value="a">Física pelo assunto (área de física)</option>
+        <option value="d">Física pelo departamento</option>
+        <option value="p">Publicado em periódico de física matemática</option>
+        <option value="ad">Pelo assunto e pelo departamento</option>
+      </select>
+      <label><input type="checkbox" id="f-oa"> Só acesso aberto</label>
+      <label><input type="checkbox" id="f-colab"> Esconder colaborações com 100 ou mais autores</label>
+    </div>
+    <p class="contagem" id="contagem" aria-live="polite"></p>
+    <main id="lista"></main>
+  </section>
+
+  <section id="aba-perfil" hidden>
+    <div id="perfil"></div>
+  </section>
+
+  <footer>
+    <p>Os trabalhos vêm do OpenAlex, catálogo aberto de publicações científicas. Entra todo trabalho com pelo menos um autor afiliado a uma instituição brasileira que seja de física por assunto (a área "Physics and Astronomy" está entre os tópicos que o OpenAlex atribui ao trabalho) ou por departamento (a afiliação desse autor cita física ou physics; educação física e fisioterapia ficam de fora). Entram também os trabalhos em periódicos de física matemática (como J. Math. Phys., Comm. Math. Phys. e J. Phys. A), que o OpenAlex costuma classificar como matemática.</p>
+    <p>Nenhuma base é completa. O OpenAlex perde parte dos anais de eventos, das revistas brasileiras menores e dos trabalhos antigos, e as afiliações antes de 2000 são falhas: o crescimento aparente nos anos 1990 mistura produção real com indexação melhor. A classificação por assunto é automática e erra nas fronteiras com química, materiais e engenharia.</p>
+    <p>Os links levam à página da revista, ao DOI, ao arXiv e, quando existe, a uma versão de acesso aberto. Dados do OpenAlex sob CC0; pós-graduação a partir dos dados abertos da CAPES.</p>
+  </footer>
+</div>
+
+<script>
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const fmt = n => n == null ? "–" : Number(n).toLocaleString("pt-BR");
+const pct = v => v == null ? "–" : `${Math.round(v * 100)}%`;
+const E = { indice: null, perfil: null, cache: {}, carregando: new Set(), visiveis: 150, resultado: [] };
+const COL = {};
+
+async function json(url) { const r = await fetch(url, {cache: "no-cache"}); if (!r.ok) throw new Error(`${url}: HTTP ${r.status}`); return r.json(); }
+
+async function iniciar() {
+  try { E.indice = await json("dados/indice.json"); }
+  catch (e) { $("lead").textContent = "Os dados do acervo ainda não foram gerados. A primeira atualização automática cria esses arquivos."; return; }
+  E.indice.colunas.forEach((c, i) => COL[c] = i);
+  const anos = Object.keys(E.indice.anos).filter(a => a !== "antes-1990").map(Number).sort((a, b) => a - b);
+  const ult = anos[anos.length - 1], prim = E.indice.anos["antes-1990"] ? "antes-1990" : anos[0];
+  $("lead").textContent = `${fmt(E.indice.total)} trabalhos de física com pelo menos um autor de instituição brasileira, com links para onde estão publicados.`;
+  const t = new Date(E.indice.atualizado_em);
+  $("atualizado").textContent = `Atualizado em ${t.toLocaleDateString("pt-BR", {day: "numeric", month: "long", year: "numeric", timeZone: "America/Sao_Paulo"})}. Novos trabalhos entram todo dia; os dois anos mais recentes são revistos inteiros todo domingo.`;
+  const opcoes = [...(E.indice.anos["antes-1990"] ? [["antes-1990", "antes de 1990"]] : []), ...anos.map(a => [a, a])];
+  for (const id of ["f-de", "f-ate"]) $(id).innerHTML = opcoes.map(([v, r]) => `<option value="${v}">${r}</option>`).join("");
+  $("f-de").value = String(Math.max(anos[0], ult - 4)); $("f-ate").value = String(ult);
+  document.querySelectorAll(".filtros input, .filtros select").forEach(el => el.addEventListener("input", () => { E.visiveis = 150; buscar(); }));
+  buscar();
+}
+
+function anosSelecionados() {
+  const ordem = Object.keys(E.indice.anos).sort((a, b) => (a === "antes-1990" ? -1 : b === "antes-1990" ? 1 : a - b));
+  const i = ordem.indexOf($("f-de").value), j = ordem.indexOf($("f-ate").value);
+  return ordem.slice(Math.min(i, j), Math.max(i, j) + 1);
+}
+
+async function carregarAnos(anos) {
+  const faltam = anos.filter(a => !E.cache[a]);
+  let feitos = 0;
+  await Promise.all(faltam.map(async a => {
+    E.cache[a] = await json(`dados/anos/${a}.json`);
+    feitos++; $("contagem").textContent = `Carregando ${feitos} de ${faltam.length} anos…`;
+  }));
+}
+
+let geracao = 0;
+async function buscar() {
+  const minha = ++geracao, anos = anosSelecionados();
+  await carregarAnos(anos);
+  if (minha !== geracao) return;
+  const termos = ($("f-busca").value || "").toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g, "").split(/\s+/).filter(Boolean);
+  const cat = $("f-cat").value, def = $("f-def").value, oa = $("f-oa").checked, colab = $("f-colab").checked;
+  const res = [];
+  for (const a of anos.slice().reverse()) for (const r of E.cache[a]) {
+    if (cat && r[COL.categoria] !== cat) continue;
+    if (def === "ad" ? !(r[COL.def].includes("a") && r[COL.def].includes("d")) : (def && !r[COL.def].includes(def))) continue;
+    if (oa && !r[COL.oa_url]) continue;
+    if (colab && r[COL.n_autores] >= 100) continue;
+    if (termos.length) {
+      const alvo = [r[COL.titulo], (r[COL.autores] || []).join(" "), (r[COL.autores_br] || []).join(" "), (r[COL.insts] || []).join(" "), r[COL.veiculo]]
+        .join(" ").toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+      if (!termos.every(t => alvo.includes(t))) continue;
+    }
+    res.push(r);
+  }
+  E.resultado = res; desenharLista();
+}
+
+function linha(r) {
+  const br = new Set(r[COL.autores_br] || []), aut = r[COL.autores] || [];
+  const autores = aut.map(a => br.has(a) ? `<b>${esc(a)}</b>` : esc(a)).join(", ") + (r[COL.n_autores] > aut.length ? ` e mais ${fmt(r[COL.n_autores] - aut.length)}` : "");
+  const doi = r[COL.doi], principal = doi ? `https://doi.org/${doi}` : (r[COL.link] || `https://openalex.org/${r[COL.id]}`);
+  const meta = [];
+  if (r[COL.veiculo]) meta.push(`<span>${esc(r[COL.veiculo])}</span>`);
+  if (r[COL.categoria] !== "artigo") meta.push(`<span>${esc(r[COL.categoria])}</span>`);
+  if (doi) meta.push(`<span><a href="https://doi.org/${esc(doi)}">DOI</a></span>`);
+  if (r[COL.arxiv]) meta.push(`<span><a href="https://arxiv.org/abs/${esc(r[COL.arxiv])}">arXiv:${esc(r[COL.arxiv])}</a></span>`);
+  if (r[COL.oa_url]) meta.push(`<span><a href="${esc(r[COL.oa_url])}">versão aberta</a></span>`);
+  meta.push(`<span><a href="https://openalex.org/${esc(r[COL.id])}">OpenAlex</a></span>`);
+  if (r[COL.citacoes]) meta.push(`<span>${fmt(r[COL.citacoes])} ${r[COL.citacoes] === 1 ? "citação" : "citações"}</span>`);
+  const insts = (r[COL.insts] || []).join("; ");
+  return `<li class="item"><h3><a href="${esc(principal)}">${esc(r[COL.titulo] || "(sem título)")}</a></h3>
+    <p class="autores">${autores}</p>${insts ? `<p class="meta">${esc(insts)}</p>` : ""}<p class="meta">${meta.join("")}</p></li>`;
+}
+
+function desenharLista() {
+  const res = E.resultado, mostrar = res.slice(0, E.visiveis);
+  $("contagem").textContent = res.length ? `${fmt(res.length)} trabalhos${res.length > mostrar.length ? `, mostrando ${fmt(mostrar.length)}` : ""}` : "";
+  if (!res.length) { $("lista").innerHTML = `<p class="pequeno">Nada encontrado. Amplie o intervalo de anos ou tire algum filtro.</p>`; return; }
+  const grupos = new Map();
+  for (const r of mostrar) { const k = r[COL.ano] && r[COL.ano] >= 1990 ? r[COL.ano] : (r[COL.ano] || "s/d"); if (!grupos.has(k)) grupos.set(k, []); grupos.get(k).push(r); }
+  $("lista").innerHTML = [...grupos].map(([a, rs]) => `<section class="ano"><h2>${esc(a)}</h2><ul class="itens">${rs.map(linha).join("")}</ul></section>`).join("")
+    + (res.length > mostrar.length ? `<button class="mais" id="mais">Mostrar mais ${fmt(Math.min(150, res.length - mostrar.length))}</button>` : "");
+  if ($("mais")) $("mais").onclick = () => { E.visiveis += 150; desenharLista(); };
+  if (window.renderMathInElement) renderMathInElement($("lista"), {delimiters: [{left: "$", right: "$", display: false}], throwOnError: false});
+}
+
+/* ---------- perfil ---------- */
+function eixoY(max, h, y0, x0, x1, fmtv) {
+  const passo = max <= 1 ? 0.25 : Math.pow(10, Math.floor(Math.log10(max))) * (max / Math.pow(10, Math.floor(Math.log10(max))) > 5 ? 2 : 1);
+  const top = Math.ceil(max / passo) * passo; let s = "";
+  for (let v = 0; v <= top + 1e-9; v += passo) {
+    const y = y0 + h - h * v / top;
+    s += `<line x1="${x0}" x2="${x1}" y1="${y}" y2="${y}" stroke="var(--linha)" ${v === 0 ? 'stroke="var(--cinza)"' : ""}/><text x="${x0 - 6}" y="${y + 4}" text-anchor="end">${fmtv(v)}</text>`;
+  }
+  return [s, top];
+}
+function rotulosX(anos, x, y) {
+  return anos.map((a, i) => (a % 5 === 0) ? `<text x="${x(i)}" y="${y}" text-anchor="middle">${a}</text>` : "").join("");
+}
+function barrasEmpilhadas(anos, series, cores) {
+  const W = 860, H = 300, x0 = 52, y0 = 12, w = W - x0 - 8, h = H - 44, n = anos.length, bw = w / n;
+  const tot = anos.map((_, i) => series.reduce((s, [, v]) => s + v[i], 0));
+  const [grade, top] = eixoY(Math.max(...tot), h, y0, x0, W - 8, v => fmt(v));
+  let barras = "";
+  anos.forEach((a, i) => {
+    let acum = 0;
+    series.forEach(([nome, v], k) => {
+      const alt = h * v[i] / top, y = y0 + h - h * (acum + v[i]) / top;
+      barras += `<rect x="${x0 + i * bw + 1}" y="${y}" width="${Math.max(1, bw - 2)}" height="${Math.max(0, alt - (k ? 1 : 0))}" fill="${cores[k]}"><title>${a}, ${nome}: ${fmt(v[i])} (total ${fmt(tot[i])})</title></rect>`;
+      acum += v[i];
+    });
+  });
+  return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Artigos por ano">${grade}${barras}${rotulosX(anos, i => x0 + i * bw + bw / 2, H - 14)}</svg>`;
+}
+function linhas(anos, series, cores, fmtv, max) {
+  const W = 860, H = 260, x0 = 52, y0 = 12, w = W - x0 - 90, h = H - 44, n = anos.length;
+  const [grade, top] = eixoY(max ?? Math.max(...series.flatMap(([, v]) => v.filter(x => x != null))), h, y0, x0, x0 + w, fmtv);
+  const x = i => x0 + (w * i) / (n - 1), y = v => y0 + h - h * v / top;
+  let s = "";
+  series.forEach(([nome, v], k) => {
+    const pts = v.map((val, i) => val == null ? null : [x(i), y(val), anos[i], val]).filter(Boolean);
+    s += `<path d="${pts.map((p, i) => `${i ? "L" : "M"}${p[0]} ${p[1]}`).join(" ")}" fill="none" stroke="${cores[k]}" stroke-width="2"/>`;
+    s += pts.map(p => `<circle cx="${p[0]}" cy="${p[1]}" r="6" fill="transparent"><title>${p[2]}, ${nome}: ${fmtv(p[3])}</title></circle>`).join("");
+    const u = pts[pts.length - 1]; s += `<circle cx="${u[0]}" cy="${u[1]}" r="4" fill="${cores[k]}"/><text x="${u[0] + 8}" y="${u[1] + 4}" style="fill:var(--tinta)">${fmtv(u[3])}</text>`;
+  });
+  return `<svg viewBox="0 0 ${W} ${H}" role="img">${grade}${s}${rotulosX(anos, x, H - 14)}</svg>`;
+}
+function faisca(v) {
+  const W = 120, H = 24, m = Math.max(...v) || 1;
+  return `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" aria-hidden="true"><path d="${v.map((x, i) => `${i ? "L" : "M"}${(W - 4) * i / (v.length - 1) + 2} ${H - 2 - (H - 4) * x / m}`).join(" ")}" fill="none" stroke="var(--s1)" stroke-width="1.5"/></svg>`;
+}
+const legenda = (nomes, cores) => `<div class="legenda">${nomes.map((n, i) => `<span><i style="background:${cores[i]}"></i>${esc(n)}</span>`).join("")}</div>`;
+const PAISES = {US:"Estados Unidos",DE:"Alemanha",FR:"França",IT:"Itália",GB:"Reino Unido",ES:"Espanha",PT:"Portugal",AR:"Argentina",CN:"China",CL:"Chile",MX:"México",CH:"Suíça",JP:"Japão",RU:"Rússia",CA:"Canadá",IN:"Índia",NL:"Países Baixos",PL:"Polônia",CO:"Colômbia",KR:"Coreia do Sul",AU:"Austrália",BE:"Bélgica",AT:"Áustria",CZ:"Tchéquia",SE:"Suécia",IL:"Israel",TR:"Turquia",ZA:"África do Sul",IR:"Irã",GR:"Grécia",FI:"Finlândia",DK:"Dinamarca",UA:"Ucrânia",PE:"Peru",VE:"Venezuela",UY:"Uruguai",CU:"Cuba",HU:"Hungria",PK:"Paquistão",SA:"Arábia Saudita",EG:"Egito",TW:"Taiwan",NO:"Noruega",IE:"Irlanda",NZ:"Nova Zelândia"};
+
+async function perfil() {
+  if (E.perfil) return;
+  try { E.perfil = await json("dados/perfil.json"); } catch (e) { $("perfil").innerHTML = `<p class="pequeno">O perfil ainda não foi gerado.</p>`; return; }
+  const P = E.perfil, anos = P.anos, u = anos.length - 1, C = ["var(--s1)", "var(--s3)", "var(--s2)"];
+  const d = P.artigos_por_definicao;
+  const comp = [["só pelo assunto ou periódico", d["só assunto (área de física)"]], ["pelas duas definições", d["assunto e departamento"]], ["só pelo departamento", d["só departamento de física"]]];
+  let h = `<div class="bloco"><h2>Artigos por ano</h2>
+    <p>Em ${anos[u]}, ${fmt(d["assunto ou departamento"][u])} artigos em revistas tinham pelo menos um autor de instituição brasileira e eram de física por alguma das duas definições. As definições concordam em só ${pct(d["assunto e departamento"][u] / d["assunto ou departamento"][u])} deles: muita física sai de departamentos de química, materiais e engenharia, e muitos físicos publicam em outras áreas. Parte da diferença também vem de afiliações registradas sem o departamento, que a definição por departamento não reconhece.</p>
+    <div class="grafico">${barrasEmpilhadas(anos, comp, C)}</div>${legenda(comp.map(c => c[0]), C)}</div>`;
+  const fr = [["coautoria internacional", P.fracao_internacional], ["acesso aberto", P.fracao_acesso_aberto], ["colaborações de 100+ autores", P.fracao_colab_grande]];
+  h += `<div class="bloco"><h2>Internacionalização e acesso aberto</h2>
+    <p>Fração dos artigos de cada ano. A coautoria internacional passou de ${pct(P.fracao_internacional[0])} em ${anos[0]} para ${pct(P.fracao_internacional[u])} em ${anos[u]}.</p>
+    <div class="grafico">${linhas(anos, fr, C, pct, 1)}</div>${legenda(fr.map(c => c[0]), C)}</div>`;
+  const subs = Object.entries(P.subareas).sort((a, b) => b[1][u] - a[1][u]);
+  h += `<div class="bloco"><h2>Subáreas</h2><p>Subárea principal atribuída pelo OpenAlex, para os artigos de física por assunto. Linha: ${anos[0]} a ${anos[u]}.</p>
+    <div class="rolagem"><table><thead><tr><th>Subárea</th><th class="n">${anos[u]}</th><th class="n">${anos[u - 10]}</th><th>Evolução</th></tr></thead><tbody>
+    ${subs.map(([s, v]) => `<tr><td>${esc(s)}</td><td class="n">${fmt(v[u])}</td><td class="n">${fmt(v[u - 10])}</td><td>${faisca(v)}</td></tr>`).join("")}</tbody></table></div></div>`;
+  const inst = P.instituicoes_ultimos_10_anos, mx = inst[0][1];
+  h += `<div class="bloco"><h2>Instituições</h2><p>Artigos de ${P.periodo_instituicoes[0]} a ${P.periodo_instituicoes[1]}, contando cada trabalho uma vez para cada instituição brasileira que aparece nele. Institutos aparecem também separados quando o OpenAlex os registra assim (o Instituto de Física de São Carlos vem junto com a USP em 96% dos trabalhos).</p>
+    <div class="rolagem"><table><thead><tr><th>Instituição</th><th class="n">Artigos</th><th style="width:30%"></th></tr></thead><tbody>
+    ${inst.map(([n, v]) => `<tr><td>${esc(n)}</td><td class="n">${fmt(v)}</td><td><div class="barra" style="width:${100 * v / mx}%"></div></td></tr>`).join("")}</tbody></table></div></div>`;
+  const pa = P.paises_parceiros_ultimos_10_anos;
+  h += `<div class="bloco"><h2>Países parceiros</h2><p>Artigos de ${P.periodo_instituicoes[0]} a ${P.periodo_instituicoes[1]} com coautor de cada país.</p>
+    <div class="rolagem"><table><thead><tr><th>País</th><th class="n">Artigos</th><th style="width:30%"></th></tr></thead><tbody>
+    ${pa.map(([c, v]) => `<tr><td>${esc(PAISES[c] || c)}</td><td class="n">${fmt(v)}</td><td><div class="barra" style="width:${100 * v / pa[0][1]}%"></div></td></tr>`).join("")}</tbody></table></div></div>`;
+  if (P.capes) {
+    const K = P.capes, ys = Object.keys(K.titulados_doutorado_por_ano);
+    h += `<div class="bloco"><h2>Pós-graduação</h2>
+      <p>Doutores titulados na área de Astronomia/Física da CAPES, ao lado dos artigos de física com autor de instituição brasileira. A razão entre os dois é só uma escala: os artigos incluem docentes, pós-docs e outros departamentos, então ela não mede a produtividade de um programa.</p>
+      <div class="rolagem"><table><thead><tr><th>Ano</th><th class="n">Doutores titulados</th><th class="n">Artigos</th></tr></thead><tbody>
+      ${ys.map(a => `<tr><td>${a}</td><td class="n">${fmt(K.titulados_doutorado_por_ano[a])}</td><td class="n">${fmt(K.artigos_por_ano[a])}</td></tr>`).join("")}</tbody></table></div>
+      <p style="margin-top:1.2rem">Por instituição, ${K.periodo[0]}–${K.periodo[1]}, as 30 que mais titularam doutores em física:</p>
+      <div class="rolagem"><table><thead><tr><th>Instituição</th><th class="n">Doutores titulados</th><th class="n">Artigos</th><th class="n">Artigos por doutor</th></tr></thead><tbody>
+      ${K.por_instituicao.map(r => `<tr><td>${esc(r.SG_ENTIDADE_ENSINO)}</td><td class="n">${fmt(r.titulados)}</td><td class="n">${fmt(r.artigos_2013_2024)}</td><td class="n">${r.artigos_por_doutor_titulado == null ? "–" : String(r.artigos_por_doutor_titulado).replace(".", ",")}</td></tr>`).join("")}</tbody></table></div></div>`;
+  }
+  $("perfil").innerHTML = h;
+}
+
+document.querySelectorAll("nav.abas button").forEach(b => b.addEventListener("click", () => {
+  document.querySelectorAll("nav.abas button").forEach(o => o.setAttribute("aria-selected", o === b));
+  $("aba-buscar").hidden = b.dataset.aba !== "buscar"; $("aba-perfil").hidden = b.dataset.aba !== "perfil";
+  if (b.dataset.aba === "perfil") perfil();
+}));
+window.addEventListener("load", iniciar);
+</script>
+</body>
+</html>

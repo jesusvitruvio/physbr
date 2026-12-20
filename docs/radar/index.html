@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Radar da física no Brasil</title>
+<meta name="description" content="Concursos docentes, oportunidades e publicações recentes da física brasileira, atualizados todo dia.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --papel: #ffffff;
+    --tinta: #1c1f24;
+    --cinza: #6b7280;
+    --linha: #dadde2;
+    --link: #1f4e9a;
+    --novo: #0e7c66;
+    --novo-fundo: #e8f4f1;
+    --margem: 7.5rem;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --papel: #16181c; --tinta: #e6e7ea; --cinza: #9aa0aa; --linha: #2d3139; --link: #8fb3ef; --novo: #4cc3a6; --novo-fundo: #18302b; }
+  }
+  * { box-sizing: border-box; }
+  html { font-size: 17px; }
+  body {
+    margin: 0; background: var(--papel); color: var(--tinta);
+    font-family: "Source Serif 4", Georgia, serif; line-height: 1.5;
+    font-variant-numeric: tabular-nums;
+  }
+  a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+  a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+  .pagina { max-width: 52rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+
+  header h1 {
+    font-size: 2.6rem; line-height: 1.05; font-weight: 700; letter-spacing: -0.01em;
+    margin: 0 0 0.6rem; font-variation-settings: "opsz" 60;
+  }
+  .edicao { color: var(--cinza); margin: 0; }
+  .fontes { margin: 0.25rem 0 0; color: var(--cinza); font-size: 0.9rem; }
+  .fontes .falha { color: #b42318; }
+
+  nav.abas { display: flex; gap: 1.75rem; margin: 2.2rem 0 0; border-bottom: 1px solid var(--linha); flex-wrap: wrap; }
+  nav.abas button {
+    font: inherit; font-size: 1.05rem; background: none; border: 0; color: var(--cinza);
+    padding: 0 0 0.55rem; margin-bottom: -1px; cursor: pointer; border-bottom: 2px solid transparent;
+  }
+  nav.abas button[aria-selected="true"] { color: var(--tinta); border-bottom-color: var(--tinta); font-weight: 600; }
+  nav.abas .n { font-size: 0.85rem; color: var(--cinza); font-weight: 400; margin-left: 0.25rem; }
+
+  .filtros { display: flex; flex-wrap: wrap; gap: 0.75rem 1.25rem; align-items: center; margin: 1.1rem 0 0.4rem; font-size: 0.92rem; }
+  .filtros input[type=search], .filtros select {
+    font: inherit; color: var(--tinta); background: var(--papel); border: 1px solid var(--linha);
+    border-radius: 3px; padding: 0.3rem 0.5rem;
+  }
+  .filtros input[type=search] { flex: 1 1 14rem; }
+  .filtros label { color: var(--cinza); display: inline-flex; gap: 0.4rem; align-items: center; }
+  .contagem { color: var(--cinza); font-size: 0.9rem; margin: 0.4rem 0 0; }
+
+  /* sumário com a data na margem */
+  .dia { display: grid; grid-template-columns: var(--margem) 1fr; border-top: 1px solid var(--linha); padding: 1rem 0 0.4rem; }
+  .dia:first-of-type { border-top: 0; }
+  .dia > time { color: var(--cinza); font-size: 0.95rem; padding-top: 0.1rem; }
+  .dia > time strong { display: block; color: var(--tinta); font-size: 1.6rem; line-height: 1; font-weight: 600; }
+  .itens { list-style: none; margin: 0; padding: 0; }
+  .item { padding: 0 0 0.9rem 0.85rem; border-left: 2px solid transparent; margin-left: -0.85rem; }
+  .item.e-novo { border-left-color: var(--novo); }
+  .item h3 { font-size: 1.05rem; font-weight: 600; margin: 0; line-height: 1.35; }
+  .item h3 a { color: var(--tinta); text-decoration: none; }
+  .item h3 a:hover { color: var(--link); text-decoration: underline; }
+  .meta { color: var(--cinza); font-size: 0.9rem; margin: 0.15rem 0 0; }
+  .meta span + span::before { content: ""; display: inline-block; width: 0.9rem; }
+  .meta .vencido { text-decoration: line-through; }
+  .selo { color: var(--novo); background: var(--novo-fundo); font-size: 0.8rem; padding: 0 0.35rem; border-radius: 2px; margin-left: 0.35rem; font-weight: 600; white-space: nowrap; }
+  .resumo { font-size: 0.92rem; margin: 0.25rem 0 0; max-width: 42rem; }
+  .autores { font-size: 0.92rem; margin: 0.15rem 0 0; }
+  .autores b { font-weight: 600; }
+  .vazio { color: var(--cinza); padding: 2rem 0; }
+
+  footer { margin-top: 3rem; border-top: 1px solid var(--linha); padding-top: 1rem; color: var(--cinza); font-size: 0.88rem; max-width: 42rem; }
+  footer p { margin: 0 0 0.6rem; }
+
+  @media (max-width: 640px) {
+    html { font-size: 16px; }
+    header h1 { font-size: 2rem; }
+    .dia { grid-template-columns: 1fr; gap: 0.3rem; }
+    .dia > time strong { display: inline; font-size: 1.15rem; margin-right: 0.3rem; }
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+  <header>
+    <h1>Radar da física no Brasil</h1>
+    <p class="edicao" id="edicao">Carregando…</p>
+    <p class="fontes" id="fontes"></p>
+    <p class="fontes"><a href="../">Acervo histórico e perfil da física brasileira</a></p>
+  </header>
+
+  <nav class="abas" role="tablist">
+    <button role="tab" data-aba="concursos" aria-selected="true">Concursos docentes<span class="n" id="n-concursos"></span></button>
+    <button role="tab" data-aba="publicacoes" aria-selected="false">Publicações<span class="n" id="n-publicacoes"></span></button>
+    <button role="tab" data-aba="oportunidades" aria-selected="false">Outras oportunidades<span class="n" id="n-oportunidades"></span></button>
+  </nav>
+
+  <div class="filtros" id="filtros"></div>
+  <p class="contagem" id="contagem"></p>
+  <main id="lista"></main>
+
+  <footer>
+    <p>Concursos e oportunidades vêm dos posts da Sociedade Brasileira de Física (desde 2024). Tipo, subárea, número de vagas e prazo são lidos do texto do post por regras simples e erram com frequência: confira sempre o edital.</p>
+    <p>Publicações vêm do INSPIRE-HEP: trabalhos dos últimos 45 dias com pelo menos um autor afiliado a uma instituição brasileira cadastrada lá. O INSPIRE cobre física de altas energias, gravitação, astrofísica, física matemática e áreas próximas; matéria condensada e outras áreas ficam quase todas de fora.</p>
+    <p>A faixa verde à esquerda marca o que apareceu pela primeira vez na atualização mais recente.</p>
+  </footer>
+</div>
+
+<script>
+const MESES = ["jan","fev","mar","abr","mai","jun","jul","ago","set","out","nov","dez"];
+const estado = { aba: "concursos", dados: {}, status: null, f: {} };
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const dataCurta = iso => { const [a,m,d] = iso.split("-"); return `${+d} ${MESES[+m-1]} ${a}`; };
+const hojeISO = () => estado.status ? estado.status.atualizado_em.slice(0,10) : "";
+
+async function carregar() {
+  const nomes = ["concursos","publicacoes","oportunidades","status"];
+  const res = await Promise.all(nomes.map(n => fetch(`data/${n}.json`, {cache: "no-cache"}).then(r => r.ok ? r.json() : null).catch(() => null)));
+  nomes.forEach((n, i) => { if (n === "status") estado.status = res[i]; else estado.dados[n] = res[i] || []; });
+  const st = estado.status;
+  if (st) {
+    const t = new Date(st.atualizado_em);
+    $("edicao").textContent = `Atualizado em ${t.toLocaleDateString("pt-BR", {day:"numeric", month:"long", year:"numeric", timeZone:"America/Sao_Paulo"})}, às ${t.toLocaleTimeString("pt-BR", {hour:"2-digit", minute:"2-digit", timeZone:"America/Sao_Paulo"})} (horário de Brasília). Atualiza todo dia de manhã.`;
+    $("fontes").innerHTML = Object.entries(st.fontes).map(([k, v]) => v.ok
+      ? `${esc(k)}: ${v.itens} itens`
+      : `<span class="falha">${esc(k)} falhou nesta atualização; mostrando os dados da anterior</span>`).join("; ");
+  } else {
+    $("edicao").textContent = "Ainda não há dados: a primeira atualização não rodou.";
+  }
+  for (const n of ["concursos","publicacoes","oportunidades"]) {
+    const novos = estado.dados[n].filter(x => x.visto_em === hojeISO()).length;
+    $(`n-${n}`).textContent = novos ? `${estado.dados[n].length}, ${novos} novos` : estado.dados[n].length;
+  }
+  montarFiltros(); desenhar();
+}
+
+function opcoes(lista) { return lista.map(v => `<option value="${esc(v)}">${esc(v)}</option>`).join(""); }
+function unicos(arr) { return [...new Set(arr.filter(Boolean))].sort((a,b) => a.localeCompare(b, "pt-BR")); }
+
+function montarFiltros() {
+  const d = estado.dados[estado.aba]; let h = `<input type="search" id="f-busca" placeholder="Buscar no título, instituição ou autor" aria-label="Buscar">`;
+  if (estado.aba === "concursos") {
+    h += `<select id="f-sub" aria-label="Subárea"><option value="">Todas as subáreas</option>${opcoes(unicos(d.map(x => x.subarea)))}</select>`;
+    h += `<select id="f-tipo" aria-label="Tipo de vaga"><option value="">Todos os tipos</option>${opcoes(unicos(d.map(x => x.tipo)))}</select>`;
+    h += `<label><input type="checkbox" id="f-aberto"> Só com prazo em aberto</label>`;
+  } else if (estado.aba === "publicacoes") {
+    h += `<select id="f-cat" aria-label="Categoria arXiv"><option value="">Todas as categorias</option>${opcoes(unicos(d.map(x => x.categoria_arxiv)))}</select>`;
+    h += `<select id="f-inst" aria-label="Instituição"><option value="">Todas as instituições</option>${opcoes(unicos(d.flatMap(x => x.instituicoes_br)))}</select>`;
+    h += `<label><input type="checkbox" id="f-colab"> Incluir colaborações com mais de 50 autores</label>`;
+  } else {
+    h += `<select id="f-tipo" aria-label="Tipo"><option value="">Todos os tipos</option>${opcoes(unicos(d.map(x => x.tipo)))}</select>`;
+  }
+  h += `<label><input type="checkbox" id="f-novos"> Só novos</label>`;
+  $("filtros").innerHTML = h;
+  $("filtros").querySelectorAll("input, select").forEach(el => el.addEventListener("input", desenhar));
+}
+
+function val(id) { const el = $(id); return el ? (el.type === "checkbox" ? el.checked : el.value) : null; }
+
+function filtrar() {
+  const busca = (val("f-busca") || "").toLocaleLowerCase("pt-BR"), hoje = hojeISO();
+  return estado.dados[estado.aba].filter(x => {
+    if (val("f-novos") && x.visto_em !== hoje) return false;
+    if (val("f-sub") && x.subarea !== val("f-sub")) return false;
+    if (val("f-tipo") && x.tipo !== val("f-tipo")) return false;
+    if (val("f-aberto") && !(x.prazo && x.prazo >= hoje)) return false;
+    if (val("f-cat") && x.categoria_arxiv !== val("f-cat")) return false;
+    if (val("f-inst") && !(x.instituicoes_br || []).includes(val("f-inst"))) return false;
+    if (estado.aba === "publicacoes" && !val("f-colab") && (x.n_autores || 0) > 50) return false;
+    if (busca) {
+      const alvo = [x.titulo, x.resumo, (x.autores || []).join(" "), (x.autores_br || []).join(" "), (x.instituicoes_br || []).join(" "), x.colaboracao].join(" ").toLocaleLowerCase("pt-BR");
+      if (!alvo.includes(busca)) return false;
+    }
+    return true;
+  });
+}
+
+function linhaConcurso(x, hoje) {
+  const meta = [`<span>${esc(x.tipo)}</span>`, `<span>${esc(x.subarea)}</span>`];
+  if (x.vagas) meta.push(`<span>${x.vagas} ${x.vagas > 1 ? "vagas" : "vaga"}</span>`);
+  if (x.prazo) meta.push(`<span class="${x.prazo < hoje ? "vencido" : ""}">inscrições até ${dataCurta(x.prazo)}</span>`);
+  return `<h3><a href="${esc(x.link)}">${esc(x.titulo)}</a>${x.visto_em === hoje ? '<span class="selo">novo</span>' : ""}</h3>
+    <p class="meta">${meta.join("")}</p><p class="resumo">${esc(x.resumo.slice(0, 220))}${x.resumo.length > 220 ? "…" : ""}</p>`;
+}
+function linhaOportunidade(x, hoje) {
+  return `<h3><a href="${esc(x.link)}">${esc(x.titulo)}</a>${x.visto_em === hoje ? '<span class="selo">novo</span>' : ""}</h3>
+    <p class="meta"><span>${esc(x.tipo)}</span></p>`;
+}
+function linhaPublicacao(x, hoje) {
+  const grande = (x.n_autores || 0) > 50;
+  const autores = grande ? `${esc(x.colaboracao || "Colaboração")} (${x.n_autores} autores)`
+    : (x.autores || []).map(a => (x.autores_br || []).includes(a) ? `<b>${esc(a)}</b>` : esc(a)).join(", ") + (x.n_autores > (x.autores || []).length ? ` e mais ${x.n_autores - x.autores.length}` : "");
+  const meta = [];
+  if (x.instituicoes_br?.length) meta.push(`<span>${esc(x.instituicoes_br.join("; "))}</span>`);
+  if (x.arxiv) meta.push(`<span><a href="https://arxiv.org/abs/${esc(x.arxiv)}">arXiv:${esc(x.arxiv)}</a>${x.categoria_arxiv ? ` [${esc(x.categoria_arxiv)}]` : ""}</span>`);
+  if (x.doi) meta.push(`<span><a href="https://doi.org/${esc(x.doi)}">DOI</a></span>`);
+  if (x.tipo && x.tipo !== "article") meta.push(`<span>${esc(x.tipo === "thesis" ? "tese" : x.tipo === "conference paper" ? "trabalho de conferência" : x.tipo)}</span>`);
+  return `<h3><a href="${esc(x.link)}">${esc(x.titulo)}</a>${x.visto_em === hoje ? '<span class="selo">novo</span>' : ""}</h3>
+    <p class="autores">${autores}</p><p class="meta">${meta.join("")}</p>`;
+}
+
+function desenhar() {
+  const itens = filtrar(), hoje = hojeISO();
+  const linha = {concursos: linhaConcurso, publicacoes: linhaPublicacao, oportunidades: linhaOportunidade}[estado.aba];
+  $("contagem").textContent = `${itens.length} ${itens.length === 1 ? "item" : "itens"}`;
+  if (!itens.length) { $("lista").innerHTML = `<p class="vazio">Nada com esses filtros. Limpe a busca ou desmarque alguma opção.</p>`; return; }
+  const grupos = new Map();
+  for (const x of itens) { const k = x.data || "sem data"; if (!grupos.has(k)) grupos.set(k, []); grupos.get(k).push(x); }
+  $("lista").innerHTML = [...grupos].map(([d, xs]) => {
+    const [a, m, dd] = d.split("-");
+    const rot = dd ? `<time datetime="${d}"><strong>${+dd}</strong>${MESES[+m-1]} ${a}</time>` : `<time>${esc(d)}</time>`;
+    return `<section class="dia">${rot}<ul class="itens">${xs.map(x => `<li class="item${x.visto_em === hoje ? " e-novo" : ""}">${linha(x, hoje)}</li>`).join("")}</ul></section>`;
+  }).join("");
+  if (window.renderMathInElement) renderMathInElement($("lista"), {delimiters: [{left: "$$", right: "$$", display: false}, {left: "$", right: "$", display: false}], throwOnError: false});
+}
+
+document.querySelectorAll("nav.abas button").forEach(b => b.addEventListener("click", () => {
+  estado.aba = b.dataset.aba;
+  document.querySelectorAll("nav.abas button").forEach(o => o.setAttribute("aria-selected", o === b));
+  montarFiltros(); desenhar();
+}));
+window.addEventListener("load", carregar);
+</script>
+</body>
+</html>
