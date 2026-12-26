@@ -1,0 +1,6386 @@
+[
+{
+"id": "inspire-3248184",
+"data": "2026-12-24",
+"titulo": "Supersymmetric Observables in All $\\mathcal{N}=2$ Superconformal Quivers at All Couplings",
+"autores": [
+"Bercini, Carlos",
+"Bozkurt, Deniz",
+"Komatsu, Shota",
+"Lefundes, Gabriel",
+"Pomoni, Elli"
+],
+"n_autores": 5,
+"autores_br": [
+"Lefundes, Gabriel"
+],
+"instituicoes_br": [
+"ICTP-SAIFR, Sao Paulo",
+"Sao Paulo, IFT"
+],
+"colaboracao": "",
+"arxiv": "2612.41340",
+"categoria_arxiv": "hep-th",
+"categorias": [
+"Theory-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3248184",
+"visto_em": "2026-12-25"
+},
+{
+"id": "inspire-3247685",
+"data": "2026-12-23",
+"titulo": "Precision measurement of the triple-product asymmetries in the decay $B_s^0 \\rightarrow ϕϕ$",
+"autores": [],
+"n_autores": 1195,
+"autores_br": [],
+"instituicoes_br": [],
+"colaboracao": "LHCb",
+"arxiv": "2612.38812",
+"categoria_arxiv": "hep-ex",
+"categorias": [
+"Experiment-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3247685",
+"visto_em": "2026-12-24"
+},
+{
+"id": "inspire-3247744",
+"data": "2026-12-23",
+"titulo": "Super-light sterile neutrinos with 207 days of JUNO data",
+"autores": [
+"de Holanda, Pedro C.",
+"Miranda, Marcos F.",
+"Nogueira, Guilherme A.",
+"Peres, Orlando L.G."
+],
+"n_autores": 4,
+"autores_br": [
+"de Holanda, Pedro C.",
+"Miranda, Marcos F.",
+"Nogueira, Guilherme A.",
+"Peres, Orlando L.G."
+],
+"instituicoes_br": [
+"Campinas State U."
+],
+"colaboracao": "",
+"arxiv": "2612.39111",
+"categoria_arxiv": "hep-ph",
+"categorias": [
+"Phenomenology-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3247744",
+"visto_em": "2026-12-24"
+},
+{
+"id": "inspire-3247600",
+"data": "2026-12-22",
+"titulo": "Massive Vacuum Fluctuations and Low-Frequency Metric Noise",
+"autores": [
+"Afshordi, Niayesh",
+"Freidel, Laurent",
+"von Gersdorff, Gero",
+"Oberfrank, Robin"
+],
+"n_autores": 4,
+"autores_br": [
+"von Gersdorff, Gero"
+],
+"instituicoes_br": [
+"Rio de Janeiro, Pont. U. Catol."
+],
+"colaboracao": "",
+"arxiv": "2612.37854",
+"categoria_arxiv": "hep-th",
+"categorias": [
+"Theory-HEP",
+"Gravitation and Cosmology",
+"Phenomenology-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3247600",
+"visto_em": "2026-12-24"
+},
+{
+"id": "inspire-3247025",
+"data": "2026-12-21",
+"titulo": "AdS Boundary Correlators from String Field Theory",
+"autores": [
+"Cho, Minjae",
+"Gomide, João",
+"Pitombo, Rodrigo S.",
+"Scheinpflug, Jaroslav"
+],
+"n_autores": 4,
+"autores_br": [
+"Gomide, João",
+"Pitombo, Rodrigo S."
+],
+"instituicoes_br": [
+"ICTP-SAIFR, Sao Paulo"
+],
+"colaboracao": "",
+"arxiv": "2612.35648",
+"categoria_arxiv": "hep-th",
+"categorias": [
+"Theory-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3247025",
+"visto_em": "2026-12-23"
+},
+{
+"id": "inspire-3247094",
+"data": "2026-12-21",
+"titulo": "Quantum Magic in Integrable Quantum Field Theories",
+"autores": [
+"Rajabpour, M.A."
+],
+"n_autores": 1,
+"autores_br": [
+"Rajabpour, M.A."
+],
+"instituicoes_br": [
+"Niteroi, Fluminense U."
+],
+"colaboracao": "",
+"arxiv": "2612.35971",
+"categoria_arxiv": "hep-th",
+"categorias": [
+"Theory-HEP",
+"Condensed Matter",
+"Quantum Physics"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3247094",
+"visto_em": "2026-12-23"
+},
+{
+"id": "inspire-3246741",
+"data": "2026-12-21",
+"titulo": "Holographic warm inflation: an explicit model and its confrontation with the CMB",
+"autores": [
+"O. Ramos, Rudnei"
+],
+"n_autores": 1,
+"autores_br": [
+"O. Ramos, Rudnei"
+],
+"instituicoes_br": [
+"Rio de Janeiro State U."
+],
+"colaboracao": "",
+"arxiv": "2612.33964",
+"categoria_arxiv": "hep-th",
+"categorias": [
+"Theory-HEP",
+"Astrophysics",
+"Phenomenology-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3246741",
+"visto_em": "2026-12-23"
+},
+{
+"id": "inspire-3246980",
+"data": "2026-12-21",
+"titulo": "Differential cross-section measurements of the low mass Drell--Yan process in $pp$ collisions at $\\sqrt{s} = 13$ TeV using the ATLAS detector at the LHC",
+"autores": [],
+"n_autores": 2809,
+"autores_br": [],
+"instituicoes_br": [],
+"colaboracao": "ATLAS",
+"arxiv": "2612.35250",
+"categoria_arxiv": "hep-ex",
+"categorias": [
+"Experiment-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3246980",
+"visto_em": "2026-12-23"
+},
+{
+"id": "inspire-3247019",
+"data": "2026-12-21",
+"titulo": "Improving searches for off-axis beam-produced dark matter at ICARUS",
+"autores": [
+"F.T. Airoldi, Lua",
+"Kelly, Kevin J.",
+"Machado, Pedro A.N.",
+"Nguyen, Kiet",
+"Funchal, Renata Zukanovich"
+],
+"n_autores": 5,
+"autores_br": [
+"F.T. Airoldi, Lua",
+"Funchal, Renata Zukanovich"
+],
+"instituicoes_br": [
+"Sao Paulo U."
+],
+"colaboracao": "",
+"arxiv": "2612.35603",
+"categoria_arxiv": "hep-ph",
+"categorias": [
+"Phenomenology-HEP",
+"Experiment-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3247019",
+"visto_em": "2026-12-23"
+},
+{
+"id": "inspire-3247030",
+"data": "2026-12-21",
+"titulo": "Quantum Imprints of Higgs and Light-Scalar CP Violation in $t\\bar{t}$ production",
+"autores": [
+"Gonçalves, Dorival",
+"Lessa, André",
+"Navarro, Alberto"
+],
+"n_autores": 3,
+"autores_br": [
+"Lessa, André"
+],
+"instituicoes_br": [
+"Sao Paulo U."
+],
+"colaboracao": "",
+"arxiv": "2612.35682",
+"categoria_arxiv": "hep-ph",
+"categorias": [
+"Phenomenology-HEP",
+"Experiment-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3247030",
+"visto_em": "2026-12-23"
+},
+{
+"id": "inspire-3247063",
+"data": "2026-12-21",
+"titulo": "Light-ray charge operator algebra",
+"autores": [
+"Casali, Eduardo",
+"Pozzi, Riccardo Giordana"
+],
+"n_autores": 2,
+"autores_br": [
+"Casali, Eduardo",
+"Pozzi, Riccardo Giordana"
+],
+"instituicoes_br": [
+"Sao Paulo U."
+],
+"colaboracao": "",
+"arxiv": "2612.35686",
+"categoria_arxiv": "hep-th",
+"categorias": [
+"Theory-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3247063",
+"visto_em": "2026-12-23"
+},
+{
+"id": "inspire-3247125",
+"data": "2026-12-21",
+"titulo": "Locality and the Multiparticle Spectrum in Celestial CFT",
+"autores": [
+"Mol, Igor"
+],
+"n_autores": 1,
+"autores_br": [
+"Mol, Igor"
+],
+"instituicoes_br": [
+"Juiz de Fora U."
+],
+"colaboracao": "",
+"arxiv": "2612.35730",
+"categoria_arxiv": "hep-th",
+"categorias": [
+"Theory-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3247125",
+"visto_em": "2026-12-23"
+},
+{
+"id": "inspire-3246175",
+"data": "2026-12-20",
+"titulo": "Self-dual Chern-Simons vortices on localized curved surfaces",
+"autores": [
+"Almeida, S.B.B.",
+"Veras, D.F.S.",
+"Silva, J.E.G.",
+"Almeida, C.A.S."
+],
+"n_autores": 4,
+"autores_br": [
+"Almeida, S.B.B.",
+"Veras, D.F.S.",
+"Silva, J.E.G.",
+"Almeida, C.A.S."
+],
+"instituicoes_br": [
+"Ceara U.",
+"UFCA, Juazeiro do Norte"
+],
+"colaboracao": "",
+"arxiv": "2612.32715",
+"categoria_arxiv": "hep-th",
+"categorias": [
+"Theory-HEP",
+"Math and Math Physics"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3246175",
+"visto_em": "2026-12-22"
+},
+{
+"id": "inspire-3246422",
+"data": "2026-12-20",
+"titulo": "Thermal basketball diagram for a charged scalar field at finite chemical potential",
+"autores": [
+"Ferreira, Matheus C.",
+"Câmara, Lucas G.",
+"O. Ramos, Rudnei"
+],
+"n_autores": 3,
+"autores_br": [
+"Ferreira, Matheus C.",
+"Câmara, Lucas G.",
+"O. Ramos, Rudnei"
+],
+"instituicoes_br": [
+"Rio de Janeiro State U.",
+"Rio de Janeiro, CBPF"
+],
+"colaboracao": "",
+"arxiv": "2612.33275",
+"categoria_arxiv": "hep-ph",
+"categorias": [
+"Phenomenology-HEP",
+"Theory-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3246422",
+"visto_em": "2026-12-22"
+},
+{
+"id": "inspire-3246423",
+"data": "2026-12-20",
+"titulo": "Hyperon pair spin correlations in proton-proton and proton-lead collisions at LHC energies",
+"autores": [],
+"n_autores": 2517,
+"autores_br": [],
+"instituicoes_br": [],
+"colaboracao": "CMS",
+"arxiv": "2612.33371",
+"categoria_arxiv": "nucl-ex",
+"categorias": [
+"Experiment-Nucl",
+"Experiment-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3246423",
+"visto_em": "2026-12-22"
+},
+{
+"id": "inspire-3246165",
+"data": "2026-12-19",
+"titulo": "A journey through the Bell--CHSH inequality in Quantum Field Theory",
+"autores": [
+"Guimaraes, M.S.",
+"Roditi, I.",
+"Sorella, S.P."
+],
+"n_autores": 3,
+"autores_br": [
+"Guimaraes, M.S.",
+"Roditi, I.",
+"Sorella, S.P."
+],
+"instituicoes_br": [
+"Rio de Janeiro State U.",
+"Rio de Janeiro, CBPF"
+],
+"colaboracao": "",
+"arxiv": "2612.32097",
+"categoria_arxiv": "hep-th",
+"categorias": [
+"Theory-HEP",
+"Math and Math Physics",
+"Quantum Physics"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3246165",
+"visto_em": "2026-12-22"
+},
+{
+"id": "inspire-3245881",
+"data": "2026-12-18",
+"titulo": "One-loop effective potential for the non-local scalar electrodynamics",
+"autores": [
+"Neves, M.J."
+],
+"n_autores": 1,
+"autores_br": [
+"Neves, M.J."
+],
+"instituicoes_br": [
+"Rio de Janeiro Rural U."
+],
+"colaboracao": "",
+"arxiv": "2612.31269",
+"categoria_arxiv": "hep-th",
+"categorias": [
+"Theory-HEP",
+"Phenomenology-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3245881",
+"visto_em": "2026-12-21"
+},
+{
+"id": "inspire-3245642",
+"data": "2026-12-18",
+"titulo": "Integrable structures from holomorphic Chern-Simons",
+"autores": [
+"Chatzis, Dimitrios",
+"Cullinan, Ryan A.",
+"Stedman, Jake",
+"Thompson, Daniel C."
+],
+"n_autores": 4,
+"autores_br": [
+"Chatzis, Dimitrios"
+],
+"instituicoes_br": [
+"Sao Paulo, IFT"
+],
+"colaboracao": "",
+"arxiv": "2612.31189",
+"categoria_arxiv": "hep-th",
+"categorias": [
+"Theory-HEP",
+"Math and Math Physics"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3245642",
+"visto_em": "2026-12-21"
+},
+{
+"id": "inspire-3246221",
+"data": "2026-12-18",
+"titulo": "Modeling of GeV Charged-Current Neutrino-Argon Interactions with No Pions in the Short-Baseline Neutrino Program",
+"autores": [],
+"n_autores": 332,
+"autores_br": [],
+"instituicoes_br": [],
+"colaboracao": "SBND, ICARUS",
+"arxiv": "2612.31615",
+"categoria_arxiv": "hep-ex",
+"categorias": [
+"Experiment-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3246221",
+"visto_em": "2026-12-23"
+},
+{
+"id": "inspire-3246213",
+"data": "2026-12-18",
+"titulo": "Evidence for nonextensive effects in the nuclear modification factor",
+"autores": [
+"Rocha, L.Q.",
+"Bhattacharyya, T.",
+"Rybczyński, M.",
+"Wilk, G.",
+"Włodarczyk, Z.",
+"Deppman, A."
+],
+"n_autores": 6,
+"autores_br": [
+"Rocha, L.Q.",
+"Deppman, A."
+],
+"instituicoes_br": [
+"Sao Paulo U."
+],
+"colaboracao": "",
+"arxiv": "2612.31444",
+"categoria_arxiv": "hep-ph",
+"categorias": [
+"Phenomenology-HEP",
+"Experiment-HEP",
+"Theory-Nucl"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3246213",
+"visto_em": "2026-12-22"
+},
+{
+"id": "inspire-3245678",
+"data": "2026-12-17",
+"titulo": "A mass threshold for radial conformal symmetry in a Clifford particle model",
+"autores": [
+"de Oliveira, Rosevaldo",
+"de Jesus, Matheus Ferreira"
+],
+"n_autores": 2,
+"autores_br": [
+"de Oliveira, Rosevaldo",
+"de Jesus, Matheus Ferreira"
+],
+"instituicoes_br": [
+"Parana U."
+],
+"colaboracao": "",
+"arxiv": "2612.29526",
+"categoria_arxiv": "hep-th",
+"categorias": [
+"Theory-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3245678",
+"visto_em": "2026-12-21"
+},
+{
+"id": "inspire-3244705",
+"data": "2026-12-17",
+"titulo": "An Exactly Solvable Oscillator Realization of E91: Bell-Correlation Degradation under a von Neumann Eavesdropping Attack",
+"autores": [
+"Sorella, S.P."
+],
+"n_autores": 1,
+"autores_br": [
+"Sorella, S.P."
+],
+"instituicoes_br": [
+"Rio de Janeiro State U."
+],
+"colaboracao": "",
+"arxiv": "2612.28205",
+"categoria_arxiv": "quant-ph",
+"categorias": [
+"Quantum Physics",
+"Theory-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3244705",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3245718",
+"data": "2026-12-17",
+"titulo": "How BBN, the CMB and PTAs can constrain the QCD epoch in the early Universe",
+"autores": [
+"Ferreira, Osvaldo"
+],
+"n_autores": 1,
+"autores_br": [
+"Ferreira, Osvaldo"
+],
+"instituicoes_br": [
+"Sao Paulo U."
+],
+"colaboracao": "",
+"arxiv": "2612.29716",
+"categoria_arxiv": "hep-ph",
+"categorias": [
+"Phenomenology-HEP",
+"Astrophysics",
+"Theory-Nucl"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3245718",
+"visto_em": "2026-12-21"
+},
+{
+"id": "inspire-3243512",
+"data": "2026-12-16",
+"titulo": "Bilinear Ernst equations: Projective structure and Pfaffian solutions",
+"autores": [
+"Melikyan, Arsen R.",
+"Pinzul, Aleksandr"
+],
+"n_autores": 2,
+"autores_br": [
+"Melikyan, Arsen R.",
+"Pinzul, Aleksandr"
+],
+"instituicoes_br": [
+"Brasilia U."
+],
+"colaboracao": "",
+"arxiv": "2612.25680",
+"categoria_arxiv": "hep-th",
+"categorias": [
+"Theory-HEP",
+"Gravitation and Cosmology",
+"Math and Math Physics"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3243512",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3243522",
+"data": "2026-12-16",
+"titulo": "Six vertex model with a general integrable reflecting end from modified algebraic Bethe ansatz",
+"autores": [
+"Belliard, Samuel",
+"Pimenta, Rodrigo A."
+],
+"n_autores": 2,
+"autores_br": [
+"Pimenta, Rodrigo A."
+],
+"instituicoes_br": [
+"Rio Grande do Sul U."
+],
+"colaboracao": "",
+"arxiv": "2612.26708",
+"categoria_arxiv": "math-ph",
+"categorias": [
+"Math and Math Physics",
+"Condensed Matter",
+"Theory-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3243522",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3243675",
+"data": "2026-12-16",
+"titulo": "Complete Local Degeneracy Aggregation for Surface-Code Decoding via Constraint-Preserving Simulated Bifurcation",
+"autores": [
+"Zhuang, Jiapei",
+"Chen, Yaocheng"
+],
+"n_autores": 2,
+"autores_br": [
+"Chen, Yaocheng"
+],
+"instituicoes_br": [
+"Sao Paulo U.",
+"Sao Paulo U., IAG"
+],
+"colaboracao": "",
+"arxiv": "2612.26041",
+"categoria_arxiv": "quant-ph",
+"categorias": [
+"Quantum Physics"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3243675",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3243746",
+"data": "2026-12-16",
+"titulo": "Mapping neutrino effective properties beyond ordinary matter: $μ$-$τ$ interchange symmetry and the $δ_{CP}$ phase",
+"autores": [
+"Valdiviesso, Gustavo A."
+],
+"n_autores": 1,
+"autores_br": [
+"Valdiviesso, Gustavo A."
+],
+"instituicoes_br": [
+"Alfenas Fed. U., Pocos de Caldas"
+],
+"colaboracao": "",
+"arxiv": "2612.26807",
+"categoria_arxiv": "hep-ph",
+"categorias": [
+"Phenomenology-HEP",
+"Astrophysics"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3243746",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3243821",
+"data": "2026-12-16",
+"titulo": "Measurement of jet observables sensitive to $c$-quark fragmentation using events containing a $W$ boson and a charmed meson in $pp$ collisions at $\\sqrt{s} = 13$ TeV with the ATLAS detector",
+"autores": [],
+"n_autores": 2795,
+"autores_br": [],
+"instituicoes_br": [],
+"colaboracao": "ATLAS",
+"arxiv": "2612.26770",
+"categoria_arxiv": "hep-ex",
+"categorias": [
+"Experiment-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3243821",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3244871",
+"data": "2026-12-16",
+"titulo": "Euclid. Calibration of weak lensing shear biases induced by galaxy colour gradients",
+"autores": [],
+"n_autores": 314,
+"autores_br": [],
+"instituicoes_br": [],
+"colaboracao": "Euclid",
+"arxiv": "2612.27397",
+"categoria_arxiv": "astro-ph.CO",
+"categorias": [
+"Astrophysics"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3244871",
+"visto_em": "2026-12-22"
+},
+{
+"id": "inspire-3243168",
+"data": "2026-12-15",
+"titulo": "Anisotropic interactions and elastic scattering in quadratic bumblebee gravity",
+"autores": [
+"Araújo Filho, A.A.",
+"Barros, P.H.M."
+],
+"n_autores": 2,
+"autores_br": [
+"Araújo Filho, A.A.",
+"Barros, P.H.M."
+],
+"instituicoes_br": [
+"Campina Grande Federal U.",
+"Maranhao State U.",
+"Paraiba U."
+],
+"colaboracao": "",
+"arxiv": "2612.24369",
+"categoria_arxiv": "gr-qc",
+"categorias": [
+"Gravitation and Cosmology",
+"Phenomenology-HEP",
+"Theory-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3243168",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3243215",
+"data": "2026-12-15",
+"titulo": "Near-term quantum computing using photons: boson sampling and emerging paradigms",
+"autores": [
+"Makarovskiy, Alexander",
+"Brod, Daniel J.",
+"Chabaud, Ulysse",
+"Galvão, Ernesto F.",
+"García-Patrón, Raúl",
+"Monbroussou, Léo"
+],
+"n_autores": 15,
+"autores_br": [
+"Brod, Daniel J.",
+"Galvão, Ernesto F."
+],
+"instituicoes_br": [
+"Niteroi, Fluminense U."
+],
+"colaboracao": "",
+"arxiv": "2612.24567",
+"categoria_arxiv": "quant-ph",
+"categorias": [
+"Quantum Physics"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3243215",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3243229",
+"data": "2026-12-15",
+"titulo": "Black holes in quadratic bumblebee gravity",
+"autores": [
+"Araújo Filho, A.A.",
+"Heidari, N.",
+"Bezerra, V.B."
+],
+"n_autores": 3,
+"autores_br": [
+"Araújo Filho, A.A.",
+"Heidari, N.",
+"Bezerra, V.B."
+],
+"instituicoes_br": [
+"Campina Grande Federal U.",
+"Paraiba U."
+],
+"colaboracao": "",
+"arxiv": "2612.24750",
+"categoria_arxiv": "gr-qc",
+"categorias": [
+"Gravitation and Cosmology",
+"Phenomenology-HEP",
+"Theory-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3243229",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3243279",
+"data": "2026-12-15",
+"titulo": "Reconstructing and interpreting waveform deviations in gravitational-wave astronomy",
+"autores": [
+"Santos, Rafael M.",
+"Duque, Francisco",
+"Toubiana, Alexandre",
+"Gair, Jonathan R.",
+"Gerosa, Davide"
+],
+"n_autores": 5,
+"autores_br": [
+"Santos, Rafael M."
+],
+"instituicoes_br": [
+"Sao Jose, INPE"
+],
+"colaboracao": "",
+"arxiv": "2612.24908",
+"categoria_arxiv": "gr-qc",
+"categorias": [
+"Gravitation and Cosmology",
+"Astrophysics"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3243279",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3243287",
+"data": "2026-12-15",
+"titulo": "Kinetic Theory of Chirally Birefringent Plasmas: Instabilities, Screening, and Thermal Effects",
+"autores": [
+"Miller, Carlisson",
+"Ribeiro, Filipe S.",
+"Ferreira, Manoel M."
+],
+"n_autores": 3,
+"autores_br": [
+"Miller, Carlisson",
+"Ribeiro, Filipe S.",
+"Ferreira, Manoel M."
+],
+"instituicoes_br": [
+"Sao Paulo, IFT",
+"UFMA, Bacanga"
+],
+"colaboracao": "",
+"arxiv": "2612.24965",
+"categoria_arxiv": "physics.plasm-ph",
+"categorias": [
+"General Physics",
+"Phenomenology-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3243287",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3243299",
+"data": "2026-12-15",
+"titulo": "Casimir effect for a charged massive scalar field in a magnetic background with Lorentz-violating aether in a compact extra dimension",
+"autores": [
+"Dantas, R.A.",
+"da Silva, S.W.R.",
+"Cruz, M.B.",
+"de Farias, K.E.L.",
+"Passos, E.",
+"Brito, F.A."
+],
+"n_autores": 6,
+"autores_br": [
+"Dantas, R.A.",
+"da Silva, S.W.R.",
+"Cruz, M.B.",
+"de Farias, K.E.L.",
+"Passos, E.",
+"Brito, F.A."
+],
+"instituicoes_br": [
+"Campina Grande Federal U.",
+"Unlisted, BR"
+],
+"colaboracao": "",
+"arxiv": "2612.25023",
+"categoria_arxiv": "hep-th",
+"categorias": [
+"Theory-HEP",
+"Phenomenology-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3243299",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3243315",
+"data": "2026-12-15",
+"titulo": "Non-equilibrium quantum thermometry driven by classical stochastic noise and coherence control",
+"autores": [
+"Mendonça, Taysa M.",
+"Barreto, Diogo L.",
+"Soares-Pinto, Diogo O.",
+"Céleri, Lucas C."
+],
+"n_autores": 4,
+"autores_br": [
+"Mendonça, Taysa M.",
+"Barreto, Diogo L.",
+"Soares-Pinto, Diogo O.",
+"Céleri, Lucas C."
+],
+"instituicoes_br": [
+"Goias U.",
+"Sao Paulo U., Sao Carlos"
+],
+"colaboracao": "",
+"arxiv": "2612.25091",
+"categoria_arxiv": "quant-ph",
+"categorias": [
+"Quantum Physics"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3243315",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3243190",
+"data": "2026-12-15",
+"titulo": "A novel search for New Physics with an angular analysis of semileptonic $B$ decays",
+"autores": [],
+"n_autores": 1184,
+"autores_br": [],
+"instituicoes_br": [],
+"colaboracao": "LHCb",
+"arxiv": "2612.24771",
+"categoria_arxiv": "hep-ex",
+"categorias": [
+"Experiment-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3243190",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3243256",
+"data": "2026-12-15",
+"titulo": "Measurement of hadronic form factors and New Physics Wilson coefficients in $B^{0}\\to D^{\\ast-} μ^{+} ν_μ$ decays",
+"autores": [],
+"n_autores": 1199,
+"autores_br": [],
+"instituicoes_br": [],
+"colaboracao": "LHCb",
+"arxiv": "2612.24794",
+"categoria_arxiv": "hep-ex",
+"categorias": [
+"Experiment-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3243256",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3242762",
+"data": "2026-12-15",
+"titulo": "The Dirac Operator on the Hyperbolic Clifford Algebra - Part II",
+"autores": [
+"Notte-Cuello, E.",
+"da Silva, J.M. Hoff"
+],
+"n_autores": 2,
+"autores_br": [
+"da Silva, J.M. Hoff"
+],
+"instituicoes_br": [
+"Sao Paulo U., Guaratingueta"
+],
+"colaboracao": "",
+"arxiv": "2612.24518",
+"categoria_arxiv": "math-ph",
+"categorias": [
+"Math and Math Physics",
+"Theory-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3242762",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3243105",
+"data": "2026-12-15",
+"titulo": "Predicting Quantum Tunneling and Annealing from the Classical Landscape of Kerr-Cat Networks",
+"autores": [
+"Chen, Yaocheng",
+"Zhuang, Jiapei"
+],
+"n_autores": 2,
+"autores_br": [
+"Chen, Yaocheng"
+],
+"instituicoes_br": [
+"Sao Paulo U.",
+"Sao Paulo U., IAG"
+],
+"colaboracao": "",
+"arxiv": "2612.23575",
+"categoria_arxiv": "quant-ph",
+"categorias": [
+"Quantum Physics"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3243105",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3243111",
+"data": "2026-12-15",
+"titulo": "Nonmonotonic Annealing from Two Gap Scales in Kerr-Cat Quantum Annealers",
+"autores": [
+"Chen, Yaocheng",
+"Zhuang, Jiapei"
+],
+"n_autores": 2,
+"autores_br": [
+"Chen, Yaocheng"
+],
+"instituicoes_br": [
+"Sao Paulo U.",
+"Sao Paulo U., IAG"
+],
+"colaboracao": "",
+"arxiv": "2612.23557",
+"categoria_arxiv": "quant-ph",
+"categorias": [
+"Quantum Physics"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3243111",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3243254",
+"data": "2026-12-15",
+"titulo": "Complexity bounds for counterdiabatic Hamiltonian simulation with application to optimal-scaling quantum linear-system solving",
+"autores": [
+"Montenegro, Bento",
+"de Oliveira, M.C.",
+"Fanchini, F.F."
+],
+"n_autores": 3,
+"autores_br": [
+"Montenegro, Bento",
+"de Oliveira, M.C.",
+"Fanchini, F.F."
+],
+"instituicoes_br": [
+"Campinas State U.",
+"Sao Paulo U."
+],
+"colaboracao": "",
+"arxiv": "2612.22336",
+"categoria_arxiv": "quant-ph",
+"categorias": [
+"Quantum Physics"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3243254",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3243571",
+"data": "2026-12-15",
+"titulo": "Charged and spinning test particles, twin-peak QPOs, and photon rings around a Kalb--Ramond--ModMax black hole with perfect-fluid dark matter",
+"autores": [
+"Belchior, F.M.",
+"Lima, F.C.E.",
+"Silva, Edilberto O."
+],
+"n_autores": 3,
+"autores_br": [
+"Belchior, F.M.",
+"Lima, F.C.E.",
+"Silva, Edilberto O."
+],
+"instituicoes_br": [
+"ABC Federal U.",
+"Paraiba U.",
+"UFMA, Sao Luis"
+],
+"colaboracao": "",
+"arxiv": "2612.25284",
+"categoria_arxiv": "gr-qc",
+"categorias": [
+"Gravitation and Cosmology",
+"Theory-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3243571",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3243631",
+"data": "2026-12-15",
+"titulo": "Pion Femtoscopy in Hybrid Simulations for the Beam Energy Scan and the QCD Critical Point",
+"autores": [
+"Franção, Vinícius S.",
+"Pala, Kevin P.",
+"Giannini, André V.",
+"Grassi, Frédérique"
+],
+"n_autores": 4,
+"autores_br": [
+"Franção, Vinícius S.",
+"Pala, Kevin P.",
+"Giannini, André V.",
+"Grassi, Frédérique"
+],
+"instituicoes_br": [
+"Paraiba U.",
+"Sao Paulo U.",
+"UDESC, CCT"
+],
+"colaboracao": "",
+"arxiv": "2612.25598",
+"categoria_arxiv": "nucl-th",
+"categorias": [
+"Theory-Nucl",
+"Phenomenology-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3243631",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3243209",
+"data": "2026-12-15",
+"titulo": "Study of four top quark production and search for vector-like leptons in final states with hadronically decaying tau leptons at $\\sqrt{s}$ = 13 TeV",
+"autores": [],
+"n_autores": 2544,
+"autores_br": [],
+"instituicoes_br": [],
+"colaboracao": "CMS",
+"arxiv": "2612.24692",
+"categoria_arxiv": "hep-ex",
+"categorias": [
+"Experiment-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3243209",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3243491",
+"data": "2026-12-15",
+"titulo": "Search for resonant new phenomena in high-mass dilepton final states at $\\sqrt{s}$ = 13.6 TeV and combination with 13 TeV results",
+"autores": [],
+"n_autores": 2477,
+"autores_br": [],
+"instituicoes_br": [],
+"colaboracao": "CMS",
+"arxiv": "2612.24851",
+"categoria_arxiv": "hep-ex",
+"categorias": [
+"Experiment-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3243491",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3244735",
+"data": "2026-12-15",
+"titulo": "Search for three top quark production in single-lepton, same-sign dilepton, and multilepton final states in proton-proton collisions at $\\sqrt{s}$ = 13 TeV",
+"autores": [],
+"n_autores": 2543,
+"autores_br": [],
+"instituicoes_br": [],
+"colaboracao": "CMS",
+"arxiv": "2612.25344",
+"categoria_arxiv": "hep-ex",
+"categorias": [
+"Experiment-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3244735",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3242825",
+"data": "2026-12-14",
+"titulo": "On the branes behind scale-separated AdS$_{3}$ flux vacua in massless IIA and their M-theory uplift",
+"autores": [
+"Arboleya, Álvaro",
+"Guarino, Adolfo",
+"Roldán-Domínguez, Clara",
+"Sudano, Giuseppe"
+],
+"n_autores": 4,
+"autores_br": [
+"Roldán-Domínguez, Clara"
+],
+"instituicoes_br": [
+"Espirito Santo U."
+],
+"colaboracao": "",
+"arxiv": "2612.22035",
+"categoria_arxiv": "hep-th",
+"categorias": [
+"Theory-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3242825",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3242879",
+"data": "2026-12-14",
+"titulo": "Atomic and astrophysical signatures of a dimension-six CPT-even Lorentz-violating photon operator",
+"autores": [
+"Cordeiro, E.L.C.",
+"Anacleto, M.A.",
+"Araújo Filho, A.A.",
+"Brito, F.A.",
+"Neto, J.M.O.",
+"Passos, E."
+],
+"n_autores": 6,
+"autores_br": [
+"Cordeiro, E.L.C.",
+"Anacleto, M.A.",
+"Araújo Filho, A.A.",
+"Brito, F.A.",
+"Neto, J.M.O.",
+"Passos, E."
+],
+"instituicoes_br": [
+"Campina Grande Federal U.",
+"Paraiba U."
+],
+"colaboracao": "",
+"arxiv": "2612.22332",
+"categoria_arxiv": "hep-th",
+"categorias": [
+"Theory-HEP",
+"Gravitation and Cosmology",
+"Phenomenology-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3242879",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3242880",
+"data": "2026-12-14",
+"titulo": "A Shooting-Type Physics-Informed Neural Network for Quasinormal Modes of Massive Scalar Fields in Schwarzschild Spacetime",
+"autores": [
+"Cruz, M.B."
+],
+"n_autores": 1,
+"autores_br": [
+"Cruz, M.B."
+],
+"instituicoes_br": [
+"Unlisted, BR"
+],
+"colaboracao": "",
+"arxiv": "2612.22526",
+"categoria_arxiv": "gr-qc",
+"categorias": [
+"Gravitation and Cosmology",
+"Computing"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3242880",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3243006",
+"data": "2026-12-14",
+"titulo": "Carroll anomalies in two dimensions",
+"autores": [
+"Grumiller, Daniel",
+"de Souza, Lucas",
+"Vassilevich, Dmitri"
+],
+"n_autores": 3,
+"autores_br": [
+"de Souza, Lucas",
+"Vassilevich, Dmitri"
+],
+"instituicoes_br": [
+"ABC Federal U."
+],
+"colaboracao": "",
+"arxiv": "2612.23126",
+"categoria_arxiv": "hep-th",
+"categorias": [
+"Theory-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3243006",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3243019",
+"data": "2026-12-14",
+"titulo": "Mimicking a black hole too well destabilizes a gravastar",
+"autores": [
+"Macedo, Caio F.B.",
+"Pani, Paolo"
+],
+"n_autores": 2,
+"autores_br": [
+"Macedo, Caio F.B."
+],
+"instituicoes_br": [
+"Para U."
+],
+"colaboracao": "",
+"arxiv": "2612.23158",
+"categoria_arxiv": "gr-qc",
+"categorias": [
+"Gravitation and Cosmology",
+"Astrophysics",
+"Theory-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3243019",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3242860",
+"data": "2026-12-14",
+"titulo": "Nanosecond unsupervised anomaly detection for real-time data selection in the CMS experiment at the CERN LHC",
+"autores": [],
+"n_autores": 2514,
+"autores_br": [],
+"instituicoes_br": [],
+"colaboracao": "CMS",
+"arxiv": "2612.22273",
+"categoria_arxiv": "physics.ins-det",
+"categorias": [
+"Instrumentation",
+"Experiment-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3242860",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3243214",
+"data": "2026-12-14",
+"titulo": "Measurement of inclusive W$^+$W$^-$ and $\\mathrm{t\\bar{t}}$ cross sections with one $τ$ lepton in the final state in proton-proton collisions at $\\sqrt{s}$ = 13.6 TeV",
+"autores": [],
+"n_autores": 2476,
+"autores_br": [],
+"instituicoes_br": [],
+"colaboracao": "CMS",
+"arxiv": "2612.23449",
+"categoria_arxiv": "hep-ex",
+"categorias": [
+"Experiment-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3243214",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3242515",
+"data": "2026-12-13",
+"titulo": "Stability of wormholes and black universes supported by trapped ghosts",
+"autores": [
+"Bronnikov, Kirill A.",
+"Ibadov, Rustam"
+],
+"n_autores": 2,
+"autores_br": [
+"Bronnikov, Kirill A."
+],
+"instituicoes_br": [
+"Espirito Santo U."
+],
+"colaboracao": "",
+"arxiv": "2612.20890",
+"categoria_arxiv": "gr-qc",
+"categorias": [
+"Gravitation and Cosmology",
+"Theory-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3242515",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3242553",
+"data": "2026-12-13",
+"titulo": "Rotating horizon thermodynamics with shear work",
+"autores": [
+"Campos, Thiago"
+],
+"n_autores": 1,
+"autores_br": [
+"Campos, Thiago"
+],
+"instituicoes_br": [
+"Rio de Janeiro, CBPF"
+],
+"colaboracao": "",
+"arxiv": "2612.21193",
+"categoria_arxiv": "gr-qc",
+"categorias": [
+"Gravitation and Cosmology"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3242553",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3242424",
+"data": "2026-12-12",
+"titulo": "Killing for Symmetry: Constructing Functional Measures in Quantum Field Theory",
+"autores": [
+"Kuntz, Iberê",
+"Malagi, Amanda"
+],
+"n_autores": 2,
+"autores_br": [
+"Kuntz, Iberê",
+"Malagi, Amanda"
+],
+"instituicoes_br": [
+"Juiz de Fora U.",
+"Parana U."
+],
+"colaboracao": "",
+"arxiv": "2612.20228",
+"categoria_arxiv": "hep-th",
+"categorias": [
+"Theory-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3242424",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3242379",
+"data": "2026-12-12",
+"titulo": "Analytical and Semi-Analytical Benchmark Solutions for Second-Order Dissipative Hydrodynamics in Bjorken and Gubser Flows",
+"autores": [
+"Jiménez, José C.",
+"Ururi, Junior"
+],
+"n_autores": 2,
+"autores_br": [
+"Jiménez, José C."
+],
+"instituicoes_br": [
+"Rio de Janeiro, CBPF"
+],
+"colaboracao": "",
+"arxiv": "2612.19540",
+"categoria_arxiv": "nucl-th",
+"categorias": [
+"Theory-Nucl",
+"Phenomenology-HEP",
+"Theory-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3242379",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3241535",
+"data": "2026-12-11",
+"titulo": "Hadronic production of the $ϕ$-meson in $π^- p\\toϕn$ near threshold",
+"autores": [
+"Lee, Dayoung",
+"Khemchandani, K.P.",
+"Martínez Torres, A.",
+"Kim, Sang-Ho",
+"Ahn, Jung Keun",
+"Nam, Seung-il"
+],
+"n_autores": 6,
+"autores_br": [
+"Khemchandani, K.P.",
+"Martínez Torres, A."
+],
+"instituicoes_br": [
+"Diadema, Sao Paulo Fed. U.",
+"Sao Paulo U."
+],
+"colaboracao": "",
+"arxiv": "2612.18317",
+"categoria_arxiv": "hep-ph",
+"categorias": [
+"Phenomenology-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3241535",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3241413",
+"data": "2026-12-11",
+"titulo": "Calculating Stringy Scaling Violations by Higher derivative K-identities and K Recurrence relations",
+"autores": [
+"Lai, Sheng-Hong",
+"Lee, Jen-Chi",
+"Yang, Yi"
+],
+"n_autores": 3,
+"autores_br": [
+"Yang, Yi"
+],
+"instituicoes_br": [
+"Bahia U."
+],
+"colaboracao": "",
+"arxiv": "2612.18612",
+"categoria_arxiv": "hep-th",
+"categorias": [
+"Theory-HEP",
+"Lattice",
+"Phenomenology-HEP",
+"Math and Math Physics"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3241413",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3241458",
+"data": "2026-12-10",
+"titulo": "Cosmological Perturbations in $f(R)$ Weyl Connection Gravity",
+"autores": [
+"Lima, Margarida",
+"Gomes, Cláudio"
+],
+"n_autores": 2,
+"autores_br": [
+"Lima, Margarida",
+"Gomes, Cláudio"
+],
+"instituicoes_br": [
+"Rio Grande do Sul U."
+],
+"colaboracao": "",
+"arxiv": "2612.17572",
+"categoria_arxiv": "gr-qc",
+"categorias": [
+"Gravitation and Cosmology"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3241458",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3241190",
+"data": "2026-12-10",
+"titulo": "Search for pair production of leptoquarks decaying to electrons and quarks in proton-proton collisions at $\\sqrt{s}$ = 13 TeV",
+"autores": [],
+"n_autores": 2547,
+"autores_br": [],
+"instituicoes_br": [],
+"colaboracao": "CMS",
+"arxiv": "2612.17320",
+"categoria_arxiv": "hep-ex",
+"categorias": [
+"Experiment-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3241190",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3240948",
+"data": "2026-12-10",
+"titulo": "Higher-twist corrections to the longitudinal structure function at high-inelasticity limit $y=1$ ($x=Q^2/s$)",
+"autores": [
+"Boroun, G.R.",
+"Bandeira, Yan B."
+],
+"n_autores": 2,
+"autores_br": [
+"Bandeira, Yan B."
+],
+"instituicoes_br": [
+"Sao Paulo U."
+],
+"colaboracao": "",
+"arxiv": "2612.15925",
+"categoria_arxiv": "hep-ph",
+"categorias": [
+"Phenomenology-HEP",
+"Theory-Nucl"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3240948",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3241435",
+"data": "2026-12-10",
+"titulo": "Naturalness from momentum dependent Higgs couplings",
+"autores": [
+"Bittar, Pedro",
+"Burdman, Gustavo",
+"Wang, Lian-Tao"
+],
+"n_autores": 3,
+"autores_br": [
+"Burdman, Gustavo"
+],
+"instituicoes_br": [
+"Sao Paulo U."
+],
+"colaboracao": "",
+"arxiv": "2612.17530",
+"categoria_arxiv": "hep-ph",
+"categorias": [
+"Phenomenology-HEP",
+"Experiment-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3241435",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3240097",
+"data": "2026-12-09",
+"titulo": "Quantum Reservoir Computing as a Denoiser for Diffusion-Based Quantum-State Reconstruction and Image Generation",
+"autores": [
+"Franco, Giovanni S.",
+"Mahlow, Felipe",
+"Carmo, Rafael Simões do",
+"Prado, Pedro M.",
+"de Souza, Renato Dias",
+"Fanchini, Felipe Fernandes"
+],
+"n_autores": 6,
+"autores_br": [
+"Franco, Giovanni S.",
+"Mahlow, Felipe",
+"Carmo, Rafael Simões do",
+"Prado, Pedro M.",
+"de Souza, Renato Dias",
+"Fanchini, Felipe Fernandes"
+],
+"instituicoes_br": [
+"Sao Carlos Federal U.",
+"Sao Paulo State U.",
+"Sao Paulo U."
+],
+"colaboracao": "",
+"arxiv": "2612.15362",
+"categoria_arxiv": "quant-ph",
+"categorias": [
+"Quantum Physics",
+"Computing"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3240097",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3240265",
+"data": "2026-12-09",
+"titulo": "Spinning metamaterial branes",
+"autores": [
+"de Souza, F.E.A.",
+"Alves-Júnior, F.A.P.",
+"Barreto, A.B.",
+"Tahim, M.O."
+],
+"n_autores": 4,
+"autores_br": [
+"de Souza, F.E.A.",
+"Alves-Júnior, F.A.P.",
+"Barreto, A.B.",
+"Tahim, M.O."
+],
+"instituicoes_br": [
+"Campina Grande Federal U.",
+"Ceara State U.",
+"IFMT, Caceres",
+"Unlisted, BR"
+],
+"colaboracao": "",
+"arxiv": "2612.14965",
+"categoria_arxiv": "physics.optics",
+"categorias": [
+"General Physics",
+"Gravitation and Cosmology",
+"Theory-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3240265",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3241211",
+"data": "2026-12-09",
+"titulo": "Bridging Imaging and Spectroscopy: A Probabilistic Multi-Modal Framework for Galaxy Property Inference",
+"autores": [
+"Grishin, Kirill A.",
+"Roucelle, Cécile",
+"Aubourg, Éric",
+"Boucaud, Alexandre",
+"Rosset, Cyrille",
+"Aguena, Michel"
+],
+"n_autores": 7,
+"autores_br": [
+"Aguena, Michel"
+],
+"instituicoes_br": [
+"LIneA, Rio de Janeiro"
+],
+"colaboracao": "LSST Dark Energy Science",
+"arxiv": "2612.15637",
+"categoria_arxiv": "astro-ph.IM",
+"categorias": [
+"Instrumentation",
+"Astrophysics",
+"Computing"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3241211",
+"visto_em": "2026-12-22"
+},
+{
+"id": "inspire-3240873",
+"data": "2026-12-09",
+"titulo": "Gamma-Ray Line Constraints on Vector Dark Matter with Fermi-LAT, H.E.S.S., and CTAO",
+"autores": [
+"Guedes, Letícia",
+"Pereira, Vítor",
+"Queiroz, Farinaldo S.",
+"Rodríguez, Amanda"
+],
+"n_autores": 4,
+"autores_br": [
+"Guedes, Letícia",
+"Pereira, Vítor",
+"Queiroz, Farinaldo S.",
+"Rodríguez, Amanda"
+],
+"instituicoes_br": [
+"Rio Grande do Norte U."
+],
+"colaboracao": "",
+"arxiv": "2612.15669",
+"categoria_arxiv": "hep-ph",
+"categorias": [
+"Phenomenology-HEP",
+"Astrophysics"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3240873",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3240372",
+"data": "2026-12-09",
+"titulo": "Screened massive expansion of Yang-Mills theory in first-order form",
+"autores": [
+"Martins-Filho, S.",
+"Krein, G."
+],
+"n_autores": 2,
+"autores_br": [
+"Martins-Filho, S.",
+"Krein, G."
+],
+"instituicoes_br": [
+"Sao Paulo, IFT"
+],
+"colaboracao": "",
+"arxiv": "2612.15406",
+"categoria_arxiv": "hep-th",
+"categorias": [
+"Theory-HEP",
+"Lattice",
+"Phenomenology-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3240372",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3240921",
+"data": "2026-12-09",
+"titulo": "Observation of string breaking in a minimal $2+1$D non-Abelian lattice gauge theory with dynamical matter on a fluxonium quantum computer",
+"autores": [
+"Liegener, K.",
+"Kofler, F.",
+"Cataldi, G.",
+"Ellerbrock, F.",
+"Xu, K.",
+"Ebner, L."
+],
+"n_autores": 20,
+"autores_br": [
+"Ellerbrock, F."
+],
+"instituicoes_br": [
+"Campinas State U."
+],
+"colaboracao": "",
+"arxiv": "2612.15713",
+"categoria_arxiv": "hep-lat",
+"categorias": [
+"Lattice",
+"Theory-HEP",
+"Quantum Physics"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3240921",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3240296",
+"data": "2026-12-09",
+"titulo": "Measurement of time-dependent $C\\!P$ violation parameters in B$^0_\\mathrm{(S)}$ $\\to$ J/$ψ$K$^0_\\mathrm{S}$ decays in proton-proton collisions at $\\sqrt{s}$ = 13.6 TeV",
+"autores": [],
+"n_autores": 2515,
+"autores_br": [],
+"instituicoes_br": [],
+"colaboracao": "CMS",
+"arxiv": "2612.15107",
+"categoria_arxiv": "hep-ex",
+"categorias": [
+"Experiment-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3240296",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3239886",
+"data": "2026-12-08",
+"titulo": "Gravitational waveforms from periodic orbits around Kerr black holes",
+"autores": [
+"Huang, Yi-Han",
+"Guo, Sen",
+"Liang, Yu",
+"Wen, Lin",
+"Lin, Kai"
+],
+"n_autores": 5,
+"autores_br": [
+"Lin, Kai"
+],
+"instituicoes_br": [
+"Campina Grande Federal U.",
+"Sao Paulo U."
+],
+"colaboracao": "",
+"arxiv": "2612.13206",
+"categoria_arxiv": "gr-qc",
+"categorias": [
+"Gravitation and Cosmology"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3239886",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3239906",
+"data": "2026-12-08",
+"titulo": "Systematic Study of Particle Production and Collective Observables from Light-Ion to Intermediate-Size Nuclear Collisions Using AMPT",
+"autores": [
+"Dogra, Sunil",
+"Charmchi, Mobina Tayyerani",
+"Ferreira, Allan E.F.G.",
+"da Conceicao, Thierre Francisco",
+"Bernardes, Cesar A.",
+"Moon, Chang-Seong"
+],
+"n_autores": 6,
+"autores_br": [
+"Ferreira, Allan E.F.G.",
+"Bernardes, Cesar A."
+],
+"instituicoes_br": [
+"Sao Paulo U., Guaratingueta",
+"Sao Paulo, IFT"
+],
+"colaboracao": "",
+"arxiv": "2612.12815",
+"categoria_arxiv": "hep-ph",
+"categorias": [
+"Phenomenology-HEP",
+"Theory-Nucl"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3239906",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3239939",
+"data": "2026-12-08",
+"titulo": "High-Energy Neutrino Signatures of Cosmic-Ray Transport in Galaxy Clusters",
+"autores": [
+"Faria, S. Adduci",
+"Alves Batista, R.",
+"de Gouveia Dal Pino, E.M."
+],
+"n_autores": 3,
+"autores_br": [
+"Faria, S. Adduci",
+"Alves Batista, R."
+],
+"instituicoes_br": [
+"Rio Grande do Sul U."
+],
+"colaboracao": "",
+"arxiv": "2612.13571",
+"categoria_arxiv": "astro-ph.HE",
+"categorias": [
+"Astrophysics"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3239939",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3239971",
+"data": "2026-12-08",
+"titulo": "Classifier two-sample tests for searches for CP violation in multibody decays",
+"autores": [
+"de Almeida, Felipe Luan Souza",
+"Silva Coutinho, Rafael",
+"Eschle, Jonas",
+"Marín Benito, Carla",
+"Reus, A. Rodriguez, I"
+],
+"n_autores": 5,
+"autores_br": [
+"Silva Coutinho, Rafael"
+],
+"instituicoes_br": [
+"Rio de Janeiro, CBPF"
+],
+"colaboracao": "",
+"arxiv": "2612.13686",
+"categoria_arxiv": "hep-ex",
+"categorias": [
+"Experiment-HEP",
+"Data Analysis and Statistics"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3239971",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3240260",
+"data": "2026-12-08",
+"titulo": "Search for low-mass resonances decaying into a quark-antiquark pair produced with an initial-state radiation photon in proton-proton collisions at $\\sqrt{s}$ = 13 TeV",
+"autores": [],
+"n_autores": 2537,
+"autores_br": [],
+"instituicoes_br": [],
+"colaboracao": "CMS",
+"arxiv": "2612.13898",
+"categoria_arxiv": "hep-ex",
+"categorias": [
+"Experiment-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3240260",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3239564",
+"data": "2026-12-07",
+"titulo": "A confluent Heun connection formula for isolating scalar quasinormal frequencies in Schwarzschild spacetime",
+"autores": [
+"Batic, Davide",
+"Dutykh, Denys",
+"Schmidt, Alexandre G.M."
+],
+"n_autores": 3,
+"autores_br": [
+"Schmidt, Alexandre G.M."
+],
+"instituicoes_br": [
+"Fed. Fluminense U., Ostras"
+],
+"colaboracao": "",
+"arxiv": "2612.10931",
+"categoria_arxiv": "gr-qc",
+"categorias": [
+"Gravitation and Cosmology",
+"Theory-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3239564",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3239736",
+"data": "2026-12-07",
+"titulo": "Fractonic Sources of Black Strings and Wormholes in Rastall Gravity",
+"autores": [
+"Alencar, G.",
+"Crispim, T.M.",
+"Muniz, C.R."
+],
+"n_autores": 3,
+"autores_br": [
+"Alencar, G.",
+"Crispim, T.M.",
+"Muniz, C.R."
+],
+"instituicoes_br": [
+"Ceara State U.",
+"Ceara U.",
+"Inst. Fed. Ceara, Educ. Sci. Technol., Fortaleza"
+],
+"colaboracao": "",
+"arxiv": "2612.12034",
+"categoria_arxiv": "gr-qc",
+"categorias": [
+"Gravitation and Cosmology"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3239736",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3239487",
+"data": "2026-12-07",
+"titulo": "Topology-inspired signals of multipartite entanglement",
+"autores": [
+"Melnikov, Dmitry",
+"Oliveira, Jefferson",
+"Sati, Hisham",
+"Singh, Vivek Kumar"
+],
+"n_autores": 4,
+"autores_br": [
+"Melnikov, Dmitry",
+"Oliveira, Jefferson"
+],
+"instituicoes_br": [
+"Rio Grande do Norte U."
+],
+"colaboracao": "",
+"arxiv": "2612.12047",
+"categoria_arxiv": "hep-th",
+"categorias": [
+"Theory-HEP",
+"Math and Math Physics",
+"Quantum Physics"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3239487",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3239266",
+"data": "2026-12-07",
+"titulo": "Does gravity modify the equation of state inside neutron stars? A local-observer calculation for Dirac fermions",
+"autores": [
+"Benique, Luis F.",
+"Jiménez, José C."
+],
+"n_autores": 2,
+"autores_br": [
+"Benique, Luis F.",
+"Jiménez, José C."
+],
+"instituicoes_br": [
+"Rio de Janeiro Federal U.",
+"Rio de Janeiro, CBPF"
+],
+"colaboracao": "",
+"arxiv": "2612.10188",
+"categoria_arxiv": "hep-ph",
+"categorias": [
+"Phenomenology-HEP",
+"Astrophysics",
+"Gravitation and Cosmology",
+"Theory-HEP",
+"Theory-Nucl"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3239266",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3239583",
+"data": "2026-12-07",
+"titulo": "Multiplicative renormalization of the quark-sector Schwinger-Dyson equations",
+"autores": [
+"Ferreira, M.N.",
+"Papavassiliou, J."
+],
+"n_autores": 2,
+"autores_br": [
+"Ferreira, M.N."
+],
+"instituicoes_br": [
+"Rio Grande do Sul U."
+],
+"colaboracao": "",
+"arxiv": "2612.11234",
+"categoria_arxiv": "hep-ph",
+"categorias": [
+"Phenomenology-HEP",
+"Lattice",
+"Theory-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3239583",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3239612",
+"data": "2026-12-07",
+"titulo": "Measurement of the $H \\rightarrow μ^{+} μ^{-}$ decay in $pp$ collisions with the ATLAS detector",
+"autores": [],
+"n_autores": 2829,
+"autores_br": [],
+"instituicoes_br": [],
+"colaboracao": "ATLAS",
+"arxiv": "2612.11444",
+"categoria_arxiv": "hep-ex",
+"categorias": [
+"Experiment-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3239612",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3239621",
+"data": "2026-12-07",
+"titulo": "Search for long-lived charged particles based on ATLAS muon spectrometer time-of-flight information from 13 TeV $pp$ collisions",
+"autores": [],
+"n_autores": 2894,
+"autores_br": [],
+"instituicoes_br": [],
+"colaboracao": "ATLAS",
+"arxiv": "2612.11394",
+"categoria_arxiv": "hep-ex",
+"categorias": [
+"Experiment-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3239621",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3238993",
+"data": "2026-12-06",
+"titulo": "Finite-mode approximation of the regional quantum Fisher information in the Rindler wedge",
+"autores": [
+"Souza, Leonardo A.M."
+],
+"n_autores": 1,
+"autores_br": [
+"Souza, Leonardo A.M."
+],
+"instituicoes_br": [
+"Vicosa Federal U."
+],
+"colaboracao": "",
+"arxiv": "2612.10065",
+"categoria_arxiv": "quant-ph",
+"categorias": [
+"Quantum Physics",
+"Theory-HEP",
+"Math and Math Physics"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3238993",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3239213",
+"data": "2026-12-06",
+"titulo": "Diffractive production of Mueller - Navelet jets at the Large Hadron Collider",
+"autores": [
+"Bulhões, João",
+"Celiberto, Francesco G.",
+"Goncalves, Victor P."
+],
+"n_autores": 3,
+"autores_br": [
+"Bulhões, João"
+],
+"instituicoes_br": [
+"Pelotas U."
+],
+"colaboracao": "",
+"arxiv": "2612.09700",
+"categoria_arxiv": "hep-ph",
+"categorias": [
+"Phenomenology-HEP",
+"Experiment-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3239213",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3238995",
+"data": "2026-12-06",
+"titulo": "Is the most symmetric genus-two surface a thermal minimum? A certified answer from the Selberg trace formula",
+"autores": [
+"de Oliveira, Rosevaldo"
+],
+"n_autores": 1,
+"autores_br": [
+"de Oliveira, Rosevaldo"
+],
+"instituicoes_br": [
+"Parana U."
+],
+"colaboracao": "",
+"arxiv": "2612.09841",
+"categoria_arxiv": "hep-th",
+"categorias": [
+"Theory-HEP",
+"Math and Math Physics"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3238995",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3239235",
+"data": "2026-12-06",
+"titulo": "Twin stars with a spin condensate",
+"autores": [
+"Tavares, William R.",
+"Costa, Pedro",
+"Providência, Constança"
+],
+"n_autores": 3,
+"autores_br": [
+"Tavares, William R."
+],
+"instituicoes_br": [
+"Sao Paulo, IFT"
+],
+"colaboracao": "",
+"arxiv": "2612.09944",
+"categoria_arxiv": "hep-ph",
+"categorias": [
+"Phenomenology-HEP",
+"Theory-Nucl"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3239235",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3238983",
+"data": "2026-12-05",
+"titulo": "Residual Modular Anomalies and Formal Quantum Boundary Reduction in Affine and Contact Jacobi Sigma Models",
+"autores": [
+"Vancea, Ion V."
+],
+"n_autores": 1,
+"autores_br": [
+"Vancea, Ion V."
+],
+"instituicoes_br": [
+"Rio de Janeiro Rural U."
+],
+"colaboracao": "",
+"arxiv": "2612.09215",
+"categoria_arxiv": "hep-th",
+"categorias": [
+"Theory-HEP",
+"Math and Math Physics"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3238983",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3239098",
+"data": "2026-12-05",
+"titulo": "Two scalars, two mechanisms, one picture: $χ_{c0}(3930)$ and $χ_{c0}(3960)$",
+"autores": [
+"Sobrinho, F.C.",
+"Khemchandani, K.P.",
+"Martínez Torres, A.",
+"Navarra, F.S."
+],
+"n_autores": 4,
+"autores_br": [
+"Sobrinho, F.C.",
+"Khemchandani, K.P.",
+"Martínez Torres, A.",
+"Navarra, F.S."
+],
+"instituicoes_br": [
+"Sao Paulo U."
+],
+"colaboracao": "",
+"arxiv": "2612.08800",
+"categoria_arxiv": "hep-ph",
+"categorias": [
+"Phenomenology-HEP",
+"Theory-Nucl"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3239098",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3239062",
+"data": "2026-12-04",
+"titulo": "Gluon Wigner Distributions from Impact Parameter Dependent Dipole Amplitudes in Small-x QCD",
+"autores": [
+"Ramos, Gabriel S.",
+"Machado, Magno V.T.",
+"Rabelo-Soares, Gabriel",
+"Francener, Reinaldo",
+"Torrieri, Giorgio"
+],
+"n_autores": 5,
+"autores_br": [
+"Ramos, Gabriel S.",
+"Machado, Magno V.T.",
+"Rabelo-Soares, Gabriel",
+"Francener, Reinaldo",
+"Torrieri, Giorgio"
+],
+"instituicoes_br": [
+"Campinas State U.",
+"Pelotas U.",
+"Rio Grande do Sul U."
+],
+"colaboracao": "",
+"arxiv": "2612.08426",
+"categoria_arxiv": "hep-ph",
+"categorias": [
+"Phenomenology-HEP",
+"Theory-Nucl"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3239062",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3238061",
+"data": "2026-12-04",
+"titulo": "Two-field solitons as an analogue of Karch-Randall de Sitter branes",
+"autores": [
+"Brito, F.A.",
+"Freire, M.L.F."
+],
+"n_autores": 2,
+"autores_br": [
+"Brito, F.A.",
+"Freire, M.L.F."
+],
+"instituicoes_br": [
+"Campina Grande Federal U.",
+"Unlisted, BR"
+],
+"colaboracao": "",
+"arxiv": "2612.07932",
+"categoria_arxiv": "hep-th",
+"categorias": [
+"Theory-HEP",
+"Gravitation and Cosmology"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3238061",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3238133",
+"data": "2026-12-04",
+"titulo": "Topological Enhancement of Hawking Radiation by Grand Unified Cosmic Strings",
+"autores": [
+"Muniz, Celio R."
+],
+"n_autores": 1,
+"autores_br": [
+"Muniz, Celio R."
+],
+"instituicoes_br": [
+"Ceara State U."
+],
+"colaboracao": "",
+"arxiv": "2612.07457",
+"categoria_arxiv": "gr-qc",
+"categorias": [
+"Gravitation and Cosmology",
+"Theory-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3238133",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3238155",
+"data": "2026-12-04",
+"titulo": "Relativistic Viscous Hydrodynamics coupled to Electromagnetic Fields: Analytical Solutions and Numerical Benchmarks",
+"autores": [
+"Franção, Vinícius S.",
+"Sola, Jonatan de O.",
+"Pala, Kevin P.",
+"Grassi, Frédérique",
+"Giannini, André V.",
+"Denicol, Gabriel S."
+],
+"n_autores": 6,
+"autores_br": [
+"Franção, Vinícius S.",
+"Sola, Jonatan de O.",
+"Pala, Kevin P.",
+"Grassi, Frédérique",
+"Giannini, André V.",
+"Denicol, Gabriel S."
+],
+"instituicoes_br": [
+"Niteroi, Fluminense U.",
+"Paraiba U.",
+"Santa Catarina U.",
+"Sao Paulo U."
+],
+"colaboracao": "",
+"arxiv": "2612.07631",
+"categoria_arxiv": "nucl-th",
+"categorias": [
+"Theory-Nucl",
+"Phenomenology-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3238155",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3239000",
+"data": "2026-12-04",
+"titulo": "Observation of new singly charmed baryon states in $\\overline{B}{}^0 \\to D^0 p \\overline{p}$ decays",
+"autores": [],
+"n_autores": 1125,
+"autores_br": [],
+"instituicoes_br": [],
+"colaboracao": "LHCb",
+"arxiv": "2612.08220",
+"categoria_arxiv": "hep-ex",
+"categorias": [
+"Experiment-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3239000",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3237897",
+"data": "2026-12-04",
+"titulo": "Bayesian Inference of Fermionic Dark Matter in White Dwarfs",
+"autores": [
+"Lobato, R.V."
+],
+"n_autores": 1,
+"autores_br": [
+"Lobato, R.V."
+],
+"instituicoes_br": [
+"Rio de Janeiro, CBPF"
+],
+"colaboracao": "",
+"arxiv": "2612.06711",
+"categoria_arxiv": "astro-ph.HE",
+"categorias": [
+"Astrophysics"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3237897",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3238010",
+"data": "2026-12-04",
+"titulo": "Comment on \"Circular acceleration in Minkowski spacetime: thermality versus finite size\"",
+"autores": [
+"Mosna, Ricardo A."
+],
+"n_autores": 1,
+"autores_br": [
+"Mosna, Ricardo A."
+],
+"instituicoes_br": [
+"Campinas State U."
+],
+"colaboracao": "",
+"arxiv": "2612.07745",
+"categoria_arxiv": "gr-qc",
+"categorias": [
+"Gravitation and Cosmology"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3238010",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3238053",
+"data": "2026-12-04",
+"titulo": "$\\mathbb Z_n$-symmetric deformations of circular Wilson loops in $\\cal N=4$ Super Yang-Mills",
+"autores": [
+"Azevedo, Thales",
+"Ballon-Bayona, Alfonso",
+"Pazito, Leonardo"
+],
+"n_autores": 3,
+"autores_br": [
+"Azevedo, Thales",
+"Ballon-Bayona, Alfonso",
+"Pazito, Leonardo"
+],
+"instituicoes_br": [
+"Rio de Janeiro Federal U."
+],
+"colaboracao": "",
+"arxiv": "2612.07469",
+"categoria_arxiv": "hep-th",
+"categorias": [
+"Theory-HEP",
+"Phenomenology-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3238053",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3238040",
+"data": "2026-12-04",
+"titulo": "Measurement of higher-order cumulants of the net-proton number in proton-proton collisions at $\\sqrt{s}$ = 13 TeV at the LHC",
+"autores": [],
+"n_autores": 1047,
+"autores_br": [],
+"instituicoes_br": [],
+"colaboracao": "ALICE",
+"arxiv": "2612.07579",
+"categoria_arxiv": "hep-ex",
+"categorias": [
+"Experiment-HEP",
+"Experiment-Nucl"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3238040",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3238052",
+"data": "2026-12-04",
+"titulo": "Energy-energy correlators in Z boson tagged PbPb and pp collisions at 5.02 TeV",
+"autores": [],
+"n_autores": 2514,
+"autores_br": [],
+"instituicoes_br": [],
+"colaboracao": "CMS",
+"arxiv": "2612.07686",
+"categoria_arxiv": "nucl-ex",
+"categorias": [
+"Experiment-Nucl",
+"Experiment-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3238052",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3238214",
+"data": "2026-12-04",
+"titulo": "Multiplicity-dependent production of $π^{\\pm}$, K$^{\\pm}$, and p($\\rm\\overline{p}$) in pp collisions at $\\sqrt{s} = 13.6$ TeV",
+"autores": [],
+"n_autores": 1031,
+"autores_br": [],
+"instituicoes_br": [],
+"colaboracao": "ALICE",
+"arxiv": "2612.07558",
+"categoria_arxiv": "nucl-ex",
+"categorias": [
+"Experiment-Nucl"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3238214",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3238560",
+"data": "2026-12-04",
+"titulo": "Search for heavy Higgs bosons decaying into a pair of tau leptons using 192 fb$^{-1}$ of $pp$ collision data with the ATLAS detector",
+"autores": [],
+"n_autores": 2801,
+"autores_br": [],
+"instituicoes_br": [],
+"colaboracao": "ATLAS",
+"arxiv": "2612.07685",
+"categoria_arxiv": "hep-ex",
+"categorias": [
+"Experiment-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3238560",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3239516",
+"data": "2026-12-03",
+"titulo": "On the Gravitational Stefan-Boltzmann law for Linearised Gravitational Waves",
+"autores": [
+"Ulhoa, S.C.",
+"Santos, A.F.",
+"de Amorim, R.G.G.",
+"Cunha, L.V.A."
+],
+"n_autores": 4,
+"autores_br": [
+"Ulhoa, S.C.",
+"Santos, A.F.",
+"de Amorim, R.G.G.",
+"Cunha, L.V.A."
+],
+"instituicoes_br": [
+"Brasilia U.",
+"Mato Grosso U."
+],
+"colaboracao": "",
+"arxiv": "2612.10551",
+"categoria_arxiv": "gr-qc",
+"categorias": [
+"Gravitation and Cosmology"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3239516",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3247246",
+"data": "2026-12-03",
+"titulo": "A Black Hole Effective Field Theory for Holographic Fluids",
+"autores": [
+"Barbosa, Sergio",
+"Fichet, Sylvain"
+],
+"n_autores": 2,
+"autores_br": [
+"Barbosa, Sergio",
+"Fichet, Sylvain"
+],
+"instituicoes_br": [
+"ICTP-SAIFR, Sao Paulo"
+],
+"colaboracao": "",
+"arxiv": "2612.36916",
+"categoria_arxiv": "hep-th",
+"categorias": [
+"Theory-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3247246",
+"visto_em": "2026-12-23"
+},
+{
+"id": "inspire-3237481",
+"data": "2026-12-03",
+"titulo": "Quantum Magic in the Thermodynamic Limit: Analytical Theory and Critical Singularities in Two Dimensions",
+"autores": [
+"Rajabpour, M.A."
+],
+"n_autores": 1,
+"autores_br": [
+"Rajabpour, M.A."
+],
+"instituicoes_br": [
+"Niteroi, Fluminense U."
+],
+"colaboracao": "",
+"arxiv": "2612.05339",
+"categoria_arxiv": "cond-mat.stat-mech",
+"categorias": [
+"Condensed Matter",
+"Theory-HEP",
+"Quantum Physics"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3237481",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3237509",
+"data": "2026-12-03",
+"titulo": "Skyrmion-admixed neutron stars: Radial stability and observational constraints",
+"autores": [
+"Becerra, L.M.",
+"Castillo, A.",
+"Lobato, R.V.",
+"Rodriguez-Ruiz, Jose F."
+],
+"n_autores": 4,
+"autores_br": [
+"Lobato, R.V."
+],
+"instituicoes_br": [
+"Rio de Janeiro, CBPF"
+],
+"colaboracao": "",
+"arxiv": "2612.05612",
+"categoria_arxiv": "astro-ph.HE",
+"categorias": [
+"Astrophysics",
+"Gravitation and Cosmology"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3237509",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3240478",
+"data": "2026-12-03",
+"titulo": "The DECam MAGIC Survey: The Spatial Distribution of Low-metallicity Stars in Dwarf Spheroidal Galaxies",
+"autores": [
+"Barbosa, F.O.",
+"Chiti, A.",
+"Limberg, G.",
+"Pace, A.B.",
+"Atzberger, K.",
+"Cerny, W."
+],
+"n_autores": 27,
+"autores_br": [
+"Barbosa, F.O.",
+"Rossi, S.",
+"Bom, C.R."
+],
+"instituicoes_br": [
+"Rio de Janeiro, CBPF",
+"Sao Paulo U., IAG"
+],
+"colaboracao": "DECam MAGIC, DEVLE",
+"arxiv": "2612.04899",
+"categoria_arxiv": "astro-ph.GA",
+"categorias": [
+"Astrophysics"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3240478",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3244503",
+"data": "2026-12-03",
+"titulo": "Bayesian uncertainty of holographic energy loss and transport for the QGP at finite temperature and baryon density",
+"autores": [
+"Khan, Musa R.",
+"Nascimento, Ayrton",
+"Yang, Yumu",
+"Grefa, Joaquin",
+"Hippert, Mauricio",
+"Noronha, Jorge"
+],
+"n_autores": 8,
+"autores_br": [
+"Nascimento, Ayrton",
+"Hippert, Mauricio"
+],
+"instituicoes_br": [
+"Rio de Janeiro Federal U.",
+"Rio de Janeiro, CBPF"
+],
+"colaboracao": "",
+"arxiv": null,
+"categoria_arxiv": null,
+"categorias": [
+"Phenomenology-HEP"
+],
+"doi": "10.1016/j.jspc.2026.100618",
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3244503",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3237522",
+"data": "2026-12-03",
+"titulo": "Gaia Data Release 4: A catalogue of sources around quasars to search for strongly lensed quasars",
+"autores": [
+"Galluccio, L.",
+"Delchambre, L.",
+"Campion, J.-F. Le",
+"Ducourant, C.",
+"Braine, J.",
+"Pichard, T."
+],
+"n_autores": 17,
+"autores_br": [
+"Teixeira, R."
+],
+"instituicoes_br": [
+"U. Sao Paulo (main)"
+],
+"colaboracao": "",
+"arxiv": "2612.05683",
+"categoria_arxiv": "astro-ph.GA",
+"categorias": [
+"Astrophysics"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3237522",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3237960",
+"data": "2026-12-03",
+"titulo": "Euclid Data Release (DR1). The flattening of dark matter haloes from galaxy-galaxy weak lensing",
+"autores": [],
+"n_autores": 300,
+"autores_br": [],
+"instituicoes_br": [],
+"colaboracao": "Euclid",
+"arxiv": "2612.06413",
+"categoria_arxiv": "astro-ph.CO",
+"categorias": [
+"Astrophysics"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3237960",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3237334",
+"data": "2026-12-02",
+"titulo": "Orientation-dependent photon return and optical appearance of asymmetric thin-shell wormholes with quantum-improved Schwarzschild exteriors",
+"autores": [
+"Rebouças, Jonathan A.",
+"Otoniel, Edson"
+],
+"n_autores": 2,
+"autores_br": [
+"Rebouças, Jonathan A.",
+"Otoniel, Edson"
+],
+"instituicoes_br": [
+"IFMT, Caceres",
+"UFCA, Juazeiro do Norte"
+],
+"colaboracao": "",
+"arxiv": "2612.04454",
+"categoria_arxiv": "gr-qc",
+"categorias": [
+"Gravitation and Cosmology"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3237334",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3237073",
+"data": "2026-12-02",
+"titulo": "Event reconstruction of low-energy neutrino interactions in DUNE's Far Detectors",
+"autores": [],
+"n_autores": 1316,
+"autores_br": [],
+"instituicoes_br": [],
+"colaboracao": "DUNE",
+"arxiv": "2612.04133",
+"categoria_arxiv": "hep-ex",
+"categorias": [
+"Experiment-HEP",
+"Instrumentation"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3237073",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3237011",
+"data": "2026-12-02",
+"titulo": "Exact dyonic black holes in bumblebee gravity with Chern-Simons electrodynamics",
+"autores": [
+"Araújo Filho, A.A."
+],
+"n_autores": 1,
+"autores_br": [
+"Araújo Filho, A.A."
+],
+"instituicoes_br": [
+"Campina Grande Federal U.",
+"Paraiba U."
+],
+"colaboracao": "",
+"arxiv": "2612.03613",
+"categoria_arxiv": "gr-qc",
+"categorias": [
+"Gravitation and Cosmology",
+"Theory-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3237011",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3237097",
+"data": "2026-12-02",
+"titulo": "Horizon geometry from the photon counts of an oriented falling atom",
+"autores": [
+"Araújo Filho, A.A.",
+"Heidari, N.",
+"Barros, P.H.M."
+],
+"n_autores": 3,
+"autores_br": [
+"Araújo Filho, A.A.",
+"Heidari, N.",
+"Barros, P.H.M."
+],
+"instituicoes_br": [
+"Campina Grande Federal U.",
+"Maranhao State U.",
+"Paraiba U.",
+"Piaui U."
+],
+"colaboracao": "",
+"arxiv": "2612.04160",
+"categoria_arxiv": "gr-qc",
+"categorias": [
+"Gravitation and Cosmology",
+"Theory-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3237097",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3237335",
+"data": "2026-12-02",
+"titulo": "Lorentz-violating bumblebee and Kalb-Ramond gravity models within the asymptotic safety scenario",
+"autores": [
+"Belchior, F.M.",
+"Lima, F.C.E."
+],
+"n_autores": 2,
+"autores_br": [
+"Belchior, F.M.",
+"Lima, F.C.E."
+],
+"instituicoes_br": [
+"ABC Federal U.",
+"Paraiba U."
+],
+"colaboracao": "",
+"arxiv": "2612.04432",
+"categoria_arxiv": "hep-th",
+"categorias": [
+"Theory-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3237335",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3237366",
+"data": "2026-12-02",
+"titulo": "Integrable deformations of $\\mathcal{N} = 4$ sYM in twistor space and chiral holography",
+"autores": [
+"Casali, Eduardo",
+"Grossi, Rafael",
+"Viana, Eggon"
+],
+"n_autores": 3,
+"autores_br": [
+"Casali, Eduardo",
+"Grossi, Rafael",
+"Viana, Eggon"
+],
+"instituicoes_br": [
+"Sao Paulo U.",
+"Sao Paulo, IFT"
+],
+"colaboracao": "",
+"arxiv": "2612.04497",
+"categoria_arxiv": "hep-th",
+"categorias": [
+"Theory-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3237366",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3238810",
+"data": "2026-12-02",
+"titulo": "Semiclassical Mechanical States in a Hybrid Superconducting Circuit",
+"autores": [
+"Dos Santos Júnior, J.R.",
+"Araújo, F.R.V.",
+"Neto, O.P. de Sá",
+"Sohail, Amjad"
+],
+"n_autores": 4,
+"autores_br": [
+"Dos Santos Júnior, J.R.",
+"Araújo, F.R.V.",
+"Neto, O.P. de Sá"
+],
+"instituicoes_br": [
+"Piaui U."
+],
+"colaboracao": "",
+"arxiv": null,
+"categoria_arxiv": null,
+"categorias": [
+"Quantum Physics"
+],
+"doi": "10.1007/s13538-026-02186-5",
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3238810",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3236802",
+"data": "2026-12-01",
+"titulo": "A supergravity perspective on radial cutoff in $\\mathrm{AdS}_3$",
+"autores": [
+"Sousa, Lucas S."
+],
+"n_autores": 1,
+"autores_br": [
+"Sousa, Lucas S."
+],
+"instituicoes_br": [
+"ICTP-SAIFR, Sao Paulo",
+"Sao Paulo, IFT"
+],
+"colaboracao": "",
+"arxiv": "2612.02561",
+"categoria_arxiv": "hep-th",
+"categorias": [
+"Theory-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3236802",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3236498",
+"data": "2026-12-01",
+"titulo": "New noncommutative dS-Schwarzschild black hole: Thermodynamics, quasinormal modes and shadow",
+"autores": [
+"Anacleto, M.A.",
+"Campos, J.A.V.",
+"Brito, F.A.",
+"Passos, E."
+],
+"n_autores": 4,
+"autores_br": [
+"Anacleto, M.A.",
+"Campos, J.A.V.",
+"Brito, F.A.",
+"Passos, E."
+],
+"instituicoes_br": [
+"Campina Grande Federal U."
+],
+"colaboracao": "",
+"arxiv": "2612.02166",
+"categoria_arxiv": "gr-qc",
+"categorias": [
+"Gravitation and Cosmology"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3236498",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3236786",
+"data": "2026-12-01",
+"titulo": "Perturbative QCD and data for $R(s)$ below open charm",
+"autores": [
+"Boito, Diogo",
+"Caram, Marcelle"
+],
+"n_autores": 2,
+"autores_br": [
+"Boito, Diogo",
+"Caram, Marcelle"
+],
+"instituicoes_br": [
+"Sao Paulo U., Sao Carlos"
+],
+"colaboracao": "",
+"arxiv": "2612.02650",
+"categoria_arxiv": "hep-ph",
+"categorias": [
+"Phenomenology-HEP",
+"Experiment-HEP"
+],
+"doi": null,
+"tipo": "conference paper",
+"link": "https://inspirehep.net/literature/3236786",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3236412",
+"data": "2026-12-01",
+"titulo": "Exact Green's Function of a Charged Proca Field in a Constant Magnetic Background",
+"autores": [
+"Corrêa, Emerson B.S.",
+"Cancino, Manuel E.M.",
+"Sánchez, Angel"
+],
+"n_autores": 3,
+"autores_br": [
+"Corrêa, Emerson B.S."
+],
+"instituicoes_br": [
+"Para U.",
+"Rio Grande do Sul U."
+],
+"colaboracao": "",
+"arxiv": "2612.01777",
+"categoria_arxiv": "hep-th",
+"categorias": [
+"Theory-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3236412",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3236846",
+"data": "2026-12-01",
+"titulo": "Exploring the QCD phase diagram: diffusion effects on conserved charge fluctuations in the Beam Energy Scan",
+"autores": [
+"Pala, Kevin P.",
+"Grassi, Frédérique"
+],
+"n_autores": 2,
+"autores_br": [
+"Pala, Kevin P."
+],
+"instituicoes_br": [
+"Sao Paulo U."
+],
+"colaboracao": "",
+"arxiv": "2612.02671",
+"categoria_arxiv": "nucl-th",
+"categorias": [
+"Theory-Nucl",
+"Phenomenology-HEP"
+],
+"doi": "10.11606/T.43.2026.tde-01122026-135759",
+"tipo": "thesis",
+"link": "https://inspirehep.net/literature/3236846",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3236490",
+"data": "2026-12-01",
+"titulo": "Wafer Process Quality Control of the ATLAS High Granularity Timing Detector Pre-Production LGAD Sensors",
+"autores": [],
+"n_autores": 242,
+"autores_br": [],
+"instituicoes_br": [],
+"colaboracao": "",
+"arxiv": "2612.02004",
+"categoria_arxiv": "physics.ins-det",
+"categorias": [
+"Instrumentation",
+"Experiment-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3236490",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3235904",
+"data": "2026-11-30",
+"titulo": "The single-trace BPS cohomology in 4d and 3d",
+"autores": [
+"Behan, Connor",
+"Gaiotto, Davide"
+],
+"n_autores": 2,
+"autores_br": [
+"Behan, Connor"
+],
+"instituicoes_br": [
+"ICTP-SAIFR, Sao Paulo"
+],
+"colaboracao": "",
+"arxiv": "2612.00271",
+"categoria_arxiv": "hep-th",
+"categorias": [
+"Theory-HEP",
+"Math and Math Physics"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3235904",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3236049",
+"data": "2026-11-30",
+"titulo": "Measurement-Aligned Neural Quantum Tomography: Phase Identifiability and Structured-State Reconstruction",
+"autores": [
+"Nie, Junhong",
+"Chen, Yaocheng",
+"Wang, Yukun",
+"Shan, Xiaohan",
+"Wei, Yuan",
+"Wu, Xingyao"
+],
+"n_autores": 6,
+"autores_br": [
+"Chen, Yaocheng"
+],
+"instituicoes_br": [
+"Sao Paulo, Inst. Astron. Geofis."
+],
+"colaboracao": "",
+"arxiv": "2611.41061",
+"categoria_arxiv": "quant-ph",
+"categorias": [
+"Quantum Physics"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3236049",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3236088",
+"data": "2026-11-30",
+"titulo": "Lisbon university deployed fiber Quantum Key Distribution with Post-Quantum bootstrapping",
+"autores": [
+"Teixeira, Gonçalo Lobato",
+"Goulão, Manuel",
+"Cruzeiro, Emmanuel Zambrini",
+"Yadav, Preeti"
+],
+"n_autores": 4,
+"autores_br": [
+"Teixeira, Gonçalo Lobato",
+"Cruzeiro, Emmanuel Zambrini",
+"Yadav, Preeti"
+],
+"instituicoes_br": [
+"Rio de Janeiro, IMPA"
+],
+"colaboracao": "",
+"arxiv": "2611.41427",
+"categoria_arxiv": "quant-ph",
+"categorias": [
+"Quantum Physics"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3236088",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3236128",
+"data": "2026-11-30",
+"titulo": "Optical appearance of radially stable quantum-improved thin-shell wormholes supported by cosmic Chaplygin gases",
+"autores": [
+"Rebouças, Jonathan A.",
+"Otoniel, Edson"
+],
+"n_autores": 2,
+"autores_br": [
+"Rebouças, Jonathan A.",
+"Otoniel, Edson"
+],
+"instituicoes_br": [
+"IFMT, Caceres",
+"UFCA, Juazeiro do Norte"
+],
+"colaboracao": "",
+"arxiv": "2611.41726",
+"categoria_arxiv": "gr-qc",
+"categorias": [
+"Gravitation and Cosmology"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3236128",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3236268",
+"data": "2026-11-30",
+"titulo": "Gandalf - Emulating the Galaxy Survey Transfer Function for Photometric Redshift Calibration",
+"autores": [
+"Gebhardt, Patrick",
+"Myles, Justin",
+"Gruen, Daniel",
+"Everett, Spencer",
+"Tortorelli, Luca",
+"Fischbacher, Silvan"
+],
+"n_autores": 41,
+"autores_br": [
+"Aguena, Michel",
+"da Costa, Luiz N."
+],
+"instituicoes_br": [
+"LIneA, Rio de Janeiro"
+],
+"colaboracao": "DES",
+"arxiv": "2612.00497",
+"categoria_arxiv": "astro-ph.CO",
+"categorias": [
+"Astrophysics"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3236268",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3236256",
+"data": "2026-11-30",
+"titulo": "$K$-oscillons from $Q$-balls",
+"autores": [
+"da Hora, E.",
+"Pereira, L.",
+"Simas, Fabiano C."
+],
+"n_autores": 3,
+"autores_br": [
+"da Hora, E.",
+"Pereira, L.",
+"Simas, Fabiano C."
+],
+"instituicoes_br": [
+"UFMA, Bacanga",
+"UFMA, Sao Luis"
+],
+"colaboracao": "",
+"arxiv": "2612.00387",
+"categoria_arxiv": "hep-th",
+"categorias": [
+"Theory-HEP",
+"Math and Math Physics"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3236256",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3236794",
+"data": "2026-11-30",
+"titulo": "Graviton propagator and gravitational radiation in Palatini bumblebee gravity",
+"autores": [
+"Araújo Filho, A.A.",
+"Heidari, N."
+],
+"n_autores": 2,
+"autores_br": [
+"Araújo Filho, A.A.",
+"Heidari, N."
+],
+"instituicoes_br": [
+"Campina Grande Federal U.",
+"Paraiba U."
+],
+"colaboracao": "",
+"arxiv": "2612.02501",
+"categoria_arxiv": "gr-qc",
+"categorias": [
+"Gravitation and Cosmology"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3236794",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3236119",
+"data": "2026-11-30",
+"titulo": "Evolution of Cosmological Magnetic Fields from Ultralight Dark Matter",
+"autores": [
+"Aires, Abdias"
+],
+"n_autores": 1,
+"autores_br": [
+"Aires, Abdias"
+],
+"instituicoes_br": [
+"Sao Paulo, IFT"
+],
+"colaboracao": "",
+"arxiv": "2611.41800",
+"categoria_arxiv": "astro-ph.CO",
+"categorias": [
+"Astrophysics",
+"Phenomenology-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3236119",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3236260",
+"data": "2026-11-30",
+"titulo": "Feasibility-Aware Hybrid Quantum Optimization for Engineering Coverage Problems: A Unified Set Covering and Dominating Set Framework",
+"autores": [
+"de Andrade, M.F.",
+"Iwakami, A.K.F.",
+"Luiz, F.S.",
+"de Oliveira, M.C.",
+"Vianna, S.S.V."
+],
+"n_autores": 5,
+"autores_br": [
+"de Andrade, M.F.",
+"Iwakami, A.K.F.",
+"de Oliveira, M.C.",
+"Vianna, S.S.V."
+],
+"instituicoes_br": [
+"U. Campinas"
+],
+"colaboracao": "",
+"arxiv": "2612.00353",
+"categoria_arxiv": "quant-ph",
+"categorias": [
+"Quantum Physics",
+"Other"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3236260",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3239519",
+"data": "2026-11-30",
+"titulo": "Radial oscillations and stability of two-fluid compact stars: Novel first-order equations, frozen compositions, and avoided crossings",
+"autores": [
+"Jiménez, José C.",
+"Mamani-Ramirez, Ramiro",
+"Gondek-Rosińska, Dorota"
+],
+"n_autores": 3,
+"autores_br": [
+"Jiménez, José C."
+],
+"instituicoes_br": [
+"Rio de Janeiro, CBPF"
+],
+"colaboracao": "",
+"arxiv": "2612.10507",
+"categoria_arxiv": "gr-qc",
+"categorias": [
+"Gravitation and Cosmology",
+"Astrophysics",
+"Phenomenology-HEP",
+"Theory-Nucl"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3239519",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3236075",
+"data": "2026-11-30",
+"titulo": "Theoretical study of the $ψ(3686)\\to\\bar{p}K^*(892)Σ^+$ and the $ψ(3686)\\to\\bar{p}K^+Σ^*(1385)$ reactions",
+"autores": [
+"Lyu, Wen-Tao",
+"César Sobrinho, Fernando",
+"Duan, Man-Yu",
+"Oset, Eulogio"
+],
+"n_autores": 4,
+"autores_br": [
+"César Sobrinho, Fernando"
+],
+"instituicoes_br": [
+"Sao Paulo U."
+],
+"colaboracao": "",
+"arxiv": "2611.41447",
+"categoria_arxiv": "hep-ph",
+"categorias": [
+"Phenomenology-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3236075",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3235654",
+"data": "2026-11-29",
+"titulo": "Extrinsic curvature as a source of time-dependent effective dark energy",
+"autores": [
+"Capistrano, Abraão J.S.",
+"Silva, Emanuelly",
+"Nunes, Rafael C.",
+"Luongo, Orlando",
+"Kumar, Suresh"
+],
+"n_autores": 5,
+"autores_br": [
+"Capistrano, Abraão J.S.",
+"Silva, Emanuelly",
+"Nunes, Rafael C."
+],
+"instituicoes_br": [
+"Itajuba Federal U.",
+"Rio Grande do Sul U.",
+"Sao Jose, INPE",
+"UFOP, Ouro Preto",
+"Unlisted, BR"
+],
+"colaboracao": "",
+"arxiv": "2611.39841",
+"categoria_arxiv": "gr-qc",
+"categorias": [
+"Gravitation and Cosmology",
+"Astrophysics"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3235654",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3235536",
+"data": "2026-11-28",
+"titulo": "Feasibility study of extracting orbital angular momentum from elastic dijet and dihadron production at the EIC",
+"autores": [
+"Manley, Brandon",
+"Adamiak, Daniel",
+"Baldonado, Nicholas",
+"Becker, G. Zardo",
+"Kegerreis, Benjamin",
+"Kovchegov, Yuri V."
+],
+"n_autores": 13,
+"autores_br": [
+"Becker, G. Zardo"
+],
+"instituicoes_br": [
+"Santa Catarina U."
+],
+"colaboracao": "",
+"arxiv": "2611.38527",
+"categoria_arxiv": "hep-ph",
+"categorias": [
+"Phenomenology-HEP",
+"Experiment-HEP",
+"Experiment-Nucl",
+"Theory-Nucl"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3235536",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3234734",
+"data": "2026-11-27",
+"titulo": "Thermal and Casimir Effects of a Scalar Field in a Gravitational-Wave Background",
+"autores": [
+"Santos, A.F.",
+"Ulhoa, S.C.",
+"de Amorim, R.G.G.",
+"Carneiro, F.L."
+],
+"n_autores": 4,
+"autores_br": [
+"Santos, A.F.",
+"Ulhoa, S.C.",
+"de Amorim, R.G.G.",
+"Carneiro, F.L."
+],
+"instituicoes_br": [
+"Brasilia U.",
+"Mato Grosso U.",
+"UFT, Araguaina"
+],
+"colaboracao": "",
+"arxiv": "2611.37255",
+"categoria_arxiv": "hep-th",
+"categorias": [
+"Theory-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3234734",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3235501",
+"data": "2026-11-27",
+"titulo": "In-medium effects and thermodynamic consistency of non-constant bag models",
+"autores": [
+"Lopes, Luiz L."
+],
+"n_autores": 1,
+"autores_br": [
+"Lopes, Luiz L."
+],
+"instituicoes_br": [
+"CEFET, Minas Gerais"
+],
+"colaboracao": "",
+"arxiv": "2611.38378",
+"categoria_arxiv": "hep-ph",
+"categorias": [
+"Phenomenology-HEP",
+"Astrophysics"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3235501",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3235269",
+"data": "2026-11-27",
+"titulo": "Generative Ising Models on a Quantum Annealer",
+"autores": [
+"Carpio, Nicolas Armando Cabrera",
+"Farias, Tiago de Souza",
+"Fernandes, Gabriel P.L.M.",
+"Paes, Antonio",
+"Villas-Boas, Celso Jorge"
+],
+"n_autores": 5,
+"autores_br": [
+"Carpio, Nicolas Armando Cabrera",
+"Farias, Tiago de Souza",
+"Fernandes, Gabriel P.L.M.",
+"Paes, Antonio"
+],
+"instituicoes_br": [
+"Campinas State U., IMECC",
+"Sao Carlos Federal U."
+],
+"colaboracao": "",
+"arxiv": "2611.37899",
+"categoria_arxiv": "quant-ph",
+"categorias": [
+"Quantum Physics",
+"Computing"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3235269",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3235298",
+"data": "2026-11-27",
+"titulo": "Completeness and the Flow I: Correlation functions in N=4 SYM",
+"autores": [
+"Lefundes, Gabriel",
+"Vieira, Pedro"
+],
+"n_autores": 2,
+"autores_br": [
+"Lefundes, Gabriel",
+"Vieira, Pedro"
+],
+"instituicoes_br": [
+"ICTP-SAIFR, Sao Paulo",
+"Sao Paulo, IFT"
+],
+"colaboracao": "",
+"arxiv": "2611.38150",
+"categoria_arxiv": "hep-th",
+"categorias": [
+"Theory-HEP",
+"Math and Math Physics"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3235298",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3235473",
+"data": "2026-11-27",
+"titulo": "On the Gravitational Casimir Effect at Finite Temperature for Gravitational Waves",
+"autores": [
+"Ulhoa, S.C.",
+"Santos, A.F.",
+"de Amorim, R.G.G.",
+"Vasconcelos, G.H.S."
+],
+"n_autores": 4,
+"autores_br": [
+"Ulhoa, S.C.",
+"Santos, A.F.",
+"de Amorim, R.G.G.",
+"Vasconcelos, G.H.S."
+],
+"instituicoes_br": [
+"Brasilia U.",
+"Mato Grosso U."
+],
+"colaboracao": "",
+"arxiv": "2611.38180",
+"categoria_arxiv": "gr-qc",
+"categorias": [
+"Gravitation and Cosmology"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3235473",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3235423",
+"data": "2026-11-27",
+"titulo": "Euclid. High signal-to-noise angular power spectrum reconstruction with limited sky coverage",
+"autores": [],
+"n_autores": 296,
+"autores_br": [],
+"instituicoes_br": [],
+"colaboracao": "Euclid",
+"arxiv": "2611.37637",
+"categoria_arxiv": "astro-ph.CO",
+"categorias": [
+"Astrophysics"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3235423",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3235417",
+"data": "2026-11-27",
+"titulo": "Multimessenger probes of the galactic to extragalactic cosmic-ray transition",
+"autores": [
+"Prévotat, Clément",
+"Alves Batista, Rafael",
+"Semikoz, Dmitri",
+"Koldobskiy, Sergey"
+],
+"n_autores": 4,
+"autores_br": [
+"Alves Batista, Rafael"
+],
+"instituicoes_br": [
+"U. Sao Paulo (main)"
+],
+"colaboracao": "",
+"arxiv": "2611.37878",
+"categoria_arxiv": "astro-ph.HE",
+"categorias": [
+"Astrophysics"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3235417",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3234506",
+"data": "2026-11-26",
+"titulo": "An unchanged null ray with anisotropic tidal dynamics in Lorentz-violating Schwarzschild optics",
+"autores": [
+"Silva, Edilberto O.",
+"de Oliveira, J.L.",
+"Gonzalez, Javier E.",
+"Reis, João A.A.S.",
+"Lisboa-Santos, L."
+],
+"n_autores": 5,
+"autores_br": [
+"Silva, Edilberto O.",
+"de Oliveira, J.L.",
+"Gonzalez, Javier E.",
+"Reis, João A.A.S.",
+"Lisboa-Santos, L."
+],
+"instituicoes_br": [
+"Bahia Southwest State U.",
+"Bahia U.",
+"Sergipe U.",
+"UFMA, Sao Luis"
+],
+"colaboracao": "",
+"arxiv": "2611.36082",
+"categoria_arxiv": "gr-qc",
+"categorias": [
+"Gravitation and Cosmology",
+"Theory-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3234506",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3234355",
+"data": "2026-11-26",
+"titulo": "Painlevé VI and orthogonal polynomials with discontinuous weights in stationary axisymmetric gravity",
+"autores": [
+"da Silva, Adriano de Medeiros",
+"Melikyan, A.R."
+],
+"n_autores": 2,
+"autores_br": [
+"da Silva, Adriano de Medeiros",
+"Melikyan, A.R."
+],
+"instituicoes_br": [
+"Brasilia U."
+],
+"colaboracao": "",
+"arxiv": "2611.36667",
+"categoria_arxiv": "hep-th",
+"categorias": [
+"Theory-HEP",
+"Math and Math Physics"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3234355",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3234503",
+"data": "2026-11-26",
+"titulo": "Configurational entropy, thermodynamic instability and phase transitions in holographic QCD",
+"autores": [
+"Junqueira, Octavio C.",
+"da Rocha, Roldão"
+],
+"n_autores": 2,
+"autores_br": [
+"Junqueira, Octavio C.",
+"da Rocha, Roldão"
+],
+"instituicoes_br": [
+"ABC Federal U."
+],
+"colaboracao": "",
+"arxiv": "2611.36083",
+"categoria_arxiv": "hep-th",
+"categorias": [
+"Theory-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3234503",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3236167",
+"data": "2026-11-26",
+"titulo": "Online Trigger Studies for ALICE FoCal",
+"autores": [
+"Cosentino"
+],
+"n_autores": 1,
+"autores_br": [
+"Cosentino"
+],
+"instituicoes_br": [
+"ABC Federal U."
+],
+"colaboracao": "ALICE",
+"arxiv": "2612.00038",
+"categoria_arxiv": "physics.ins-det",
+"categorias": [
+"Instrumentation",
+"Experiment-HEP",
+"Experiment-Nucl"
+],
+"doi": null,
+"tipo": "conference paper",
+"link": "https://inspirehep.net/literature/3236167",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3234363",
+"data": "2026-11-26",
+"titulo": "Renormalizing the gravitational clock of a causal diamond in linearized gravity",
+"autores": [
+"Silva, A.M."
+],
+"n_autores": 1,
+"autores_br": [
+"Silva, A.M."
+],
+"instituicoes_br": [
+"Sao Paulo U."
+],
+"colaboracao": "",
+"arxiv": "2611.36695",
+"categoria_arxiv": "gr-qc",
+"categorias": [
+"Gravitation and Cosmology",
+"Math and Math Physics"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3234363",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3234017",
+"data": "2026-11-25",
+"titulo": "Entanglement and HBAR entropy in a Lorentzian non-commutative black hole",
+"autores": [
+"Araújo Filho, A.A.",
+"Heidari, N.",
+"Barros, P.H.M.",
+"Bezerra, V.B.",
+"Queiroz, A.R.",
+"Santos, A.F."
+],
+"n_autores": 7,
+"autores_br": [
+"Araújo Filho, A.A.",
+"Heidari, N.",
+"Barros, P.H.M.",
+"Bezerra, V.B.",
+"Queiroz, A.R.",
+"Santos, A.F."
+],
+"instituicoes_br": [
+"Campina Grande Federal U.",
+"Maranhao State U.",
+"Mato Grosso U.",
+"Paraiba U.",
+"UFMA, Sao Luis"
+],
+"colaboracao": "",
+"arxiv": "2611.34706",
+"categoria_arxiv": "hep-th",
+"categorias": [
+"Theory-HEP",
+"Gravitation and Cosmology"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3234017",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3234383",
+"data": "2026-11-25",
+"titulo": "Thermodynamic stability of blackbody radiations at low temperatures",
+"autores": [
+"Moreira, E.S."
+],
+"n_autores": 1,
+"autores_br": [
+"Moreira, E.S."
+],
+"instituicoes_br": [
+"Itajuba Federal U."
+],
+"colaboracao": "",
+"arxiv": "2611.35045",
+"categoria_arxiv": "cond-mat.stat-mech",
+"categorias": [
+"Condensed Matter",
+"Theory-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3234383",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3234387",
+"data": "2026-11-25",
+"titulo": "Transverse Pressure in Clouds of Strings: Letelier--Alencar Revisited and Exact Solutions with Curvature Couplings",
+"autores": [
+"Alencar, G.",
+"Costa Filho, R.N."
+],
+"n_autores": 2,
+"autores_br": [
+"Alencar, G.",
+"Costa Filho, R.N."
+],
+"instituicoes_br": [
+"Ceara U."
+],
+"colaboracao": "",
+"arxiv": "2611.35046",
+"categoria_arxiv": "hep-th",
+"categorias": [
+"Theory-HEP",
+"Gravitation and Cosmology"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3234387",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3233918",
+"data": "2026-11-25",
+"titulo": "Ratio of $\\bar{\\Lambda}$ to $K_{\\mathrm{S}}^0$ production cross-sections in $pp$ collisions at $13.6\\,\\text{TeV}$",
+"autores": [],
+"n_autores": 1197,
+"autores_br": [],
+"instituicoes_br": [],
+"colaboracao": "LHCb",
+"arxiv": "2611.34201",
+"categoria_arxiv": "hep-ex",
+"categorias": [
+"Experiment-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3233918",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3233943",
+"data": "2026-11-25",
+"titulo": "Robin--Hadamard states for unstable field in half-Minkowski spacetime",
+"autores": [
+"Felipe, Bruno S.",
+"Pitelli, João P.M.",
+"Dappiaggi, Claudio"
+],
+"n_autores": 3,
+"autores_br": [
+"Felipe, Bruno S.",
+"Pitelli, João P.M."
+],
+"instituicoes_br": [
+"ABC Federal U.",
+"U. Campinas"
+],
+"colaboracao": "",
+"arxiv": "2611.34369",
+"categoria_arxiv": "hep-th",
+"categorias": [
+"Theory-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3233943",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3233882",
+"data": "2026-11-24",
+"titulo": "No Cluster Left Behind I: Joint Mass Calibration for Dark Energy Survey and South Pole Telescope Clusters",
+"autores": [
+"Zhou, C.",
+"Salcedo, A.N.",
+"Grandis, S.",
+"Jeltema, T.",
+"Costanzi, M.",
+"Bleem, L.E."
+],
+"n_autores": 49,
+"autores_br": [
+"Aguena, M.",
+"da Costa, L.N.",
+"Ogando, R.L.C."
+],
+"instituicoes_br": [
+"LIneA, Rio de Janeiro",
+"Rio de Janeiro Observ."
+],
+"colaboracao": "DES, SPT",
+"arxiv": "2611.33522",
+"categoria_arxiv": "astro-ph.CO",
+"categorias": [
+"Astrophysics"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3233882",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3233658",
+"data": "2026-11-24",
+"titulo": "Class-resolved sifting for quantum key distribution with photon pairs hyperentangled in polarization and transverse spatial variables",
+"autores": [
+"Magiotto, Murilo H.",
+"Novaes, Millena B.",
+"Cardoso, Wesley B.",
+"Avelar, Ardiley T.",
+"Zanin, Guilherme L.",
+"Gomes, Rafael M."
+],
+"n_autores": 6,
+"autores_br": [
+"Magiotto, Murilo H.",
+"Novaes, Millena B.",
+"Cardoso, Wesley B.",
+"Avelar, Ardiley T.",
+"Zanin, Guilherme L.",
+"Gomes, Rafael M."
+],
+"instituicoes_br": [
+"Goias U."
+],
+"colaboracao": "",
+"arxiv": "2611.33055",
+"categoria_arxiv": "quant-ph",
+"categorias": [
+"Quantum Physics"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3233658",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3233259",
+"data": "2026-11-24",
+"titulo": "A colored look at anyons and parastatistics",
+"autores": [
+"Toppan, Francesco"
+],
+"n_autores": 1,
+"autores_br": [
+"Toppan, Francesco"
+],
+"instituicoes_br": [
+"Rio de Janeiro, CBPF"
+],
+"colaboracao": "",
+"arxiv": "2611.31841",
+"categoria_arxiv": "math-ph",
+"categorias": [
+"Math and Math Physics",
+"Condensed Matter",
+"Theory-HEP",
+"Quantum Physics"
+],
+"doi": null,
+"tipo": "conference paper",
+"link": "https://inspirehep.net/literature/3233259",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3233817",
+"data": "2026-11-24",
+"titulo": "Modular fluctuation relations on local causal horizons",
+"autores": [
+"Basso, Marcos L.W."
+],
+"n_autores": 1,
+"autores_br": [
+"Basso, Marcos L.W."
+],
+"instituicoes_br": [
+"U. Campinas"
+],
+"colaboracao": "",
+"arxiv": "2611.33384",
+"categoria_arxiv": "gr-qc",
+"categorias": [
+"Gravitation and Cosmology",
+"Quantum Physics"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3233817",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3233365",
+"data": "2026-11-23",
+"titulo": "Probing radial flow via the differential flow coefficient $v_0(p_T)$ using CMS open data",
+"autores": [
+"Ferreira, Allan E.F.G.",
+"Domingues, Thiago S.",
+"Luzum, Matthew",
+"Bernardes, Cesar A."
+],
+"n_autores": 4,
+"autores_br": [
+"Ferreira, Allan E.F.G.",
+"Domingues, Thiago S.",
+"Luzum, Matthew",
+"Bernardes, Cesar A."
+],
+"instituicoes_br": [
+"Sao Paulo State U.",
+"Sao Paulo U.",
+"Sao Paulo, IFT"
+],
+"colaboracao": "",
+"arxiv": "2611.30904",
+"categoria_arxiv": "nucl-ex",
+"categorias": [
+"Experiment-Nucl",
+"Experiment-HEP",
+"Theory-Nucl"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3233365",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3233383",
+"data": "2026-11-23",
+"titulo": "Diffractive Photoproduction of High $p_T$ Photons in Ultraperipheral Collisions at the LHC",
+"autores": [
+"Bulhões, João V.",
+"Goncalves, Victor P."
+],
+"n_autores": 2,
+"autores_br": [
+"Bulhões, João V.",
+"Goncalves, Victor P."
+],
+"instituicoes_br": [
+"Pelotas U."
+],
+"colaboracao": "",
+"arxiv": "2611.30966",
+"categoria_arxiv": "hep-ph",
+"categorias": [
+"Phenomenology-HEP",
+"Experiment-HEP",
+"Experiment-Nucl",
+"Theory-Nucl"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3233383",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3233385",
+"data": "2026-11-23",
+"titulo": "Near-boundary and near-horizon momentum--Krylov response in noncommutative-inspired BTZ spacetime",
+"autores": [
+"Brito, F.A.",
+"Costa, F.G.",
+"Campos, J.A.V."
+],
+"n_autores": 3,
+"autores_br": [
+"Brito, F.A.",
+"Costa, F.G.",
+"Campos, J.A.V."
+],
+"instituicoes_br": [
+"Campina Grande Federal U.",
+"IFMT, Caceres"
+],
+"colaboracao": "",
+"arxiv": "2611.31106",
+"categoria_arxiv": "hep-th",
+"categorias": [
+"Theory-HEP",
+"Gravitation and Cosmology"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3233385",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3233470",
+"data": "2026-11-23",
+"titulo": "$AdS$ Leading Regge Trajectory from String Field Theory",
+"autores": [
+"Cho, Minjae",
+"Gomide, João",
+"Scheinpflug, Jaroslav",
+"Yin, Xi"
+],
+"n_autores": 4,
+"autores_br": [
+"Gomide, João"
+],
+"instituicoes_br": [
+"ICTP-SAIFR, Sao Paulo"
+],
+"colaboracao": "",
+"arxiv": "2611.31678",
+"categoria_arxiv": "hep-th",
+"categorias": [
+"Theory-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3233470",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3233309",
+"data": "2026-11-23",
+"titulo": "Reconstructing the depth of first interaction in extensive air showers from fluorescence detector profiles with a physics-motivated neural network",
+"autores": [
+"Olegario, Marcos",
+"de Souza, Vitor"
+],
+"n_autores": 2,
+"autores_br": [
+"Olegario, Marcos",
+"de Souza, Vitor"
+],
+"instituicoes_br": [
+"Sao Paulo U., Sao Carlos"
+],
+"colaboracao": "",
+"arxiv": "2611.30661",
+"categoria_arxiv": "astro-ph.HE",
+"categorias": [
+"Astrophysics",
+"Instrumentation"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3233309",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3233371",
+"data": "2026-11-23",
+"titulo": "Finite Temperature Isoscalar Instabilities and Moat Regimes in Relativistic Nuclear Matter",
+"autores": [
+"Pradinett, Randall H.V.",
+"Motta, Theo F.",
+"Krein, Gastão"
+],
+"n_autores": 3,
+"autores_br": [
+"Pradinett, Randall H.V.",
+"Motta, Theo F.",
+"Krein, Gastão"
+],
+"instituicoes_br": [
+"Sao Paulo, IFT"
+],
+"colaboracao": "",
+"arxiv": "2611.31040",
+"categoria_arxiv": "nucl-th",
+"categorias": [
+"Theory-Nucl",
+"Phenomenology-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3233371",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3233479",
+"data": "2026-11-23",
+"titulo": "The Eigenfunction Method to Calculate the Klein--Gordon Propa-gator in an Inhomogeneous Magnetic Field",
+"autores": [
+"Corrê, Emerson B.S.",
+"Lima, Mateus G.",
+"Arruda, Suellen.C.Q."
+],
+"n_autores": 3,
+"autores_br": [
+"Corrê, Emerson B.S.",
+"Lima, Mateus G.",
+"Arruda, Suellen.C.Q."
+],
+"instituicoes_br": [
+"Para U.",
+"Rio Grande do Sul U."
+],
+"colaboracao": "",
+"arxiv": "2611.31630",
+"categoria_arxiv": "hep-th",
+"categorias": [
+"Theory-HEP"
+],
+"doi": "10.37256/cm.3320221556",
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3233479",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3232328",
+"data": "2026-11-22",
+"titulo": "Scattering amplitudes in AdS$_5\\times$ S$^5$ from the pure spinor superstring",
+"autores": [
+"Alday, Luis F.",
+"Fleury, Thiago",
+"Hansen, Tobias",
+"Martins, Lucas N.S.",
+"Zavaleta, Dennis"
+],
+"n_autores": 5,
+"autores_br": [
+"Fleury, Thiago",
+"Martins, Lucas N.S.",
+"Zavaleta, Dennis"
+],
+"instituicoes_br": [
+"Unlisted, BR"
+],
+"colaboracao": "",
+"arxiv": "2611.29622",
+"categoria_arxiv": "hep-th",
+"categorias": [
+"Theory-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3232328",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3232251",
+"data": "2026-11-21",
+"titulo": "Scalar dynamics in a subclass Ia mimetic DHOST bounce",
+"autores": [
+"Machado, Idaiane L.",
+"Cai, Yi-Fu"
+],
+"n_autores": 2,
+"autores_br": [
+"Machado, Idaiane L."
+],
+"instituicoes_br": [
+"Espirito Santo U."
+],
+"colaboracao": "",
+"arxiv": "2611.28463",
+"categoria_arxiv": "astro-ph.CO",
+"categorias": [
+"Astrophysics"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3232251",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3232705",
+"data": "2026-11-20",
+"titulo": "Medium Separation Scheme and the Cold‐Magnetized Superconducting Quark Matter",
+"autores": [
+"Duarte, Dyana C.",
+"Azeredo, Francisco X.",
+"Farias, Ricardo L.S."
+],
+"n_autores": 3,
+"autores_br": [
+"Duarte, Dyana C.",
+"Azeredo, Francisco X.",
+"Farias, Ricardo L.S."
+],
+"instituicoes_br": [
+"Santa Maria U., Brazil"
+],
+"colaboracao": "",
+"arxiv": null,
+"categoria_arxiv": null,
+"categorias": [
+"Phenomenology-HEP",
+"Theory-HEP",
+"Theory-Nucl"
+],
+"doi": "10.1002/asna.70175",
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3232705",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3231683",
+"data": "2026-11-20",
+"titulo": "A covariant analysis of massless Dirac fields in LRS spacetimes",
+"autores": [
+"Bittencourt, Eduardo",
+"Carloni, Sante",
+"De Maria, Giuseppe",
+"Dunsby, Peter K.S."
+],
+"n_autores": 4,
+"autores_br": [
+"Bittencourt, Eduardo"
+],
+"instituicoes_br": [
+"Itajuba Federal U."
+],
+"colaboracao": "",
+"arxiv": "2611.27271",
+"categoria_arxiv": "gr-qc",
+"categorias": [
+"Gravitation and Cosmology",
+"Theory-HEP",
+"Math and Math Physics"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3231683",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3231828",
+"data": "2026-11-20",
+"titulo": "Classical simulability and hardware diagnostics for QAOA on geographic coverage benchmarks",
+"autores": [
+"Luiz, F.S.",
+"Abreu, D.",
+"Abelém, A.J.G.",
+"Da Fonseca, J.E.",
+"Santos, A.F.P.",
+"de Oliveira, M.C."
+],
+"n_autores": 6,
+"autores_br": [
+"Luiz, F.S.",
+"Abreu, D.",
+"Abelém, A.J.G.",
+"Da Fonseca, J.E.",
+"Santos, A.F.P.",
+"de Oliveira, M.C."
+],
+"instituicoes_br": [
+"Campinas State U.",
+"Para U.",
+"Rio de Janeiro Federal U.",
+"Unlisted, BR"
+],
+"colaboracao": "",
+"arxiv": "2611.27507",
+"categoria_arxiv": "quant-ph",
+"categorias": [
+"Quantum Physics"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3231828",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3231871",
+"data": "2026-11-20",
+"titulo": "Quantifying the TKM-IKT ambiguity: translating the theoretical benchmark into experimental discriminants for future colliders",
+"autores": [
+"Becker, G. Zardo",
+"Bodmann, Benno",
+"Vasconcellos, César A. Zen"
+],
+"n_autores": 3,
+"autores_br": [
+"Becker, G. Zardo",
+"Bodmann, Benno"
+],
+"instituicoes_br": [
+"Rio Grande do Sul U.",
+"Santa Catarina U."
+],
+"colaboracao": "",
+"arxiv": "2611.27801",
+"categoria_arxiv": "hep-ph",
+"categorias": [
+"Phenomenology-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3231871",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3232220",
+"data": "2026-11-20",
+"titulo": "Scotogenic dark matter from gauged $L_μ+L_τ$",
+"autores": [
+"Echeverria-Puentes, J.",
+"Kovalenko, Sergey",
+"Sartori, Pablo San Martin",
+"Vaquera-Araujo, Carlos A.",
+"Villamizar, Yoxara",
+"Zamora Saa, Jilberto"
+],
+"n_autores": 6,
+"autores_br": [
+"Villamizar, Yoxara"
+],
+"instituicoes_br": [
+"Rio Grande do Norte U."
+],
+"colaboracao": "",
+"arxiv": "2611.28223",
+"categoria_arxiv": "hep-ph",
+"categorias": [
+"Phenomenology-HEP",
+"Theory-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3232220",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3232449",
+"data": "2026-11-20",
+"titulo": "Isolating higher-order Lorentz-violating effects in antihydrogen spectroscopy",
+"autores": [
+"Silva, Edilberto O."
+],
+"n_autores": 1,
+"autores_br": [
+"Silva, Edilberto O."
+],
+"instituicoes_br": [
+"UFMA, Sao Luis"
+],
+"colaboracao": "",
+"arxiv": null,
+"categoria_arxiv": null,
+"categorias": [
+"Quantum Physics",
+"Theory-HEP",
+"Phenomenology-HEP"
+],
+"doi": "10.1016/j.cjph.2026.11.018",
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3232449",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3231390",
+"data": "2026-11-19",
+"titulo": "Quantifying the irrealism required by quantum random access codes",
+"autores": [
+"Dieguez, Pedro R."
+],
+"n_autores": 1,
+"autores_br": [
+"Dieguez, Pedro R."
+],
+"instituicoes_br": [
+"Parana Tech. Fed. U., Toledo"
+],
+"colaboracao": "",
+"arxiv": "2611.26340",
+"categoria_arxiv": "quant-ph",
+"categorias": [
+"Quantum Physics"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3231390",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3232164",
+"data": "2026-11-19",
+"titulo": "Heavy Quark-antiquark Systems in a Galilean Covariant MIT Bag Model",
+"autores": [
+"Petronilo, G.X.A.",
+"Machado, M.V.T.",
+"Luz, R.R.",
+"Santana, A.E."
+],
+"n_autores": 4,
+"autores_br": [
+"Petronilo, G.X.A.",
+"Machado, M.V.T.",
+"Luz, R.R.",
+"Santana, A.E."
+],
+"instituicoes_br": [
+"Brasilia U.",
+"Maraba, Para Fed. U.",
+"Rio Grande do Sul U.",
+"UFMA, Bacanga"
+],
+"colaboracao": "",
+"arxiv": "2611.28160",
+"categoria_arxiv": "hep-ph",
+"categorias": [
+"Phenomenology-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3232164",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3231351",
+"data": "2026-11-19",
+"titulo": "Inclusive and diffractive D meson photoproduction in $pPb$ collisions at the LHC using Pythia8 framework",
+"autores": [
+"Goncalves, Victor P.",
+"Santana, Luana",
+"Schäfer, Wolfgang"
+],
+"n_autores": 3,
+"autores_br": [
+"Santana, Luana"
+],
+"instituicoes_br": [
+"Pelotas U."
+],
+"colaboracao": "",
+"arxiv": "2611.25933",
+"categoria_arxiv": "hep-ph",
+"categorias": [
+"Phenomenology-HEP",
+"Experiment-HEP",
+"Experiment-Nucl",
+"Theory-Nucl"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3231351",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3231299",
+"data": "2026-11-19",
+"titulo": "Majorana dark matter from a thick-to-thin brane junction: Modal stability, real-mediator coannihilation, and a dark-radiation imprint",
+"autores": [
+"Brito, F.A."
+],
+"n_autores": 1,
+"autores_br": [
+"Brito, F.A."
+],
+"instituicoes_br": [
+"Campina Grande Federal U."
+],
+"colaboracao": "",
+"arxiv": "2611.25872",
+"categoria_arxiv": "hep-ph",
+"categorias": [
+"Phenomenology-HEP",
+"Theory-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3231299",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3232849",
+"data": "2026-11-19",
+"titulo": "Precise Determination of Pomeron Intercept via Scaling Entropy",
+"autores": [
+"Moriggi, L.S."
+],
+"n_autores": 1,
+"autores_br": [
+"Moriggi, L.S."
+],
+"instituicoes_br": [
+"Unlisted, BR"
+],
+"colaboracao": "",
+"arxiv": null,
+"categoria_arxiv": null,
+"categorias": [
+"Phenomenology-HEP"
+],
+"doi": "10.1134/S1063779626701959",
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3232849",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3231894",
+"data": "2026-11-19",
+"titulo": "Progress in measurements of the CKM angle $γ$ and charm mixing at LHCb",
+"autores": [],
+"n_autores": 1193,
+"autores_br": [],
+"instituicoes_br": [],
+"colaboracao": "LHCb",
+"arxiv": "2611.26449",
+"categoria_arxiv": "hep-ex",
+"categorias": [
+"Experiment-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3231894",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3231385",
+"data": "2026-11-19",
+"titulo": "Sourcing vector perturbations in warm inflation through shear viscous effects",
+"autores": [
+"Berera, Arjun",
+"Brahma, Suddhasattwa",
+"Qiu, Zizang",
+"O. Ramos, Rudnei"
+],
+"n_autores": 4,
+"autores_br": [
+"O. Ramos, Rudnei"
+],
+"instituicoes_br": [
+"Rio de Janeiro State U."
+],
+"colaboracao": "",
+"arxiv": "2611.26225",
+"categoria_arxiv": "astro-ph.CO",
+"categorias": [
+"Astrophysics",
+"Gravitation and Cosmology",
+"Phenomenology-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3231385",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3232177",
+"data": "2026-11-19",
+"titulo": "Stationary branches of non-canonical spinor theories and their cosmology",
+"autores": [
+"Moschella, Ugo",
+"Novello, Mario",
+"Piattella, Oliver F."
+],
+"n_autores": 3,
+"autores_br": [
+"Novello, Mario"
+],
+"instituicoes_br": [
+"Rio de Janeiro, CBPF"
+],
+"colaboracao": "",
+"arxiv": "2611.28149",
+"categoria_arxiv": "gr-qc",
+"categorias": [
+"Gravitation and Cosmology"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3232177",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3232898",
+"data": "2026-11-19",
+"titulo": "Coherent Photoproduction of Light Vector Mesons in Ultraperipheral Heavy Ion Collisions at the LHC within the Reggeometric Pomeron Model",
+"autores": [
+"Jenkovszky, L.",
+"Rocha, É. S.",
+"Machado, M.V.T."
+],
+"n_autores": 3,
+"autores_br": [
+"Rocha, É. S.",
+"Machado, M.V.T."
+],
+"instituicoes_br": [
+"Rio Grande do Sul U."
+],
+"colaboracao": "",
+"arxiv": null,
+"categoria_arxiv": null,
+"categorias": [
+"Phenomenology-HEP"
+],
+"doi": "10.1134/S1063779626701935",
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3232898",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3230795",
+"data": "2026-11-18",
+"titulo": "Helicity-squared scaling of post-eikonal phases for electromagnetic and gravitational waves in Ricci-flat spacetimes",
+"autores": [
+"Almeida, C.A.S."
+],
+"n_autores": 1,
+"autores_br": [
+"Almeida, C.A.S."
+],
+"instituicoes_br": [
+"Ceara U."
+],
+"colaboracao": "",
+"arxiv": "2611.23706",
+"categoria_arxiv": "gr-qc",
+"categorias": [
+"Gravitation and Cosmology"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3230795",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3231111",
+"data": "2026-11-18",
+"titulo": "Localization of a 3-form gauge field in a braneworld",
+"autores": [
+"Chattopadhyay, Pratik",
+"Neves, M.J."
+],
+"n_autores": 2,
+"autores_br": [
+"Neves, M.J."
+],
+"instituicoes_br": [
+"Rio de Janeiro Rural U."
+],
+"colaboracao": "",
+"arxiv": "2611.24510",
+"categoria_arxiv": "hep-th",
+"categorias": [
+"Theory-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3231111",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3231194",
+"data": "2026-11-18",
+"titulo": "Measurements of the total and differential inclusive electron neutrino charged-current cross sections on argon with SBND",
+"autores": [],
+"n_autores": 191,
+"autores_br": [],
+"instituicoes_br": [],
+"colaboracao": "",
+"arxiv": "2611.25098",
+"categoria_arxiv": "hep-ex",
+"categorias": [
+"Experiment-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3231194",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3231151",
+"data": "2026-11-18",
+"titulo": "Environment-assisted imaginary time evolution in feedback-based quantum algorithms",
+"autores": [
+"Souza, J.C. Bellizotti",
+"de Oliveira, M.C."
+],
+"n_autores": 2,
+"autores_br": [
+"Souza, J.C. Bellizotti",
+"de Oliveira, M.C."
+],
+"instituicoes_br": [
+"Campinas State U."
+],
+"colaboracao": "",
+"arxiv": "2611.24783",
+"categoria_arxiv": "quant-ph",
+"categorias": [
+"Quantum Physics"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3231151",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3230957",
+"data": "2026-11-18",
+"titulo": "A fully differential charged-particle phase-space measurement of $Z$+jets production in $pp$ collisions at $\\sqrt{s}=13$ TeV with the ATLAS detector",
+"autores": [],
+"n_autores": 2884,
+"autores_br": [],
+"instituicoes_br": [],
+"colaboracao": "ATLAS",
+"arxiv": "2611.24270",
+"categoria_arxiv": "hep-ex",
+"categorias": [
+"Experiment-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3230957",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3230779",
+"data": "2026-11-17",
+"titulo": "Comment on \"Exact, nonsingular black holes from a phantom DBI field as primordial dark matter\"",
+"autores": [
+"Azreg-Aïnou, Mustapha",
+"de Paula, Marco A.A."
+],
+"n_autores": 2,
+"autores_br": [
+"de Paula, Marco A.A."
+],
+"instituicoes_br": [
+"UFOPA, Santarem"
+],
+"colaboracao": "",
+"arxiv": "2611.23597",
+"categoria_arxiv": "gr-qc",
+"categorias": [
+"Gravitation and Cosmology",
+"Phenomenology-HEP",
+"Theory-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3230779",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3230360",
+"data": "2026-11-17",
+"titulo": "Effects of QCD Equation of State on Cosmological Parameters and Stochastic Gravitational-Waves Spectrum",
+"autores": [
+"Giannini, André V.",
+"Gonçalves, Victor P.",
+"Sanches, Samuel M."
+],
+"n_autores": 3,
+"autores_br": [
+"Giannini, André V.",
+"Gonçalves, Victor P.",
+"Sanches, Samuel M."
+],
+"instituicoes_br": [
+"ABC Federal U.",
+"Centro U. FEI, Sao Bernardo do Campo",
+"Pelotas U.",
+"Rio Grande do Norte U.",
+"UDESC, CCT"
+],
+"colaboracao": "",
+"arxiv": "2611.22719",
+"categoria_arxiv": "astro-ph.CO",
+"categorias": [
+"Astrophysics",
+"Phenomenology-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3230360",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3230667",
+"data": "2026-11-17",
+"titulo": "Axion electrodynamics and the advection-diffusion structure of TEM modes in hollow-conductor waveguides",
+"autores": [
+"Gomes, André H."
+],
+"n_autores": 1,
+"autores_br": [
+"Gomes, André H."
+],
+"instituicoes_br": [
+"Espirito Santo U."
+],
+"colaboracao": "",
+"arxiv": "2611.22839",
+"categoria_arxiv": "cond-mat.mes-hall",
+"categorias": [
+"Condensed Matter",
+"Theory-HEP",
+"General Physics"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3230667",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3230671",
+"data": "2026-11-17",
+"titulo": "Absolute luminosity calibration of the LHCb detector in $pp$ collisions at $\\sqrt{s} = 13$ TeV with beam-gas imaging",
+"autores": [],
+"n_autores": 1186,
+"autores_br": [],
+"instituicoes_br": [],
+"colaboracao": "LHCb",
+"arxiv": "2611.23013",
+"categoria_arxiv": "hep-ex",
+"categorias": [
+"Experiment-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3230671",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3230693",
+"data": "2026-11-17",
+"titulo": "Flavor-dependent quark-mass scaling and the fate of the strange-matter window in self-bound quark stars",
+"autores": [
+"Teruya, G.",
+"Lugones, G.",
+"Grunfeld, A.G."
+],
+"n_autores": 3,
+"autores_br": [
+"Teruya, G.",
+"Lugones, G."
+],
+"instituicoes_br": [
+"ABC Federal U."
+],
+"colaboracao": "",
+"arxiv": "2611.23071",
+"categoria_arxiv": "nucl-th",
+"categorias": [
+"Theory-Nucl",
+"Astrophysics",
+"Phenomenology-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3230693",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3230364",
+"data": "2026-11-17",
+"titulo": "Search for the low-mass isotropic signature of QCD instantons in $pp$ collisions at $\\sqrt{s} = 13$ TeV using the ATLAS detector",
+"autores": [],
+"n_autores": 2886,
+"autores_br": [],
+"instituicoes_br": [],
+"colaboracao": "ATLAS",
+"arxiv": "2611.22092",
+"categoria_arxiv": "hep-ex",
+"categorias": [
+"Experiment-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3230364",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3230325",
+"data": "2026-11-17",
+"titulo": "Quality Control for the LGAD sensors of the ATLAS High Granularity Timing Detector",
+"autores": [],
+"n_autores": 242,
+"autores_br": [],
+"instituicoes_br": [],
+"colaboracao": "",
+"arxiv": "2611.22201",
+"categoria_arxiv": "physics.ins-det",
+"categorias": [
+"Instrumentation"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3230325",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3230101",
+"data": "2026-11-16",
+"titulo": "Inferring the neutral-current neutrino--nucleon cross section from IceCube data",
+"autores": [
+"Francener, Reinaldo",
+"Goncalves, Victor P."
+],
+"n_autores": 2,
+"autores_br": [
+"Francener, Reinaldo",
+"Goncalves, Victor P."
+],
+"instituicoes_br": [
+"Pelotas U."
+],
+"colaboracao": "",
+"arxiv": "2611.20887",
+"categoria_arxiv": "hep-ph",
+"categorias": [
+"Phenomenology-HEP",
+"Experiment-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3230101",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3229857",
+"data": "2026-11-16",
+"titulo": "Shortest-path percolation and structural robustness of quantum internet networks",
+"autores": [
+"Francheto, Victor H.F.",
+"Peron, Thomas"
+],
+"n_autores": 2,
+"autores_br": [
+"Francheto, Victor H.F.",
+"Peron, Thomas"
+],
+"instituicoes_br": [
+"Sao Paulo U., Sao Carlos"
+],
+"colaboracao": "",
+"arxiv": "2611.21855",
+"categoria_arxiv": "physics.soc-ph",
+"categorias": [
+"Other",
+"Condensed Matter",
+"Computing",
+"Quantum Physics"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3229857",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3229500",
+"data": "2026-11-15",
+"titulo": "Dymnikova black string",
+"autores": [
+"Barbosa, L.G.",
+"Santos, L.C.N.",
+"Barros, C.C."
+],
+"n_autores": 3,
+"autores_br": [
+"Barbosa, L.G.",
+"Santos, L.C.N.",
+"Barros, C.C."
+],
+"instituicoes_br": [
+"Santa Catarina U.",
+"Tech. Fed. Parana U."
+],
+"colaboracao": "",
+"arxiv": "2611.19682",
+"categoria_arxiv": "gr-qc",
+"categorias": [
+"Gravitation and Cosmology"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3229500",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3229933",
+"data": "2026-11-15",
+"titulo": "Towards the LSST DESC pipeline for cosmology with galaxy clusters -- design and validation on simulations",
+"autores": [
+"Barroso, E.J.",
+"Payerne, C.",
+"Aguena, M.",
+"Combet, C.",
+"Elles, S.",
+"Guillemin, T."
+],
+"n_autores": 26,
+"autores_br": [
+"Vitenti, S.D.P.",
+"Penna-Lima, M."
+],
+"instituicoes_br": [
+"Brasilia U.",
+"Londrina U."
+],
+"colaboracao": "LSST Dark Energy Science",
+"arxiv": "2611.19899",
+"categoria_arxiv": "astro-ph.CO",
+"categorias": [
+"Astrophysics",
+"Instrumentation"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3229933",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3230163",
+"data": "2026-11-15",
+"titulo": "The Future Circular Collider as a photon-photon collider",
+"autores": [
+"Rebello Teles, Patricia",
+"d'Enterria, David"
+],
+"n_autores": 2,
+"autores_br": [
+"Rebello Teles, Patricia"
+],
+"instituicoes_br": [
+"Rio de Janeiro, CBPF"
+],
+"colaboracao": "",
+"arxiv": "2611.20085",
+"categoria_arxiv": "hep-ph",
+"categorias": [
+"Phenomenology-HEP",
+"Experiment-HEP",
+"Experiment-Nucl",
+"Theory-Nucl"
+],
+"doi": null,
+"tipo": "conference paper",
+"link": "https://inspirehep.net/literature/3230163",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3233127",
+"data": "2026-11-15",
+"titulo": "Quantum Seesaw: Correlation-order visibility and the structural gravitational response of multipartite quantum matter",
+"autores": [
+"Guedes de Paiva Neto, Arnaldo Pinto"
+],
+"n_autores": 1,
+"autores_br": [
+"Guedes de Paiva Neto, Arnaldo Pinto"
+],
+"instituicoes_br": [
+"ABC Federal U."
+],
+"colaboracao": "",
+"arxiv": null,
+"categoria_arxiv": null,
+"categorias": [
+"Quantum Physics",
+"Gravitation and Cosmology"
+],
+"doi": "10.1016/j.nuclphysb.2026.117721",
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3233127",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3229976",
+"data": "2026-11-15",
+"titulo": "Off-shell one-loop counterterms of Palatini gravity with an independent background connection",
+"autores": [
+"Brandt, F.T.",
+"Menezes, G.A."
+],
+"n_autores": 2,
+"autores_br": [
+"Brandt, F.T.",
+"Menezes, G.A."
+],
+"instituicoes_br": [
+"Sao Paulo U."
+],
+"colaboracao": "",
+"arxiv": "2611.20295",
+"categoria_arxiv": "hep-th",
+"categorias": [
+"Theory-HEP",
+"Gravitation and Cosmology"
+],
+"doi": "10.1103/bqdy-8bsb",
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3229976",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3229337",
+"data": "2026-11-14",
+"titulo": "Projected DKP spin-1 sectors in a <math altimg=\"si5.svg\" display=\"inline\" id=\"d1e23\"><mrow><mo stretchy=\"false\">(</mo><mn>2</mn><mo linebreak=\"goodbreak\" linebreakstyle=\"after\">+</mo><mn>1</mn><mo stretchy=\"false\">)</mo></mrow></math>-dimensional static wormhole: Self-duality, helicity content, and spectral correspondence",
+"autores": [
+"Castro, Luis B."
+],
+"n_autores": 1,
+"autores_br": [
+"Castro, Luis B."
+],
+"instituicoes_br": [
+"UFMA, Bacanga"
+],
+"colaboracao": "",
+"arxiv": "2611.19058",
+"categoria_arxiv": "hep-th",
+"categorias": [
+"Theory-HEP",
+"Gravitation and Cosmology",
+"Math and Math Physics",
+"Quantum Physics"
+],
+"doi": "10.1016/j.aop.2026.170854",
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3229337",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3229514",
+"data": "2026-11-14",
+"titulo": "Local field shifts and the Gribov-Zwanziger horizon functional",
+"autores": [
+"Guimaraes Tedesco, Daniel"
+],
+"n_autores": 1,
+"autores_br": [
+"Guimaraes Tedesco, Daniel"
+],
+"instituicoes_br": [
+"Unlisted, BR"
+],
+"colaboracao": "",
+"arxiv": "2611.19513",
+"categoria_arxiv": "hep-th",
+"categorias": [
+"Theory-HEP"
+],
+"doi": "10.1140/epjp/s13360-026-08581-w",
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3229514",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3229335",
+"data": "2026-11-14",
+"titulo": "A proof of Nakamura's conjecture",
+"autores": [
+"Melikyan, Arsen R.",
+"Pinzul, Aleksandr"
+],
+"n_autores": 2,
+"autores_br": [
+"Melikyan, Arsen R.",
+"Pinzul, Aleksandr"
+],
+"instituicoes_br": [
+"Brasilia U."
+],
+"colaboracao": "",
+"arxiv": "2611.19558",
+"categoria_arxiv": "hep-th",
+"categorias": [
+"Theory-HEP",
+"Math and Math Physics"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3229335",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3233138",
+"data": "2026-11-14",
+"titulo": "Mod(A)Max black holes surrounded by perfect fluid dark matter: Parameter degeneracies, birefringent optics, and thermodynamic topology",
+"autores": [
+"Ahmed, Faizuddin",
+"Al-Badawi, Ahmad",
+"Silva, Edilberto O."
+],
+"n_autores": 3,
+"autores_br": [
+"Silva, Edilberto O."
+],
+"instituicoes_br": [
+"UFMA, Sao Luis"
+],
+"colaboracao": "",
+"arxiv": null,
+"categoria_arxiv": null,
+"categorias": [
+"Phenomenology-HEP",
+"Gravitation and Cosmology"
+],
+"doi": "10.1016/j.aop.2026.170840",
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3233138",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3231180",
+"data": "2026-11-13",
+"titulo": "Exact ultrastatic multi-throat wormholes: Geometry, energy conditions, and optical cavities",
+"autores": [
+"Lobo, Francisco S.N.",
+"Rodrigues, Manuel E.",
+"Róis, Gabriel I."
+],
+"n_autores": 3,
+"autores_br": [
+"Rodrigues, Manuel E."
+],
+"instituicoes_br": [
+"Maraba, Para Fed. U.",
+"Para U."
+],
+"colaboracao": "",
+"arxiv": "2611.24965",
+"categoria_arxiv": "gr-qc",
+"categorias": [
+"Gravitation and Cosmology",
+"Astrophysics",
+"Theory-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3231180",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3229414",
+"data": "2026-11-13",
+"titulo": "Cosmic ray muon seasonal variations with the ProtoDUNE-SP Detector",
+"autores": [],
+"n_autores": 1329,
+"autores_br": [],
+"instituicoes_br": [],
+"colaboracao": "DUNE",
+"arxiv": "2611.18997",
+"categoria_arxiv": "hep-ex",
+"categorias": [
+"Experiment-HEP",
+"Instrumentation"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3229414",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3229467",
+"data": "2026-11-13",
+"titulo": "Cosmography with gravitational waves II: Padé approximants in an extended redshift regime",
+"autores": [
+"Morais, Jonathan",
+"Gonçalves, Rodrigo",
+"Alcaniz, Jailson"
+],
+"n_autores": 3,
+"autores_br": [
+"Morais, Jonathan",
+"Gonçalves, Rodrigo",
+"Alcaniz, Jailson"
+],
+"instituicoes_br": [
+"Rio de Janeiro Observ.",
+"Rio de Janeiro Rural U."
+],
+"colaboracao": "",
+"arxiv": "2611.19006",
+"categoria_arxiv": "astro-ph.CO",
+"categorias": [
+"Astrophysics",
+"Gravitation and Cosmology"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3229467",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3228723",
+"data": "2026-11-13",
+"titulo": "Are hybrid hydrodynamic models missing soft-pion physics?",
+"autores": [
+"Ferreira, Osvaldo",
+"Domingues, Thiago S.",
+"Gardim, Fernando G.",
+"Muncinelli, Cicero D.",
+"Giannini, André V.",
+"Hippert, Mauricio"
+],
+"n_autores": 13,
+"autores_br": [
+"Ferreira, Osvaldo",
+"Domingues, Thiago S.",
+"Gardim, Fernando G.",
+"Muncinelli, Cicero D.",
+"Giannini, André V.",
+"Hippert, Mauricio",
+"Denicol, Gabriel S.",
+"Rocha, Gabriel S."
+],
+"instituicoes_br": [
+"Alfenas Fed. U., Pocos de Caldas",
+"Campinas State U.",
+"Niteroi, Fluminense U.",
+"Paraiba U.",
+"Rio de Janeiro, CBPF",
+"Santa Catarina U.",
+"Sao Paulo U."
+],
+"colaboracao": "",
+"arxiv": "2611.18290",
+"categoria_arxiv": "nucl-th",
+"categorias": [
+"Theory-Nucl",
+"Phenomenology-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3228723",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3229351",
+"data": "2026-11-13",
+"titulo": "Dissipation as a Resource for Entanglement via High-Spin Mediator Purification",
+"autores": [
+"Fernandes, Ellen Martins",
+"de Souza, Fabricio Macedo"
+],
+"n_autores": 2,
+"autores_br": [
+"Fernandes, Ellen Martins",
+"de Souza, Fabricio Macedo"
+],
+"instituicoes_br": [
+"Unlisted, BR"
+],
+"colaboracao": "",
+"arxiv": "2611.18489",
+"categoria_arxiv": "quant-ph",
+"categorias": [
+"Quantum Physics",
+"Condensed Matter"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3229351",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3228721",
+"data": "2026-11-13",
+"titulo": "Axial gravitational-wave propagation and mass--gravity identifiability in conformal scalar--tensor lensing",
+"autores": [
+"Gao, Z.F.",
+"Ma, W.Q.",
+"Wang, H.",
+"Cao, Z.J.",
+"Wang, N.",
+"Jin, G.Q."
+],
+"n_autores": 7,
+"autores_br": [
+"de Andrade, Luiz C. Garcia"
+],
+"instituicoes_br": [
+"Rio de Janeiro State U."
+],
+"colaboracao": "",
+"arxiv": "2611.17840",
+"categoria_arxiv": "gr-qc",
+"categorias": [
+"Gravitation and Cosmology"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3228721",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3228756",
+"data": "2026-11-13",
+"titulo": "Searching for signatures of criticality in heavy-ion collisions using two-pion correlation functions",
+"autores": [
+"Ayala, Alejandro",
+"Bernal-Langarica, Santiago",
+"Csanád, Máté",
+"Domínguez, Isabel",
+"Gaspar, Irving I.",
+"Hernández, Luis A."
+],
+"n_autores": 14,
+"autores_br": [
+"Ayala, Alejandro"
+],
+"instituicoes_br": [
+"Sao Paulo U.",
+"Sao Paulo, IFT"
+],
+"colaboracao": "",
+"arxiv": "2611.17717",
+"categoria_arxiv": "hep-ph",
+"categorias": [
+"Phenomenology-HEP",
+"Theory-Nucl"
+],
+"doi": null,
+"tipo": "conference paper",
+"link": "https://inspirehep.net/literature/3228756",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3228746",
+"data": "2026-11-13",
+"titulo": "Euclid Data Release 1 (DR1) : Performance of the redshift measurement and spectroscopic analysis",
+"autores": [],
+"n_autores": 361,
+"autores_br": [],
+"instituicoes_br": [],
+"colaboracao": "Euclid",
+"arxiv": "2611.17960",
+"categoria_arxiv": "astro-ph.CO",
+"categorias": [
+"Astrophysics"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3228746",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3228258",
+"data": "2026-11-12",
+"titulo": "Implementation of a 1D Gaussian-modulated CV-QKD under finite-size parameter estimation",
+"autores": [
+"Nascimento, Christiano M.S.",
+"Anka, Maron F.",
+"Menezes, Gabriel A.V.",
+"de Sousa, Davi J.G.",
+"Neto, Nelson A.",
+"Matoso, Artur A."
+],
+"n_autores": 9,
+"autores_br": [
+"Nascimento, Christiano M.S.",
+"Anka, Maron F.",
+"Menezes, Gabriel A.V.",
+"de Sousa, Davi J.G.",
+"Neto, Nelson A.",
+"Matoso, Artur A.",
+"Silva, Valéria L.",
+"Temporão, Guilherme P."
+],
+"instituicoes_br": [
+"Rio de Janeiro, Pont. U. Catol.",
+"U. SENAI CIMATEC, Salvador",
+"Unlisted, BR"
+],
+"colaboracao": "",
+"arxiv": "2611.17250",
+"categoria_arxiv": "quant-ph",
+"categorias": [
+"Quantum Physics",
+"General Physics"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3228258",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3229583",
+"data": "2026-11-12",
+"titulo": "Stronger-to-weaker gravity in generalized Brans-Dicke cosmology and implications for the Hubble and $S_8$ tensions",
+"autores": [
+"Leão, Lucas P.C.",
+"Dorsch, Gláuber C.",
+"Jorás, Sergio E.",
+"Olmo, Gonzalo J."
+],
+"n_autores": 4,
+"autores_br": [
+"Leão, Lucas P.C.",
+"Dorsch, Gláuber C.",
+"Jorás, Sergio E.",
+"Olmo, Gonzalo J."
+],
+"instituicoes_br": [
+"Minas Gerais U.",
+"Paraiba U.",
+"Rio de Janeiro Federal U."
+],
+"colaboracao": "",
+"arxiv": "2611.18784",
+"categoria_arxiv": "physics.gen-ph",
+"categorias": [
+"General Physics"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3229583",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3228628",
+"data": "2026-11-12",
+"titulo": "Sasakian Hodge Numbers of Calabi-Yau Links",
+"autores": [
+"Hirst, Edward",
+"Earp, Henrique N. Sá",
+"Silva, Tomás S.R."
+],
+"n_autores": 3,
+"autores_br": [
+"Hirst, Edward",
+"Earp, Henrique N. Sá",
+"Silva, Tomás S.R."
+],
+"instituicoes_br": [
+"Campinas State U., IMECC"
+],
+"colaboracao": "",
+"arxiv": "2611.17419",
+"categoria_arxiv": "math.AG",
+"categorias": [
+"Math and Math Physics",
+"Theory-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3228628",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3227864",
+"data": "2026-11-12",
+"titulo": "Programming Quantum Circuit Parameters with Large Language Models",
+"autores": [
+"Farias, Tiago de Souza",
+"Porto, Caio Moraes",
+"Fonseca, Matheus da Silva",
+"Carpi, Nicolas Armando Cabrera",
+"de Araujo Oliveira, Anderson",
+"Villas-Boas, Celso Jorge"
+],
+"n_autores": 6,
+"autores_br": [
+"Farias, Tiago de Souza",
+"Porto, Caio Moraes",
+"Fonseca, Matheus da Silva",
+"Carpi, Nicolas Armando Cabrera",
+"de Araujo Oliveira, Anderson"
+],
+"instituicoes_br": [
+"Sao Carlos Federal U.",
+"Sao Paulo U., Sao Carlos"
+],
+"colaboracao": "",
+"arxiv": "2611.17246",
+"categoria_arxiv": "quant-ph",
+"categorias": [
+"Quantum Physics",
+"Computing"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3227864",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3228231",
+"data": "2026-11-12",
+"titulo": "Non-interferometric tests of gravitational decoherence models with mechanical oscillators",
+"autores": [
+"Donadi, Sandro",
+"Lobo, Iarley P.",
+"Fadel, Matteo"
+],
+"n_autores": 3,
+"autores_br": [
+"Lobo, Iarley P."
+],
+"instituicoes_br": [
+"Campina Grande Federal U.",
+"Paraiba U."
+],
+"colaboracao": "",
+"arxiv": "2611.17260",
+"categoria_arxiv": "quant-ph",
+"categorias": [
+"Quantum Physics",
+"Gravitation and Cosmology"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3228231",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3228149",
+"data": "2026-11-12",
+"titulo": "Euclid Data Release 1 (DR1): Spacecraft performance in the L2 environment",
+"autores": [],
+"n_autores": 366,
+"autores_br": [],
+"instituicoes_br": [],
+"colaboracao": "Euclid",
+"arxiv": "2611.16548",
+"categoria_arxiv": "astro-ph.IM",
+"categorias": [
+"Instrumentation",
+"Astrophysics"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3228149",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3228176",
+"data": "2026-11-12",
+"titulo": "Euclid Data Release 1 (DR1). Multi-band photometry validation on COSMOS extragalactic sources",
+"autores": [],
+"n_autores": 327,
+"autores_br": [],
+"instituicoes_br": [],
+"colaboracao": "Euclid",
+"arxiv": "2611.16825",
+"categoria_arxiv": "astro-ph.CO",
+"categorias": [
+"Astrophysics"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3228176",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3228251",
+"data": "2026-11-12",
+"titulo": "Euclid Data Release 1 (DR1): The Euclid surveys at DR1",
+"autores": [],
+"n_autores": 410,
+"autores_br": [],
+"instituicoes_br": [],
+"colaboracao": "Euclid",
+"arxiv": "2611.17040",
+"categoria_arxiv": "astro-ph.CO",
+"categorias": [
+"Astrophysics"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3228251",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3228190",
+"data": "2026-11-12",
+"titulo": "Unconstrained $\\mathbb{Z}_2$ gauge theory on a triangular lattice: deconfined fermions in a vison crystal and superfluidity",
+"autores": [
+"Kennedy, Welberth",
+"Inácio, João C.",
+"Assaad, Fakher F."
+],
+"n_autores": 3,
+"autores_br": [
+"Kennedy, Welberth"
+],
+"instituicoes_br": [
+"Rio de Janeiro Federal U."
+],
+"colaboracao": "",
+"arxiv": "2611.16988",
+"categoria_arxiv": "cond-mat.str-el",
+"categorias": [
+"Condensed Matter",
+"Lattice"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3228190",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3232970",
+"data": "2026-11-12",
+"titulo": "Exact scalar and fermionic propagators in a uniform electric background",
+"autores": [
+"Corrêa, Emerson B.S."
+],
+"n_autores": 1,
+"autores_br": [
+"Corrêa, Emerson B.S."
+],
+"instituicoes_br": [
+"Para U."
+],
+"colaboracao": "",
+"arxiv": "2611.31528",
+"categoria_arxiv": "hep-th",
+"categorias": [
+"Theory-HEP"
+],
+"doi": "10.1016/j.aop.2026.170811",
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3232970",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3228105",
+"data": "2026-11-12",
+"titulo": "Euclid Data Release 1 (DR1). NIR astrometric calibration",
+"autores": [],
+"n_autores": 333,
+"autores_br": [],
+"instituicoes_br": [],
+"colaboracao": "Euclid",
+"arxiv": "2611.16486",
+"categoria_arxiv": "astro-ph.IM",
+"categorias": [
+"Instrumentation",
+"Astrophysics"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3228105",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3228109",
+"data": "2026-11-12",
+"titulo": "Euclid Data Release 1 (DR1). The PHZ processing function for the physical properties of galaxies",
+"autores": [],
+"n_autores": 335,
+"autores_br": [],
+"instituicoes_br": [],
+"colaboracao": "Euclid",
+"arxiv": "2611.16444",
+"categoria_arxiv": "astro-ph.GA",
+"categorias": [
+"Astrophysics"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3228109",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3228130",
+"data": "2026-11-12",
+"titulo": "Euclid Data Release 1 (DR1): Calibration strategy and observations",
+"autores": [],
+"n_autores": 408,
+"autores_br": [],
+"instituicoes_br": [],
+"colaboracao": "Euclid",
+"arxiv": "2611.16546",
+"categoria_arxiv": "astro-ph.IM",
+"categorias": [
+"Instrumentation",
+"Astrophysics"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3228130",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3228179",
+"data": "2026-11-12",
+"titulo": "Observation of the $Λ(1520)$ suppression in Pb-Pb collisions at $\\sqrt{s_{\\rm NN}} = 5.02$ TeV",
+"autores": [],
+"n_autores": 1039,
+"autores_br": [],
+"instituicoes_br": [],
+"colaboracao": "ALICE",
+"arxiv": "2611.17010",
+"categoria_arxiv": "nucl-ex",
+"categorias": [
+"Experiment-Nucl"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3228179",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3228269",
+"data": "2026-11-12",
+"titulo": "Euclid data release 1 (DR1) - SIR spectroscopic calibration",
+"autores": [],
+"n_autores": 358,
+"autores_br": [],
+"instituicoes_br": [],
+"colaboracao": "Euclid",
+"arxiv": "2611.17305",
+"categoria_arxiv": "astro-ph.IM",
+"categorias": [
+"Instrumentation",
+"Astrophysics"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3228269",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3228924",
+"data": "2026-11-12",
+"titulo": "Performance of the ATLAS tau trigger in Run 3 and future prospects",
+"autores": [],
+"n_autores": 2887,
+"autores_br": [],
+"instituicoes_br": [],
+"colaboracao": "ATLAS",
+"arxiv": "2611.16454",
+"categoria_arxiv": "hep-ex",
+"categorias": [
+"Experiment-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3228924",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3228925",
+"data": "2026-11-12",
+"titulo": "Multi-approach Standard Model Effective Field Theory analyses of top-quark associated production in leptonic final states at $\\sqrt{s}=13$ TeV with the ATLAS detector",
+"autores": [],
+"n_autores": 2885,
+"autores_br": [],
+"instituicoes_br": [],
+"colaboracao": "ATLAS",
+"arxiv": "2611.16347",
+"categoria_arxiv": "hep-ex",
+"categorias": [
+"Experiment-HEP"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3228925",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3228068",
+"data": "2026-11-12",
+"titulo": "Euclid Data Release 1 (DR1). Near-infrared processing and data products",
+"autores": [],
+"n_autores": 361,
+"autores_br": [],
+"instituicoes_br": [],
+"colaboracao": "Euclid",
+"arxiv": "2611.16119",
+"categoria_arxiv": "astro-ph.IM",
+"categorias": [
+"Instrumentation",
+"Astrophysics"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3228068",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3228128",
+"data": "2026-11-12",
+"titulo": "Euclid Data Release 1 (DR1). Colouring Euclid with external ground-based imaging data",
+"autores": [],
+"n_autores": 359,
+"autores_br": [],
+"instituicoes_br": [],
+"colaboracao": "Euclid",
+"arxiv": "2611.16533",
+"categoria_arxiv": "astro-ph.CO",
+"categorias": [
+"Astrophysics"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3228128",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3228137",
+"data": "2026-11-12",
+"titulo": "Euclid Data Release 1 (DR1). An overview of the Science Ground Segment architecture and operations",
+"autores": [],
+"n_autores": 376,
+"autores_br": [],
+"instituicoes_br": [],
+"colaboracao": "Euclid",
+"arxiv": "2611.16480",
+"categoria_arxiv": "astro-ph.IM",
+"categorias": [
+"Instrumentation",
+"Astrophysics"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3228137",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3228153",
+"data": "2026-11-12",
+"titulo": "Euclid Data Release 1 (DR1): Euclid photometric masks",
+"autores": [],
+"n_autores": 255,
+"autores_br": [],
+"instituicoes_br": [],
+"colaboracao": "Euclid",
+"arxiv": "2611.16602",
+"categoria_arxiv": "astro-ph.CO",
+"categorias": [
+"Astrophysics"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3228153",
+"visto_em": "carga inicial"
+},
+{
+"id": "inspire-3228758",
+"data": "2026-11-12",
+"titulo": "Euclid Data Release 1 (DR1). Enhancing deep-learning models: the impact of image processing and training data selection for strong-lens detection",
+"autores": [],
+"n_autores": 299,
+"autores_br": [],
+"instituicoes_br": [],
+"colaboracao": "Euclid",
+"arxiv": "2611.17420",
+"categoria_arxiv": "astro-ph.CO",
+"categorias": [
+"Astrophysics"
+],
+"doi": null,
+"tipo": "article",
+"link": "https://inspirehep.net/literature/3228758",
+"visto_em": "carga inicial"
+}
+]

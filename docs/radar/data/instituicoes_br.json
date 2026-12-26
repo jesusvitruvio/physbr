@@ -1,0 +1,901 @@
+{
+"data": "2026-12-19",
+"itens": [
+{
+"id": 3128692,
+"nome": "U. Santa Cecilia"
+},
+{
+"id": 3152605,
+"nome": "State Secretary of Sci., Technol. and Higher Educ. of the State of Ceará, Fortaleza"
+},
+{
+"id": 904374,
+"nome": "Maringa U."
+},
+{
+"id": 1637280,
+"nome": "IEAv, Sao Jose dos Campos"
+},
+{
+"id": 1639370,
+"nome": "UFT, Gurupi"
+},
+{
+"id": 2760654,
+"nome": "UFT, Tocantins"
+},
+{
+"id": 2856532,
+"nome": "UFERSA, Mossoro"
+},
+{
+"id": 2101671,
+"nome": "UEMASUL"
+},
+{
+"id": 1250680,
+"nome": "IFRN, Rio Grande do Norte"
+},
+{
+"id": 1263837,
+"nome": "FAINOR, Vitoria da Conquista"
+},
+{
+"id": 1267127,
+"nome": "UFAM, Belem"
+},
+{
+"id": 1225723,
+"nome": "SETEC, DPF, Sao Paulo"
+},
+{
+"id": 1229550,
+"nome": "Pont. U. Catolica Rio Grande do Sul, Porto Alegre"
+},
+{
+"id": 1231659,
+"nome": "Inst. Fed. Educ., Sao Borja"
+},
+{
+"id": 1240952,
+"nome": "Brazilian Space Agency"
+},
+{
+"id": 1240962,
+"nome": "Colegio Pedro II"
+},
+{
+"id": 904520,
+"nome": "Rio de Janeiro, Inst. Military Eng."
+},
+{
+"id": 904552,
+"nome": "Barretos, Fund. Educ."
+},
+{
+"id": 904556,
+"nome": "Rio Claro State U."
+},
+{
+"id": 905659,
+"nome": "Sao Jose do Rio Preto, IBLCE"
+},
+{
+"id": 1639372,
+"nome": "UFT, Porto Nacional"
+},
+{
+"id": 1675234,
+"nome": "IFSP, Sao Paulo"
+},
+{
+"id": 1677660,
+"nome": "U. Cuiaba, Brazil"
+},
+{
+"id": 908461,
+"nome": "Rio de Janeiro, CLAF"
+},
+{
+"id": 908492,
+"nome": "CCS, UNICAMP"
+},
+{
+"id": 908493,
+"nome": "FEEC, UNICAMP"
+},
+{
+"id": 905396,
+"nome": "Rio de Janeiro, LNCC"
+},
+{
+"id": 908106,
+"nome": "Pont. Catolica U., Campinas"
+},
+{
+"id": 908144,
+"nome": "CPTEC, Sao Paulo"
+},
+{
+"id": 908185,
+"nome": "Grande Rio U., Duque de Caxias"
+},
+{
+"id": 908209,
+"nome": "Santo Amaro U."
+},
+{
+"id": 908235,
+"nome": "Observ. Muni., Campinas"
+},
+{
+"id": 1187698,
+"nome": "FESP, Sao Paulo"
+},
+{
+"id": 1241111,
+"nome": "SENAI/CETIQT, Rio de Janeiro"
+},
+{
+"id": 1241137,
+"nome": "Soc. Brasileira Fis., Sao Paulo"
+},
+{
+"id": 907761,
+"nome": "EMBRAPA, Sao Carlos"
+},
+{
+"id": 907791,
+"nome": "Sao Judas Tadeu U."
+},
+{
+"id": 907849,
+"nome": "Itajuba, LNA"
+},
+{
+"id": 1409203,
+"nome": "UFRJ, Macae"
+},
+{
+"id": 907528,
+"nome": "Jahu, Fac. Tech."
+},
+{
+"id": 907582,
+"nome": "Rio de Janeiro, Inst. Rad. Prot. Dosim."
+},
+{
+"id": 907686,
+"nome": "PUC, Minas Gerais"
+},
+{
+"id": 907696,
+"nome": "Sao Paulo U., FFCLRP"
+},
+{
+"id": 908724,
+"nome": "Barra Mansa Centro U."
+},
+{
+"id": 908725,
+"nome": "Fundacao Osorio"
+},
+{
+"id": 908726,
+"nome": "Rio de Janeiro Coll."
+},
+{
+"id": 908777,
+"nome": "Regional Integrada U."
+},
+{
+"id": 908778,
+"nome": "Oeste U., Toledo"
+},
+{
+"id": 907932,
+"nome": "FIG, Sao Jose dos Campos"
+},
+{
+"id": 907950,
+"nome": "UNISINOS, Sao Leopoldo"
+},
+{
+"id": 908003,
+"nome": "Sao Paulo U., Inst. Math. Stat."
+},
+{
+"id": 908563,
+"nome": "Brasilia, Catolica U."
+},
+{
+"id": 908597,
+"nome": "CEFET, Curitiba"
+},
+{
+"id": 908665,
+"nome": "FACENS, Sorocaba"
+},
+{
+"id": 907216,
+"nome": "Sao Paulo, Fac. Tec."
+},
+{
+"id": 907251,
+"nome": "Rio de Janeiro, Inst. Nucl. Eng."
+},
+{
+"id": 907275,
+"nome": "Ceara, Escola Tecnica"
+},
+{
+"id": 909880,
+"nome": "UFT, Arraias"
+},
+{
+"id": 909391,
+"nome": "UFT, Palmas"
+},
+{
+"id": 909443,
+"nome": "Norte do Parana U."
+},
+{
+"id": 909490,
+"nome": "Curitiba, Pont. U. Catolica"
+},
+{
+"id": 912439,
+"nome": "IF Sul-Rio-Grandense"
+},
+{
+"id": 912446,
+"nome": "UFVJM, Diamantina"
+},
+{
+"id": 910406,
+"nome": "FAESA, Vitoria"
+},
+{
+"id": 910480,
+"nome": "CEFT, Minas Gerais"
+},
+{
+"id": 911926,
+"nome": "TECPAR, Parana"
+},
+{
+"id": 909925,
+"nome": "Brasilia U., Math. Dept."
+},
+{
+"id": 909926,
+"nome": "Brasilia U., CIFMC"
+},
+{
+"id": 909933,
+"nome": "UNESC, Criciuma"
+},
+{
+"id": 906644,
+"nome": "Recife, CEN"
+},
+{
+"id": 906893,
+"nome": "Nova Friburgo Polytechnic Inst."
+},
+{
+"id": 911524,
+"nome": "Santa Ursula U."
+},
+{
+"id": 911561,
+"nome": "Campos dos Goytacazes, UENF"
+},
+{
+"id": 911701,
+"nome": "Cruz das Almas, Fed. U."
+},
+{
+"id": 911718,
+"nome": "UNISC, Santa Cruz do Sul"
+},
+{
+"id": 911719,
+"nome": "FACOS, Osorio"
+},
+{
+"id": 911720,
+"nome": "FACCAT, Taquara"
+},
+{
+"id": 911743,
+"nome": "CEFETCE, Juazeiro do Norte"
+},
+{
+"id": 911744,
+"nome": "FECLESC, Ceara"
+},
+{
+"id": 911785,
+"nome": "Rio de Janeiro, FGV"
+},
+{
+"id": 911883,
+"nome": "TV Brazil, Rio de Janeiro"
+},
+{
+"id": 912530,
+"nome": "IFSEMG, Juiz de Fora"
+},
+{
+"id": 914879,
+"nome": "Federal da Fronteira Sul U."
+},
+{
+"id": 914916,
+"nome": "Acarau State U., Sobral"
+},
+{
+"id": 911321,
+"nome": "Taubate U."
+},
+{
+"id": 911369,
+"nome": "Alegrete, Brazil"
+},
+{
+"id": 906911,
+"nome": "Roraima U."
+},
+{
+"id": 910531,
+"nome": "Vale do Paraiba U."
+},
+{
+"id": 910543,
+"nome": "Sao Paulo State U., Itapeva"
+},
+{
+"id": 911175,
+"nome": "Centro U. Franciscano"
+},
+{
+"id": 911221,
+"nome": "CBMM, Araxa"
+},
+{
+"id": 911226,
+"nome": "FSA, Santo Andre"
+},
+{
+"id": 909171,
+"nome": "CNPq, Cocex"
+},
+{
+"id": 909184,
+"nome": "CEFET, Bahia"
+},
+{
+"id": 909283,
+"nome": "GFT-JLL, Petropolis"
+},
+{
+"id": 909541,
+"nome": "Caxias do Sol U."
+},
+{
+"id": 909544,
+"nome": "Centro Vila Velha U."
+},
+{
+"id": 909545,
+"nome": "Uniest, Cariacica"
+},
+{
+"id": 909546,
+"nome": "Escola Superior de Ciencias, Vitoria"
+},
+{
+"id": 909626,
+"nome": "CNEN, Rio de Janeiro"
+},
+{
+"id": 909632,
+"nome": "Ericsson Telecom., Sao Paulo"
+},
+{
+"id": 909640,
+"nome": "IPD, Rio de Janeiro"
+},
+{
+"id": 909651,
+"nome": "LAL-IFUSP, Sao Paulo"
+},
+{
+"id": 909021,
+"nome": "Vale do Rio Doce U."
+},
+{
+"id": 909058,
+"nome": "Patos de Minas U."
+},
+{
+"id": 909084,
+"nome": "EFEI, Itajuba"
+},
+{
+"id": 910837,
+"nome": "UNISANTOS"
+},
+{
+"id": 910865,
+"nome": "Peter Coll. II, Humaita Unit"
+},
+{
+"id": 911456,
+"nome": "Albert Einstein Inst., Curitiba"
+},
+{
+"id": 2090744,
+"nome": "IFRJ, Rio de Janeiro"
+},
+{
+"id": 908301,
+"nome": "CEFET, Sao Paulo"
+},
+{
+"id": 905051,
+"nome": "Sao Paulo, Pont. U. Catolica"
+},
+{
+"id": 1268259,
+"nome": "SPRACE"
+},
+{
+"id": 908497,
+"nome": "Cariri Reg. U., Crato"
+},
+{
+"id": 908607,
+"nome": "Santa Cruz U., DCET"
+},
+{
+"id": 2892075,
+"nome": "UNILA, Foz do Iguacu"
+},
+{
+"id": 905551,
+"nome": "LNLS, Campinas"
+},
+{
+"id": 908588,
+"nome": "Petropolis, LNCC"
+},
+{
+"id": 907411,
+"nome": "Ponta Grossa State U."
+},
+{
+"id": 909435,
+"nome": "UERN, Mossoro"
+},
+{
+"id": 909005,
+"nome": "Mackenzie Presbiteriana U."
+},
+{
+"id": 904881,
+"nome": "Alagoas U."
+},
+{
+"id": 914892,
+"nome": "UFOPA, Santarem"
+},
+{
+"id": 909715,
+"nome": "CEFET, Maranhao"
+},
+{
+"id": 911089,
+"nome": "Sao Joao U., Campinas"
+},
+{
+"id": 910925,
+"nome": "U. Sao Paulo, Sao Carlos, ICMC"
+},
+{
+"id": 1268421,
+"nome": "UFTM, Uberaba"
+},
+{
+"id": 912430,
+"nome": "IFES, Vitoria"
+},
+{
+"id": 910722,
+"nome": "Pampa U., Bage"
+},
+{
+"id": 907698,
+"nome": "Santa Maria, Lab. Astrofisica Radioastronomia"
+},
+{
+"id": 905378,
+"nome": "Petropolis, U. Catolica"
+},
+{
+"id": 2613819,
+"nome": "CTI, Campinas"
+},
+{
+"id": 907850,
+"nome": "Lavras Federal U."
+},
+{
+"id": 911631,
+"nome": "IPEN, Sao Paulo"
+},
+{
+"id": 910390,
+"nome": "Cruzeiro do Sul U."
+},
+{
+"id": 903127,
+"nome": "Pernambuco U."
+},
+{
+"id": 2791094,
+"nome": "IFBA, Salvador"
+},
+{
+"id": 3084633,
+"nome": "U. SENAI CIMATEC, Salvador"
+},
+{
+"id": 912344,
+"nome": "IIP, Brazil"
+},
+{
+"id": 906891,
+"nome": "Norte Fluminense State U."
+},
+{
+"id": 908874,
+"nome": "UEFS, Feira de Santana"
+},
+{
+"id": 908311,
+"nome": "CEFET, Rio de Janeiro"
+},
+{
+"id": 907599,
+"nome": "Fundacao U., Rio Grande"
+},
+{
+"id": 908193,
+"nome": "Minas Gerais U."
+},
+{
+"id": 2761007,
+"nome": "Centro U. FEI, Sao Bernardo do Campo"
+},
+{
+"id": 906647,
+"nome": "Sao Joao del-Rei Fed. U."
+},
+{
+"id": 1253450,
+"nome": "ICRA, Rio de Janeiro"
+},
+{
+"id": 912005,
+"nome": "Parana Tech. Fed. U., Toledo"
+},
+{
+"id": 910596,
+"nome": "Santa Cruz U., Bahia"
+},
+{
+"id": 912420,
+"nome": "Maraba, Para Fed. U."
+},
+{
+"id": 1659048,
+"nome": "IFCE, Sobral"
+},
+{
+"id": 907291,
+"nome": "Paraiba State U."
+},
+{
+"id": 906126,
+"nome": "Santa Maria U., Brazil"
+},
+{
+"id": 908953,
+"nome": "Sul Santa Catarina U."
+},
+{
+"id": 1616046,
+"nome": "Rio Grande do Sul U., Porto Alegre (main)"
+},
+{
+"id": 906425,
+"nome": "Sergipe U."
+},
+{
+"id": 908293,
+"nome": "Bahia Southwest State U."
+},
+{
+"id": 1639367,
+"nome": "UFT, Araguaina"
+},
+{
+"id": 909310,
+"nome": "Valongo Observ."
+},
+{
+"id": 1225722,
+"nome": "CEFET, Minas Gerais"
+},
+{
+"id": 905247,
+"nome": "Campinas State U., IMECC"
+},
+{
+"id": 904737,
+"nome": "Itajuba Federal U."
+},
+{
+"id": 905660,
+"nome": "Sao Paulo, Inst. Astron. Geofis."
+},
+{
+"id": 1119124,
+"nome": "ICTP-SAIFR, Sao Paulo"
+},
+{
+"id": 911232,
+"nome": "Tech. Fed. Parana U."
+},
+{
+"id": 1718769,
+"nome": "U. Fed. Alfenas"
+},
+{
+"id": 1373228,
+"nome": "LIneA, Rio de Janeiro"
+},
+{
+"id": 2789006,
+"nome": "UFCA, Juazeiro do Norte"
+},
+{
+"id": 906120,
+"nome": "Rio de Janeiro, IMPA"
+},
+{
+"id": 905730,
+"nome": "Rio de Janeiro Rural U."
+},
+{
+"id": 907697,
+"nome": "Vicosa Federal U."
+},
+{
+"id": 1789512,
+"nome": "UNICID, Sao Paulo"
+},
+{
+"id": 905972,
+"nome": "Ceara U."
+},
+{
+"id": 1090182,
+"nome": "Inst. Fed. Ceara, Educ. Sci. Technol., Fortaleza"
+},
+{
+"id": 911824,
+"nome": "Fed. Fluminense U., Ostras"
+},
+{
+"id": 905771,
+"nome": "Mato Grosso U."
+},
+{
+"id": 912012,
+"nome": "IFMT, Caceres"
+},
+{
+"id": 924303,
+"nome": "UFRJ, Rio de Janeiro"
+},
+{
+"id": 909218,
+"nome": "Sao Paulo State U."
+},
+{
+"id": 907173,
+"nome": "Pelotas U."
+},
+{
+"id": 912350,
+"nome": "Diadema, Sao Paulo Fed. U."
+},
+{
+"id": 908138,
+"nome": "Ceara State U."
+},
+{
+"id": 904326,
+"nome": "Amazonas U."
+},
+{
+"id": 903794,
+"nome": "Sao Carlos Federal U."
+},
+{
+"id": 904307,
+"nome": "Rio Grande do Norte U."
+},
+{
+"id": 907598,
+"nome": "Sao Paulo, Inst. Tech. Aeronautics"
+},
+{
+"id": 904388,
+"nome": "Parana U."
+},
+{
+"id": 904810,
+"nome": "Rio de Janeiro Observ."
+},
+{
+"id": 1766669,
+"nome": "UNIRIO, Rio de Janeiro"
+},
+{
+"id": 903159,
+"nome": "Rio de Janeiro, Pont. U. Catol."
+},
+{
+"id": 904931,
+"nome": "Santa Catarina U."
+},
+{
+"id": 904344,
+"nome": "Espirito Santo U."
+},
+{
+"id": 903792,
+"nome": "Niteroi, Fluminense U."
+},
+{
+"id": 909972,
+"nome": "Maranhao State U."
+},
+{
+"id": 909535,
+"nome": "Campina Grande Federal U."
+},
+{
+"id": 904932,
+"nome": "Sao Jose, INPE"
+},
+{
+"id": 909549,
+"nome": "UFMA, Bacanga"
+},
+{
+"id": 912265,
+"nome": "Unlisted, BR"
+},
+{
+"id": 906594,
+"nome": "Goias U."
+},
+{
+"id": 902863,
+"nome": "Sao Paulo U., Sao Carlos"
+},
+{
+"id": 906127,
+"nome": "Sao Paulo U., Guaratingueta"
+},
+{
+"id": 904863,
+"nome": "Para U."
+},
+{
+"id": 902683,
+"nome": "Brasilia U."
+},
+{
+"id": 912441,
+"nome": "Alfenas Fed. U., Pocos de Caldas"
+},
+{
+"id": 906797,
+"nome": "Bahia U."
+},
+{
+"id": 905013,
+"nome": "Londrina U."
+},
+{
+"id": 904643,
+"nome": "Piaui U."
+},
+{
+"id": 908925,
+"nome": "Sao Paulo U., IAG"
+},
+{
+"id": 908727,
+"nome": "UFMA, Sao Luis"
+},
+{
+"id": 903793,
+"nome": "Paraiba U."
+},
+{
+"id": 908272,
+"nome": "UDESC, CCT"
+},
+{
+"id": 903160,
+"nome": "Rio de Janeiro Federal U."
+},
+{
+"id": 903161,
+"nome": "Rio Grande do Sul U."
+},
+{
+"id": 902714,
+"nome": "Campinas State U."
+},
+{
+"id": 910786,
+"nome": "ABC Federal U."
+},
+{
+"id": 3071621,
+"nome": "U. State Amazonas, Manaus"
+},
+{
+"id": 1203495,
+"nome": "U. Campinas"
+},
+{
+"id": 903185,
+"nome": "Sao Paulo, IFT"
+},
+{
+"id": 903158,
+"nome": "Rio de Janeiro, CBPF"
+},
+{
+"id": 904929,
+"nome": "Rio de Janeiro State U."
+},
+{
+"id": 903186,
+"nome": "Sao Paulo U."
+},
+{
+"id": 1225443,
+"nome": "U. Sao Paulo (main)"
+},
+{
+"id": 910419,
+"nome": "UFOP, Ouro Preto"
+},
+{
+"id": 905599,
+"nome": "Juiz de Fora U."
+}
+]
+}
