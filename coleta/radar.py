@@ -9,6 +9,7 @@ Se uma fonte falha, os dados anteriores dela são mantidos e o erro vai para sta
 import json, re, sys, time, html, argparse, pathlib, datetime as dt, unicodedata, traceback
 import requests
 from bs4 import BeautifulSoup
+import subareas
 
 DADOS = pathlib.Path(__file__).resolve().parents[1] / "docs" / "radar" / "data"
 DADOS.mkdir(parents=True, exist_ok=True)
@@ -45,24 +46,6 @@ def get(url, **params):
 
 
 # ---------------- SBF: concursos e oportunidades ----------------------------
-SUBAREAS = [
-    ("Ensino de física", r"AREA DE ENSINO|ENSINO DE FISICA|DIDATICA|EDUCACAO EM CIENCIAS"),
-    ("Experimental", r"EXPERIMENT|OBSERVACIONAL|INSTRUMENTA|LABORATORIO|MICROSCOP|DIFRACAO|ESPECTROSC|"
-                     r"SINTESE|CARACTERIZACAO|FEIXES? DE IONS|RAIOS?[ -]X"),
-    ("Partículas e campos", r"PARTICULAS E CAMPOS|TEORIA DE CAMPOS|TEORIA QUANTICA DE CAMPOS|ALTAS ENERGIAS|"
-                            r"INTERACOES FORTES|INTERACOES FUNDAMENTAIS|CORDAS|FENOMENOLOGIA|PARTICULAS ELEMENTARES"),
-    ("Gravitação e cosmologia", r"GRAVITA|RELATIVIDADE|COSMOLOG"),
-    ("Física matemática", r"FISICA MATEMATICA|METODOS MATEMATICOS|MATHEMATICAL PHYSICS"),
-    ("Informação e óptica quântica", r"INFORMACAO QUANTICA|OPTICA QUANTICA|OTICA QUANTICA|COMPUTACAO QUANTICA|"
-                                     r"TECNOLOGIAS QUANTICAS"),
-    ("Matéria condensada", r"MATERIA CONDENSADA|ESTADO SOLIDO|SOLIDOS|MATERIAIS|NANO"),
-    ("Astrofísica", r"ASTROFIS|ASTRONOM"),
-    ("Estatística e computacional", r"ESTATISTICA|SISTEMAS COMPLEXOS|BIOFIS|COMPUTACIONAL|FISICA E BIOLOGIA"),
-    ("Óptica e fotônica", r"OPTICA|FOTONICA|LASER"),
-    ("Nuclear e física médica", r"NUCLEAR|FISICA MEDICA|RADIOLOG|DOSIMETR"),
-    ("Física teórica (geral)", r"FISICA TEORICA"),
-    ("Física geral", r"FISICA GERAL|FISICA BASICA"),
-]
 DOCENTE_TITULO = re.compile(r"PROFESSOR|DOCENTE|MAGISTERIO|CONCURSO|TENURE")
 DOCENTE_TEXTO = re.compile(r"(CARGO|VAGAS?|CONTRATACAO|PROVIMENTO|CONCURSO|SELECAO|PROCESSO SELETIVO)[^.]{0,80}"
                            r"(PROFESSOR|DOCENTE|MAGISTERIO)|PROFESSOR (ADJUNTO|ASSISTENTE|DOUTOR|EFETIVO|"
@@ -71,8 +54,9 @@ POSDOC = re.compile(r"POS-?DOUTORAD|POS DOC|POSDOC|POSTDOC")
 DISCENTE = re.compile(r"PROCESSO SELETIVO (PARA )?(O )?(MESTRADO|DOUTORADO)|SELECAO (AO|PARA O|DE) (MESTRADO|DOUTORADO)|"
                       r"SELETIVO.{0,40}(POS-?GRADUACAO|MESTRADO|DOUTORADO)|PROCESSO SELETIVO UNIFICADO|"
                       r"INICIACAO CIENTIFICA|BOLSA DE (MESTRADO|DOUTORADO)")
-TIPO = [("Substituto", r"SUBSTITUT|TEMPORARI"), ("Visitante", r"VISITANTE"),
+TIPO = [("Substituto", r"SUBSTITUT|TEMPORARI"), ("Visitante", r"VISITANTE|VISITING"),
         ("Jovem pesquisador", r"TENURE|JOVEM PESQUISADOR|JOVENS PROFESSORES")]
+EFETIVO = re.compile(r"EFETIV|PROFESSOR (ADJUNTO|ASSISTENTE|DOUTOR|TITULAR)|PESQUISADOR")
 NUM_EXT = {"UMA": 1, "UM": 1, "DUAS": 2, "DOIS": 2, "TRES": 3, "QUATRO": 4, "CINCO": 5, "SEIS": 6,
            "SETE": 7, "OITO": 8, "NOVE": 9, "DEZ": 10}
 NVAGAS = re.compile(r"\b(\d{1,2}|" + "|".join(NUM_EXT) + r")\s+(?:\(\w+\)\s+)?VAGAS?\b")
@@ -114,10 +98,13 @@ def classificar_post(x):
     n = (NUM_EXT.get(m.group(1)) or int(m.group(1))) if m else None
     if n and n > 10:
         n = None  # número do edital inteiro, não da física
-    achadas = [nome for nome, rx in SUBAREAS if re.search(rx, t)]
-    return "concurso", {**item, "tipo": next((n_ for n_, rx in TIPO if re.search(rx, t)), "Efetivo"),
-                        "vagas": n, "subarea": achadas[0] if achadas else "Não classificado",
-                        "subareas": achadas, "prazo": prazo(t, x["date"][:10])}
+    # o título manda: um texto de vaga efetiva pode citar "professor visitante" de passagem
+    tipo = next((n_ for n_, rx in TIPO if re.search(rx, norm(titulo))), None)
+    if not tipo and not EFETIVO.search(norm(titulo)):
+        tipo = next((n_ for n_, rx in TIPO if re.search(rx, t)), None)
+    tipo = tipo or "Efetivo"
+    return "concurso", {**item, "tipo": tipo, "vagas": n, "prazo": prazo(t, x["date"][:10]),
+                        "regra": subareas.classificar(titulo, texto)}
 
 
 def sbf():
@@ -230,11 +217,14 @@ if __name__ == "__main__":
         conc, opor = sbf()
         conc = com_primeira_vez(sorted(conc, key=lambda x: x["data"], reverse=True), ler("concursos.json", []))
         opor = com_primeira_vez(sorted(opor, key=lambda x: x["data"], reverse=True), ler("oportunidades.json", []))
-        gravar("concursos.json", conc); gravar("oportunidades.json", opor)
+        gravar("oportunidades.json", opor)
         status["fontes"]["SBF"] = {"ok": True, "itens": len(conc) + len(opor)}
     except Exception as e:
         traceback.print_exc()
         status["fontes"]["SBF"] = {"ok": False, "erro": f"{type(e).__name__}: {e}"[:200]}
+        conc = ler("concursos.json", [])  # a SBF falhou: refaz a contagem com os dados anteriores
+    conc = subareas.enriquecer(conc)
+    gravar("concursos.json", conc); gravar("contagem.json", subareas.contar(conc))
     try:
         pubs = com_primeira_vez(publicacoes(dias), ler("publicacoes.json", []))
         gravar("publicacoes.json", pubs)
