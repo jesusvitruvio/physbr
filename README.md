@@ -7,6 +7,7 @@ Site estático (GitHub Pages), atualizado todo dia às 06:17 (horário de Brasí
 - **Perfil**: produção por ano, definições de física, internacionalização, acesso aberto,
   subáreas, instituições, países parceiros e a ligação com a pós-graduação (CAPES).
 - **Radar** (`/radar/`): concursos docentes e oportunidades da SBF e publicações recentes do INSPIRE.
+  A aba "Vagas por subárea" soma as vagas por área, separando teóricas de experimentais.
 
 ## Definição de "física brasileira"
 
@@ -39,7 +40,17 @@ Um trabalho entra se tem ao menos um autor afiliado a instituição brasileira *
 - Pós-graduação: `python coleta/capes_titulados.py <pasta com os CSV de discentes da CAPES>`
   quando a CAPES publicar um novo ano (os CSV têm centenas de MB; não rodam no workflow).
 
+## Vagas por subárea
+
+- `coleta/subareas.py` lê a área e a natureza da vaga por regras; roda junto com o radar todo dia.
+- `coleta/curadoria_concursos.json` guarda os concursos revistos um a um (muitos só pelo resumo do post) e manda sobre as regras. É ali
+  que se corrige uma área errada, se marca um reanúncio (`mesmo_que`) ou se tira um post da conta (`fora`).
+- `python coleta/subareas.py` mostra a tabela; com `--avaliar`, o acerto das regras contra a curadoria.
+
 ## Limitações
+
+- As vagas por subárea cobrem só o que a SBF anuncia. Concurso que ainda não foi revisto usa as regras,
+  que deixam passar áreas quando o post não as escreve (por exemplo, quando só traz o link do edital).
 
 - O OpenAlex não é completo: perde anais, revistas brasileiras menores e trabalhos antigos; afiliações
   antes de 2000 são falhas. Contra uma amostra do INSPIRE (2017–2019, com DOI/arXiv), 95% estão no acervo.

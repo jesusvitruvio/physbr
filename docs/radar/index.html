@@ -79,6 +79,16 @@
   .resumo { font-size: 0.92rem; margin: 0.25rem 0 0; max-width: 42rem; }
   .autores { font-size: 0.92rem; margin: 0.15rem 0 0; }
   .autores b { font-weight: 600; }
+  .quadro { overflow-x: auto; margin-top: 0.8rem; }
+  .quadro table { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
+  .quadro th, .quadro td { text-align: right; padding: 0.4rem 0 0.4rem 0.7rem; border-bottom: 1px solid var(--linha); }
+  .quadro th:first-child, .quadro td:first-child { text-align: left; padding-left: 0; }
+  .quadro thead th { color: var(--cinza); font-weight: 400; font-size: 0.88rem; vertical-align: bottom; }
+  .quadro tbody th { font-weight: 400; }
+  .quadro td.forte { font-weight: 600; }
+  .quadro td.zero { color: var(--cinza); }
+  .quadro button { font: inherit; text-align: left; color: var(--link); background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 2px; }
+  .nota { color: var(--cinza); font-size: 0.9rem; max-width: 42rem; margin: 0.8rem 0 0; }
   .vazio { color: var(--cinza); padding: 2rem 0; }
 
   footer { margin-top: 3rem; border-top: 1px solid var(--linha); padding-top: 1rem; color: var(--cinza); font-size: 0.88rem; max-width: 42rem; }
@@ -103,6 +113,7 @@
 
   <nav class="abas" role="tablist">
     <button role="tab" data-aba="concursos" aria-selected="true">Concursos docentes<span class="n" id="n-concursos"></span></button>
+    <button role="tab" data-aba="contagem" aria-selected="false">Vagas por subárea</button>
     <button role="tab" data-aba="publicacoes" aria-selected="false">Publicações<span class="n" id="n-publicacoes"></span></button>
     <button role="tab" data-aba="oportunidades" aria-selected="false">Outras oportunidades<span class="n" id="n-oportunidades"></span></button>
   </nav>
@@ -112,7 +123,7 @@
   <main id="lista"></main>
 
   <footer>
-    <p>Concursos e oportunidades vêm dos posts da Sociedade Brasileira de Física (desde 2024). Tipo, subárea, número de vagas e prazo são lidos do texto do post por regras simples e erram com frequência: confira sempre o edital.</p>
+    <p>Concursos e oportunidades vêm dos posts da Sociedade Brasileira de Física (desde 2024). Tipo, subárea, número de vagas e prazo são lidos do texto do post por regras simples e erram com frequência; os marcados como revistos foram lidos um a um. Confira sempre o edital.</p>
     <p>Publicações vêm do INSPIRE-HEP: trabalhos dos últimos 45 dias com pelo menos um autor afiliado a uma instituição brasileira cadastrada lá. O INSPIRE cobre física de altas energias, gravitação, astrofísica, física matemática e áreas próximas; matéria condensada e outras áreas ficam quase todas de fora.</p>
     <p>A faixa verde à esquerda marca o que apareceu pela primeira vez na atualização mais recente.</p>
   </footer>
@@ -127,9 +138,9 @@ const dataCurta = iso => { const [a,m,d] = iso.split("-"); return `${+d} ${MESES
 const hojeISO = () => estado.status ? estado.status.atualizado_em.slice(0,10) : "";
 
 async function carregar() {
-  const nomes = ["concursos","publicacoes","oportunidades","status"];
+  const nomes = ["concursos","publicacoes","oportunidades","status","contagem"];
   const res = await Promise.all(nomes.map(n => fetch(`data/${n}.json`, {cache: "no-cache"}).then(r => r.ok ? r.json() : null).catch(() => null)));
-  nomes.forEach((n, i) => { if (n === "status") estado.status = res[i]; else estado.dados[n] = res[i] || []; });
+  nomes.forEach((n, i) => { if (n === "status") estado.status = res[i]; else if (n === "contagem") estado.contagem = res[i]; else estado.dados[n] = res[i] || []; });
   const st = estado.status;
   if (st) {
     const t = new Date(st.atualizado_em);
@@ -150,10 +161,21 @@ async function carregar() {
 function opcoes(lista) { return lista.map(v => `<option value="${esc(v)}">${esc(v)}</option>`).join(""); }
 function unicos(arr) { return [...new Set(arr.filter(Boolean))].sort((a,b) => a.localeCompare(b, "pt-BR")); }
 
+const SEM_AREA = "Não informada";
+const areasDe = x => x.areas?.length ? x.areas : [SEM_AREA];
+
 function montarFiltros() {
+  if (estado.aba === "contagem") {
+    const t = estado.contagem?.totais || [], tipos = unicos(t.map(x => x.tipo));
+    $("filtros").innerHTML = `<select id="c-ano" aria-label="Ano"><option value="">Todos os anos</option>${opcoes(unicos(t.map(x => String(x.ano))).reverse())}</select>
+      <select id="c-tipo" aria-label="Tipo de vaga">${opcoes(tipos)}<option value="">Todos os tipos</option></select>`;
+    $("c-tipo").value = tipos.includes("Efetivo") ? "Efetivo" : "";
+    $("filtros").querySelectorAll("select").forEach(el => el.addEventListener("input", desenhar));
+    return;
+  }
   const d = estado.dados[estado.aba]; let h = `<input type="search" id="f-busca" placeholder="Buscar no título, instituição ou autor" aria-label="Buscar">`;
   if (estado.aba === "concursos") {
-    h += `<select id="f-sub" aria-label="Subárea"><option value="">Todas as subáreas</option>${opcoes(unicos(d.map(x => x.subarea)))}</select>`;
+    h += `<select id="f-sub" aria-label="Subárea"><option value="">Todas as subáreas</option>${opcoes(unicos(d.flatMap(areasDe)))}</select>`;
     h += `<select id="f-tipo" aria-label="Tipo de vaga"><option value="">Todos os tipos</option>${opcoes(unicos(d.map(x => x.tipo)))}</select>`;
     h += `<label><input type="checkbox" id="f-aberto"> Só com prazo em aberto</label>`;
   } else if (estado.aba === "publicacoes") {
@@ -174,7 +196,7 @@ function filtrar() {
   const busca = (val("f-busca") || "").toLocaleLowerCase("pt-BR"), hoje = hojeISO();
   return estado.dados[estado.aba].filter(x => {
     if (val("f-novos") && x.visto_em !== hoje) return false;
-    if (val("f-sub") && x.subarea !== val("f-sub")) return false;
+    if (val("f-sub") && !areasDe(x).includes(val("f-sub"))) return false;
     if (val("f-tipo") && x.tipo !== val("f-tipo")) return false;
     if (val("f-aberto") && !(x.prazo && x.prazo >= hoje)) return false;
     if (val("f-cat") && x.categoria_arxiv !== val("f-cat")) return false;
@@ -189,9 +211,12 @@ function filtrar() {
 }
 
 function linhaConcurso(x, hoje) {
-  const meta = [`<span>${esc(x.tipo)}</span>`, `<span>${esc(x.subarea)}</span>`];
+  const meta = [`<span>${esc(x.tipo)}</span>`, `<span>${esc(areasDe(x).join("; "))}${x.natureza ? ` (${esc(x.natureza === "ambas" ? "teórica ou experimental" : x.natureza)})` : ""}</span>`];
   if (x.vagas) meta.push(`<span>${x.vagas} ${x.vagas > 1 ? "vagas" : "vaga"}</span>`);
   if (x.prazo) meta.push(`<span class="${x.prazo < hoje ? "vencido" : ""}">inscrições até ${dataCurta(x.prazo)}</span>`);
+  if (x.fora) meta.push(`<span>fora da contagem: ${esc(x.fora)}</span>`);
+  else if (x.mesmo_que) meta.push(`<span>concurso já anunciado antes</span>`);
+  if (x.conferido) meta.push(`<span>revisto</span>`);
   return `<h3><a href="${esc(x.link)}">${esc(x.titulo)}</a>${x.visto_em === hoje ? '<span class="selo">novo</span>' : ""}</h3>
     <p class="meta">${meta.join("")}</p><p class="resumo">${esc(x.resumo.slice(0, 220))}${x.resumo.length > 220 ? "…" : ""}</p>`;
 }
@@ -212,7 +237,33 @@ function linhaPublicacao(x, hoje) {
     <p class="autores">${autores}</p><p class="meta">${meta.join("")}</p>`;
 }
 
+function desenharContagem() {
+  const c = estado.contagem;
+  if (!c) { $("contagem").textContent = ""; $("lista").innerHTML = `<p class="vazio">A contagem aparece depois da próxima atualização.</p>`; return; }
+  const ano = val("c-ano"), tipo = val("c-tipo"), serve = x => (!ano || String(x.ano) === ano) && (!tipo || x.tipo === tipo);
+  const total = c.totais.filter(serve).reduce((s, x) => s + x.n, 0), areas = new Map();
+  for (const l of c.linhas.filter(serve)) {
+    const v = areas.get(l.area) || {so: 0, div: 0, teo: 0, exp: 0, ab: 0}; areas.set(l.area, v);
+    v[l.exclusiva ? "so" : "div"] += l.n;
+    v[l.natureza === "teórica" ? "teo" : l.natureza === "experimental" ? "exp" : "ab"] += l.n;
+  }
+  const linhas = [...areas].sort(([a, x], [b, y]) => (a === SEM_AREA) - (b === SEM_AREA) || y.so - x.so || y.div - x.div || a.localeCompare(b, "pt-BR"));
+  const num = (n, forte) => `<td class="${n ? (forte ? "forte" : "") : "zero"}">${n}</td>`;
+  $("contagem").textContent = `${total} ${total === 1 ? "vaga" : "vagas"}`;
+  $("lista").innerHTML = !linhas.length ? `<p class="vazio">Nenhuma vaga com esses filtros.</p>` : `<div class="quadro"><table>
+    <thead><tr><th scope="col">Subárea</th><th scope="col">Só dela</th><th scope="col">Dividida</th><th scope="col">Teórica</th><th scope="col">Experi&shy;mental</th><th scope="col">Aberta ou sem dado</th></tr></thead>
+    <tbody>${linhas.map(([a, v]) => `<tr><th scope="row"><button data-area="${esc(a)}">${esc(a)}</button></th>${num(v.so, true)}${num(v.div)}${num(v.teo)}${num(v.exp)}${num(v.ab)}</tr>`).join("")}</tbody></table></div>
+    <p class="nota">“Dividida” é a vaga aberta a mais de uma subárea: ela aparece em cada uma, então a soma das linhas passa do total. Sem número no texto, o concurso conta como uma vaga.</p>
+    <p class="nota">Na base toda há ${c.concursos} concursos de todos os tipos anunciados pela SBF desde ${dataCurta(c.desde)}, ${c.conferidos} deles revistos um a um. Ficam de fora ${c.repetidos} reanúncios e ${c.fora} posts do exterior, de outras áreas ou que não são concurso. O que a SBF não anuncia não aparece aqui.</p>`;
+  $("lista").querySelectorAll("button[data-area]").forEach(b => b.addEventListener("click", () => {
+    trocarAba("concursos"); $("f-sub").value = b.dataset.area;
+    if (tipo && [...$("f-tipo").options].some(o => o.value === tipo)) $("f-tipo").value = tipo;
+    desenhar();
+  }));
+}
+
 function desenhar() {
+  if (estado.aba === "contagem") return desenharContagem();
   const itens = filtrar(), hoje = hojeISO();
   const linha = {concursos: linhaConcurso, publicacoes: linhaPublicacao, oportunidades: linhaOportunidade}[estado.aba];
   $("contagem").textContent = `${itens.length} ${itens.length === 1 ? "item" : "itens"}`;
@@ -227,11 +278,12 @@ function desenhar() {
   if (window.renderMathInElement) renderMathInElement($("lista"), {delimiters: [{left: "$$", right: "$$", display: false}, {left: "$", right: "$", display: false}], throwOnError: false});
 }
 
-document.querySelectorAll("nav.abas button").forEach(b => b.addEventListener("click", () => {
-  estado.aba = b.dataset.aba;
-  document.querySelectorAll("nav.abas button").forEach(o => o.setAttribute("aria-selected", o === b));
+function trocarAba(aba) {
+  estado.aba = aba;
+  document.querySelectorAll("nav.abas button").forEach(o => o.setAttribute("aria-selected", o.dataset.aba === aba));
   montarFiltros(); desenhar();
-}));
+}
+document.querySelectorAll("nav.abas button").forEach(b => b.addEventListener("click", () => trocarAba(b.dataset.aba)));
 window.addEventListener("load", carregar);
 </script>
 </body>
