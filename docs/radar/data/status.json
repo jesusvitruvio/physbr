@@ -1,0 +1,14 @@
+{
+"atualizado_em": "2027-01-02T13:25-03:00",
+"fontes": {
+"SBF": {
+"ok": true,
+"itens": 399
+},
+"INSPIRE": {
+"ok": true,
+"itens": 195,
+"janela_dias": 45
+}
+}
+}
